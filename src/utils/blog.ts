@@ -21,3 +21,17 @@ export function readMinutes(post: { blocks: unknown[]; readMinutes?: number }): 
   const words = (post.blocks as BlogBlock[]).map(blockText).join(' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200));
 }
+
+// Shape of a post in `blog.json` (typed here so the pages still compile while the list is empty).
+export interface BlogPost {
+  slug: string;
+  title: string;
+  seoTitle: string;
+  seoDescription: string;
+  date: string;
+  image: string;
+  excerpt: string;
+  category: string;
+  blocks: BlogBlock[];
+  readMinutes?: number;
+}

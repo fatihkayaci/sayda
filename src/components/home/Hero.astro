@@ -14,6 +14,8 @@ interface Slide {
   place?: string;
   credit?: string;
   creditHref?: string;
+  /** Part of the photo kept in view when the screen crops it (object-position); default is the centre. */
+  focus?: string;
 }
 
 // Two kinds of photos:
@@ -22,36 +24,42 @@ interface Slide {
 //   see HERO-IMAGE-LICENSES.md. Keep the credit visible.
 const slideData: Slide[] = [
   {
-    image: '/img/home/hero-buyukyali-tower.webp',
-    title: 'Geleceği Birlikte İnşa Ediyoruz',
+    image: '/img/home/hero-buyukyali.webp',
+    title: 'Kentsel Çözümde Güvenilir Ortak',
     project: 'buyukyali',
+    focus: '50% 40%',
     name: 'Büyükyalı',
     credit: 'Görsel: Chapman Taylor',
-    creditHref: 'https://www.chapmantaylor.com/projects/buyukyali',
+    creditHref: 'https://www.chapmantaylor.com/news/buyukyali-residential-mega-project-in-istanbul-progressing-well',
   },
   {
     image: '/img/home/hero-referans-gunesli.webp',
-    title: 'Şehre Değer Katan Yapılar',
+    title: 'Kentsel Dönüşümde Güvenilir Yapılar',
     project: 'referans-gunesli',
+    focus: '50% 0%',
     name: 'Referans Güneşli',
   },
   {
     image: '/img/home/hero-vadistanbul-bulvar.webp',
-    title: 'Projeden Teslime Yanınızdayız',
+    title: 'Geleceği Birlikte İnşa Ediyoruz',
     project: 'vadistanbul',
+    focus: '50% 30%',
     name: 'Vadistanbul',
     credit: 'Görsel: Artaş Holding',
     creditHref: 'https://www.artasholding.com/tr-tr/proje/vadistanbul-bulvar/',
   },
   {
     image: '/img/home/hero-varyap-meridian.webp',
-    title: 'Her Detayda Ustalık',
+    title: 'Yüksek Uzmanlık, Yüksek Kalite',
     project: 'varyap-meridien-konut',
+    focus: '50% 5%',
     name: 'Varyap Meridian',
+    credit: 'Görsel: Varyap',
+    creditHref: 'https://www.varyap.com/proje/varyap-meridian',
   },
   {
     image: '/img/home/hero-gaziantep-hospital.webp',
-    title: 'Büyük Projelerin Güvenilir Ortağı',
+    title: 'Büyük Projelerin Uzman Ortağı',
     project: 'gaziantep-sehir-hastanesi',
     name: 'Gaziantep Şehir Hastanesi',
     place: 'Gaziantep',
@@ -60,28 +68,34 @@ const slideData: Slide[] = [
   },
   {
     image: '/img/home/hero-terrace-bahce.webp',
-    title: 'Planlandığı Gibi, Zamanında',
+    title: 'Her Detayda Uzman Çözümler',
     project: 'terrace-bahce-konut',
+    focus: '50% 65%',
     name: 'Terrace Bahçe',
   },
   {
     image: '/img/home/hero-yasmin-resort.webp',
-    title: 'Profesyonel Çözümler',
+    title: 'Doğaya Uygun Sürdürülebilir Yapılar',
     project: 'yasmin-resort-hotel',
+    focus: '50% 60%',
     name: 'Yasmin Resort',
+    credit: 'Görsel: Yasmin Bodrum Resort',
+    creditHref: 'https://yasminbodrum.com/',
   },
   {
     image: '/img/home/hero-referans-besiktas.webp',
-    title: 'Kentsel Dönüşümde Güvenilir Çözüm',
+    title: 'Kentsel Dönüşümde Çözüm Ortağı',
     project: 'referans-besiktas-abbasaga',
+    focus: '50% 30%',
     name: 'Referans Beşiktaş',
     credit: 'Görsel: Kiler GYO',
     creditHref: 'https://www.referansbesiktas.com/',
   },
   {
     image: '/img/home/hero-referans-kartal-loca.webp',
-    title: 'Sağlam Temeller, Kalıcı Değerler',
+    title: 'Zamanında Ekonomik Çözümler',
     project: 'referans-kartal-loca-2',
+    focus: '50% 60%',
     name: 'Referans Kartal Loca',
     credit: 'Görsel: Kiler GYO',
     creditHref: 'https://referanskartalloca.com.tr/',
@@ -106,10 +120,10 @@ const slides = slideData.map((slide) => {
       // Hidden slides are inert so their links can't be tabbed to.
       <div class:list={['hero__slide', { 'is-on': i === 0 }]} inert={i !== 0}>
         {i === 0 ? (
-          <img src={slide.image} srcset={srcset(slide.image, 960, 1920)} sizes="100vw" alt="" fetchpriority="high" />
+          <img src={slide.image} srcset={srcset(slide.image, 960, 1920)} sizes="100vw" alt="" fetchpriority="high" style={slide.focus && `object-position: ${slide.focus}`} />
         ) : (
           // Later slides wait for the page to load so they don't compete with the first image.
-          <img data-src={slide.image} data-srcset={srcset(slide.image, 960, 1920)} sizes="100vw" alt="" />
+          <img data-src={slide.image} data-srcset={srcset(slide.image, 960, 1920)} sizes="100vw" alt="" style={slide.focus && `object-position: ${slide.focus}`} />
         )}
         {(slide.tag || slide.credit) && (
           <div class="hero__project">
@@ -120,7 +134,10 @@ const slides = slideData.map((slide) => {
                     {slide.tag.meta}
                     {slide.tag.ongoing && <em>Devam Ediyor</em>}
                   </span>
-                  <span class="hero__tag-name">{slide.tag.name}</span>
+                  <span class="hero__tag-name">
+                    {slide.tag.name}
+                    <span class="hero__tag-suffix">{' '}Projesi</span>
+                  </span>
                 </span>
                 <span class="hero__tag-arrow" aria-hidden="true">
                   <Icon name="arrow" size={18} />
@@ -176,12 +193,17 @@ const slides = slideData.map((slide) => {
       let current = 0;
 
       const show = (next: number) => {
-        // Freeze the outgoing photo at its current zoom; dropping the animation would snap it to full size mid-fade.
-        const leaving = slides[current].querySelector('img')!;
-        leaving.style.transform = getComputedStyle(leaving).transform;
-        current = (next + slides.length) % slides.length;
-        // The incoming photo starts its zoom from the beginning (the animation overrides this inline value anyway).
-        slides[current].querySelector('img')!.style.transform = '';
+        const target = (next + slides.length) % slides.length;
+        if (target === current) return;
+        // The outgoing photo stays underneath while the new one wipes in over it.
+        slides.forEach((el, i) => {
+          el.classList.toggle('is-leaving', i === current);
+          el.classList.remove('is-entering');
+        });
+        current = target;
+        const entering = slides[current];
+        void (entering as HTMLElement).offsetWidth; // restart the wipe if this slide was mid-animation
+        entering.classList.add('is-entering');
         [slides, titles].forEach((list) => list.forEach((el, i) => el.classList.toggle('is-on', i === current)));
         slides.forEach((el, i) => ((el as HTMLElement).inert = i !== current));
       };
@@ -210,7 +232,14 @@ const slides = slideData.map((slide) => {
       if (document.readyState === 'complete') loadRest();
       else window.addEventListener('load', loadRest, { once: true });
 
-      // Start the first zoom (and the slide timer) when the splash is gone; the timeout is a safety net.
+      hero.addEventListener('animationend', (e) => {
+        const slide = (e.target as Element).closest('.hero__slide');
+        if (!slide || (e as AnimationEvent).animationName !== 'hero-wipe') return;
+        slide.classList.remove('is-entering');
+        slides.forEach((el) => el !== slide && el.classList.remove('is-leaving'));
+      });
+
+      // Start the slide timer when the splash is gone; the timeout is a safety net.
       const ready = () => {
         if (hero.classList.contains('is-ready')) return;
         hero.classList.add('is-ready');
@@ -234,23 +263,46 @@ const slides = slideData.map((slide) => {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    height: calc(100vh - var(--header-h));
-    height: calc(100svh - var(--header-h));
+    /* Fills the whole screen; the header floats over it (overlayHeader on the home page) */
+    height: 100vh;
+    height: 100svh;
     min-height: 600px;
+    padding-top: var(--header-h);
     overflow: hidden;
     background: var(--color-navy-deep);
     color: #fff;
   }
 
+  /* Slides are stacked; the active one wipes in from the left over the outgoing one. */
   .hero__slide {
     position: absolute;
     inset: 0;
-    opacity: 0;
-    transition: opacity 1.2s ease;
+    z-index: 0;
+    overflow: hidden;
+    clip-path: inset(0 100% 0 0);
+  }
+
+  .hero__slide.is-leaving {
+    z-index: 1;
+    clip-path: inset(0);
   }
 
   .hero__slide.is-on {
-    opacity: 1;
+    z-index: 2;
+    clip-path: inset(0);
+  }
+
+  .hero__slide.is-entering {
+    animation: hero-wipe 1.1s cubic-bezier(0.7, 0, 0.2, 1) both;
+  }
+
+  @keyframes hero-wipe {
+    from {
+      clip-path: inset(0 100% 0 0);
+    }
+    to {
+      clip-path: inset(0);
+    }
   }
 
   .hero__slide img {
@@ -260,22 +312,17 @@ const slides = slideData.map((slide) => {
     object-position: center;
   }
 
-  /* Slow zoom-out on the active slide. A keyframe animation (not a transition) so it also plays on the
-     first slide, which is already active when the page loads; it starts once the splash has gone. */
-  .hero:not(.is-ready) .hero__slide.is-on img {
-    transform: scale(1.08);
+  /* The photo drifts in slightly behind the wipe edge */
+  .hero__slide.is-entering img {
+    animation: hero-drift 1.1s cubic-bezier(0.2, 0, 0.2, 1) both;
   }
 
-  .hero.is-ready .hero__slide.is-on img {
-    animation: hero-zoom 7s ease-out both;
-  }
-
-  @keyframes hero-zoom {
+  @keyframes hero-drift {
     from {
-      transform: scale(1.08);
+      transform: translateX(-4%);
     }
     to {
-      transform: scale(1);
+      transform: none;
     }
   }
 
@@ -356,7 +403,7 @@ const slides = slideData.map((slide) => {
   .hero__tag-name {
     font-family: var(--font-display);
     font-stretch: 112%;
-    font-size: 1.125rem;
+    font-size: 0.875rem;
     font-weight: 800;
     line-height: 1.15;
   }
@@ -487,7 +534,8 @@ const slides = slideData.map((slide) => {
 
   @media (max-width: 640px) {
     .hero {
-      min-height: 480px;
+      min-height: calc(480px + var(--header-h));
+      max-height: calc(640px + var(--header-h));
     }
 
     .hero__arrow {
@@ -522,6 +570,11 @@ const slides = slideData.map((slide) => {
       font-size: 0.9375rem;
     }
 
+    /* The phone card is too narrow for the full "… Projesi" name */
+    .hero__tag-suffix {
+      display: none;
+    }
+
     .hero__tag-meta {
       font-size: 0.625rem;
       letter-spacing: 0.1em;
@@ -539,21 +592,14 @@ const slides = slideData.map((slide) => {
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .hero__slide,
-    .hero__slide img,
     .hero__title,
     .hero__tag {
       transition: none;
     }
 
-    .hero.is-ready .hero__slide.is-on .hero__tag-progress {
-      animation: none;
-    }
-
-    .hero__slide img,
-    .hero:not(.is-ready) .hero__slide.is-on img,
-    .hero.is-ready .hero__slide.is-on img {
-      transform: none;
+    .hero.is-ready .hero__slide.is-on .hero__tag-progress,
+    .hero__slide.is-entering,
+    .hero__slide.is-entering img {
       animation: none;
     }
   }

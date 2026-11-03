@@ -2443,12 +2443,12 @@
     "seoDescription": "Dolmabahçe'deki Süzer Plaza ofis projesinde ince işleri Sayda İnşaat gerçekleştirdi.",
     "image": "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-cover.webp",
     "imageCredit": {
-      "label": "Görsel: flowcomm, CC BY 2.0",
-      "href": "https://commons.wikimedia.org/wiki/File:Dolmabah%C3%A7e_Mosque_and_S%C3%BCzer_Plaza_in_the_background.jpg"
+      "label": "Görsel: Matti Blume, CC BY-SA 4.0",
+      "href": "https://commons.wikimedia.org/wiki/File:Suzer_Plaza,_Istanbul_(P1100211).jpg"
     },
     "gallery": [
       "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-01.webp",
-      "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-02.webp",
+      "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-07.webp",
       "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-03.webp",
       "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-04.webp",
       "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-05.webp",
@@ -2476,9 +2476,9 @@
         "label": "Foto: Mimar77, CC BY-SA 3.0",
         "href": "https://commons.wikimedia.org/wiki/File:Suzer_2.jpg"
       },
-      "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-02.webp": {
-        "label": "Foto: Matti Blume, CC BY-SA 4.0",
-        "href": "https://commons.wikimedia.org/wiki/File:Suzer_Plaza,_Istanbul_(P1100211).jpg"
+      "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-07.webp": {
+        "label": "Foto: flowcomm, CC BY 2.0",
+        "href": "https://commons.wikimedia.org/wiki/File:Dolmabah%C3%A7e_Mosque_and_S%C3%BCzer_Plaza_in_the_background.jpg"
       },
       "/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-03.webp": {
         "label": "Foto: Николай Максимович, CC BY 3.0",

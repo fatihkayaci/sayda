@@ -80,12 +80,6 @@ const schema = [
           text="Aklınıza takılan başka bir soru varsa ekibimiz size yardımcı olmaktan memnuniyet duyar."
         />
         <div class="kd-faq__actions">
-          <a class="kd-faq__link" href="/blog/6306-sayili-kentsel-donusum-kanunu-nedir">
-            6306 sayılı kanun yazımız <Icon name="arrow" size={18} />
-          </a>
-          <a class="kd-faq__link" href="/blog">
-            Tüm blog yazıları <Icon name="arrow" size={18} />
-          </a>
           <a class="kd-faq__phone" href={site.phoneHref}>
             <Icon name="phone" size={20} />
             {site.phone}
@@ -156,26 +150,10 @@ const schema = [
     gap: 14px;
   }
 
-  .kd-faq__link {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding-bottom: 4px;
-    border-bottom: 2px solid var(--color-orange);
-    font-weight: 700;
-    color: var(--color-navy-deep);
-    transition: color var(--transition);
-  }
-
-  .kd-faq__link:hover {
-    color: var(--color-navy);
-  }
-
   .kd-faq__phone {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    margin-top: 18px;
     font-family: var(--font-display);
     font-stretch: 112%;
     font-weight: 800;

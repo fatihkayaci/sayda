@@ -4,6 +4,7 @@ import Icon from '../../components/Icon.astro';
 import PageHero from '../../components/PageHero.astro';
 import Intro from '../../components/home/Intro.astro';
 import site from '../../data/site.json';
+import company from '../../data/company.json';
 import projects from '../../data/projects.json';
 import { variant } from '../../utils/image';
 import { hasCoverVariants } from '../../utils/project';
@@ -22,73 +23,52 @@ const values = [
   { icon: 'diamond', title: 'Kalite', text: 'Her projede en yüksek standartları hedefleriz.' },
 ];
 
-// Every milestone is sourced: founding year, project records (projects.json), the old site's news
-// (haberler.json) and the reference letters in the 2010 catalogue (public/katalog.pdf).
-// No invented "phases" or "first ever" claims — add new entries only from a real date.
-const timeline = [
+// One entry per year that has a dated source: completion certificates (certificates.json), the old
+// site's news (haberler.json), project records and the founding year. Years without a dated job are
+// skipped (1997, 2001, 2005); 2014 (Varyap Meridian) and 2020 (Gaziantep Şehir Hastanesi) are unconfirmed, see below — add an entry only from a real date.
+const thumbOf = (slug: string) => {
+  const project = projectBySlug(slug);
+  return { image: hasCoverVariants(project.image) ? variant(project.image, 640) : project.image, href: project.href };
+};
+const timeline: { year: string; title: string; text: string; image: string; href?: string; certificate?: boolean }[] = [
+  { year: String(site.foundedYear), title: 'Kuruluş', text: `${site.legalName} İstanbul’da kuruldu`, image: '/img/sayda-insaat-hero02.webp' },
+  { year: '1998', title: 'Visa International EU', text: 'Türkiye ofisi, anahtar teslim', image: '/img/is-bitirme/visa-maslak-ofis-1.webp', certificate: true },
+  { year: '2000', title: 'Süzer Plaza & Ritz-Carlton', text: 'İnce yapı işleri', ...thumbOf('suzer-plaza-ofis') },
+  { year: '2002', title: 'Acarkent', text: 'Villaların ince işleri', ...thumbOf('acarlar-acar-kent') },
+  { year: '2003', title: 'Çırağan ve Renovasyon', text: 'Çırağan Palace Kempinski otel binası renovasyonu', ...thumbOf('ciragan-otel-renovasyonu') },
+  { year: '2004', title: 'Yasmin Bodrum Resort', text: 'İnşaat koordinasyonu, çatı ve cephe', ...thumbOf('yasmin-resort-hotel') },
+  { year: '2006', title: 'OMSAN Tuzla Lojistik Merkezi', text: 'Depo ve yardımcı tesislerin ince işleri', ...thumbOf('omsan-depo-lojistik-merkezi') },
+  { year: '2007', title: 'Isısan-Buderus Bursa', text: 'Bölge binasını yeniledik', ...thumbOf('isisan-buderus-bursa') },
+  { year: '2008', title: 'Oyak · OMSAN Tuzla Depo', text: 'Depo binası ve yardımcı tesisler', ...thumbOf('omsan-depo-lojistik-merkezi') },
+  { year: '2009', title: 'OMSAN Tuzla Lojistik Merkezi', text: 'Çevre perde duvar imalatları', ...thumbOf('omsan-depo-lojistik-merkezi') },
+  { year: '2010', title: 'Terrace Bahçe', text: 'Terrace Bahçe ve Avlu 138 ince yapı', ...thumbOf('terrace-bahce-konut') },
+  { year: '2011', title: 'Oyakkent', text: '471 konut çatı imalatları', ...thumbOf('oyakkent-konut') },
+  { year: '2012', title: 'Akbatı AVM', text: 'AVM ve yaşam merkezi ince işleri', ...thumbOf('akbati-avm-konut') },
+  { year: '2013', title: 'Torun Tower', text: '40 katlı ofis kulesi, shell & core ince işler', ...thumbOf('torun-tower-ofis') },
+  { year: '2013', title: 'Rönesans Samsun AVM & Otel', text: '140.000 m² Piazza AVM ve 14.000 m² otel, ince işler', ...thumbOf('piazza-avm-anamon-otel') },
+  // 2014 is NOT from a dated source: placed here at the user's request (2026-11-03) — confirm with the client.
+  { year: '2014', title: 'Varyap Meridian', text: '44 katlı E Blok, ince yapı işleri', ...thumbOf('varyap-meridien-konut') },
+  { year: '2015', title: 'Atlas Park AVM', text: 'Sultanbeyli AVM ve ofis ince işleri', ...thumbOf('atlas-park-avm-ofis') },
+  { year: '2016', title: 'Referans Güneşli', text: 'Konut ve AVM bloklarının ince işleri', ...thumbOf('referans-gunesli') },
+  { year: '2017', title: 'M1 Adana AVM', text: 'Genişletme, betonarme kaba yapı', ...thumbOf('m1-real-avm') },
+  { year: '2018', title: 'Büyükyalı', text: '560.000 m² konut, ince işler', ...thumbOf('buyukyali') },
+  { year: '2019', title: 'Gaziantep Entegre Sağlık Kampüsü', text: '640.000 m², ince işler (Şubat 2018 – Haziran 2019)', ...thumbOf('gaziantep-entegre-saglik-kampusu') },
+  // 2020 is NOT from a dated source: placed here at the user's request (2026-11-03) — confirm with the client.
+  { year: '2020', title: 'Gaziantep Şehir Hastanesi', text: '638.000 m² ana hastane binası kuleleri, ince işler', ...thumbOf('gaziantep-sehir-hastanesi') },
+  { year: '2021', title: 'Referans Kartal Loca', text: 'Konut projesinin ince işleri', ...thumbOf('referans-kartal-loca-2') },
+  { year: '2022', title: 'Süslü Karakol', text: 'Kiler Beşiktaş satış ofisi renovasyonu', ...thumbOf('kiler-besiktas-abbasaga-satis-ofisi') },
   {
-    year: String(site.foundedYear),
-    title: 'Kuruluş',
-    text: `${site.legalName} İstanbul'da kuruldu.`,
+    year: '2023',
+    title: 'Referans Pendik',
+    text: 'Satış ofisi',
+    image: '/img/haberler/kiler-referans-pendik-satis-ofisi.webp',
+    href: '/haberler/kiler-referans-pendik-satis-ofisi',
   },
-  {
-    year: '1999',
-    title: 'Plaza ve otel ölçeğinde',
-    text: 'Süzer Plaza ve The Ritz-Carlton İstanbul’un duvar, şap, alçı sıva, seramik ve alçıpan işlerini yaptık.',
-    ...coverOf('suzer-plaza-ofis'),
-  },
-  {
-    year: '2003',
-    title: 'Otel ve dekorasyon',
-    text: 'Çırağan Palace Kempinski’de Caviar Bar, Laledan ve Gazebo restoranlarının dekorasyon ve alçıpan işlerini, otel bahçesi ve kıyı duvarı inşaatını üstlendik.',
-    ...coverOf('ciragan-otel-renovasyonu'),
-  },
-  {
-    year: '2007',
-    title: 'Cepheden ince işe',
-    text: 'Isısan-Buderus Bursa bölge binasında cephe giydirme, çatı, çelik güçlendirme ve ince işleri birlikte yaptık.',
-    ...coverOf('isisan-buderus-bursa'),
-  },
-  {
-    year: '2011',
-    title: 'AVM ölçeğinde',
-    text: 'Akiş GYO’nun Akbatı Alışveriş ve Yaşam Merkezi’nin ince işlerini tamamladık.',
-    ...coverOf('akbati-avm-konut'),
-  },
-  {
-    year: '2013',
-    title: 'Torun Tower',
-    text: '40 katlık Torun Tower ofis kulesinin shell & core ince işlerini üstlendik.',
-    ...coverOf('torun-tower-ofis'),
-  },
-  {
-    year: '2018',
-    title: 'Büyükyalı, Vadistanbul ve Gaziantep',
-    text: 'Büyükyalı, Vadistanbul 3. etap ve Gaziantep Entegre Sağlık Kampüsü projelerinin ince işlerine başladık.',
-    ...coverOf('vadistanbul'),
-  },
-  {
-    year: '2021',
-    title: 'Referans Kartal Loca',
-    text: 'Kiler GYO’nun Referans Kartal Loca projesinin ince işlerini üstlendik; 2. etap 2022’de eklendi.',
-    ...coverOf('referans-kartal-loca-2'),
-  },
-  {
-    year: '2022',
-    title: 'Süslü Karakol',
-    text: '1866 tarihli Aziziye Karakolu’nun satış ofisine dönüşümünde renovasyon ve ince işleri yaptık.',
-    ...coverOf('kiler-besiktas-abbasaga-satis-ofisi'),
-  },
-  {
-    year: '2024',
-    title: 'Referans Beşiktaş',
-    text: 'Referans Loca 1’i teslim ettik; Referans Beşiktaş projesinin ince işlerine başladık.',
-    ...coverOf('referans-besiktas-abbasaga'),
-  },
+  { year: '2024', title: 'Referans Beşiktaş', text: 'İnce işlere başladık', ...thumbOf('referans-besiktas-abbasaga') },
   {
     year: '2025',
     title: `${site.certifications.length} ISO sertifikası`,
-    text: 'Kalite, çevre, iş sağlığı ve güvenliği başta olmak üzere yönetim sistemlerimizi belgelendirdik.',
+    text: 'Yönetim sistemleri belgelendirildi',
     image: site.certifications[0].image,
     href: '/sertifikalar',
     certificate: true,
@@ -125,26 +105,63 @@ const refs = [
 
 const refRows = [refs.slice(0, 6), refs.slice(6)];
 
-const sectors = [
-  { icon: 'home', title: 'Konut' },
-  { icon: 'building', title: 'Ticari Yapılar' },
-  { icon: 'shield', title: 'Sağlık Kampüsleri' },
-  { icon: 'star', title: 'Otel' },
-];
+// Largest jobs by area, straight from the project records (first figure of the area field).
+const largestJobs = [
+  { slug: 'gaziantep-sehir-hastanesi', name: 'Gaziantep Şehir Hastanesi' },
+  { slug: 'buyukyali', name: 'Büyükyalı' },
+  { slug: 'oyakkent-konut', name: 'Oyakkent · 1. Etap' },
+  { slug: 'vadistanbul', name: 'Vadistanbul · 3. Etap' },
+].map(({ slug, name }) => {
+  const project = projectBySlug(slug);
+  return { name, href: project.href, type: project.type, area: project.area.match(/[\d.]+/)![0] };
+});
 
 const yearsOfExperience = new Date().getFullYear() - site.foundedYear;
 
-// Founder bio and career, from the old site's Hakkımızda page (Kurumsal.aspx?P=hakkimizda).
+// Founder bio and career, from the old site's Hakkımızda page (Kurumsal.aspx?P=hakkimizda);
+// the London business master's replaces the old "yurt dışında dil ve iş idaresi" line (client, 2026-11-03).
+// Dates follow the old site; the company catalogue (public/katalog.pdf) has Tekfen 1992–94 and Baytur/Maya 1994–96 (to confirm).
 const founderCareer = [
-  { years: '1990', role: 'Mezuniyet', place: 'İstanbul Teknik Üniversitesi İnşaat Fakültesi' },
+  {
+    years: '1990',
+    tag: 'Eğitim',
+    role: 'Mezuniyet',
+    company: 'İstanbul Teknik Üniversitesi İnşaat Fakültesi',
+    note: 'Ardından Londra’da işletme master programı',
+  },
   {
     years: '1991–1993',
-    role: 'Precast Saha ve Viyadük İnşası Saha Şefi',
-    place: 'Tekfen-İmpresit Ortak Girişimi · T.A.G. Otoyol projesi',
+    tag: 'Saha',
+    company: 'Tekfen-İmpresit Ortak Girişimi',
+    note: 'T.A.G. Otoyol projesi',
   },
-  { years: '1993–1995', role: 'Mozaik Çarşı TUS Kaba Yapı Şefi', place: 'Baytur İnşaat A.Ş. · Ataşehir projesi' },
-  { years: '1995–1996', role: 'TUS Şantiye Şefi', place: 'Maya İnşaat A.Ş. · Akatlar Mayadrom projesi' },
-  { years: `${site.foundedYear}–`, role: 'Kurucu & Genel Müdür', place: site.legalName },
+  {
+    years: '1993–1995',
+    tag: 'Saha',
+    company: 'Baytur İnşaat A.Ş.',
+    note: 'Ataşehir projesi',
+  },
+  {
+    years: '1995–1996',
+    tag: 'Saha',
+    company: 'Maya İnşaat A.Ş.',
+    note: 'Akatlar Mayadrom projesi',
+  },
+  {
+    years: `${site.foundedYear}–`,
+    tag: 'Sayda',
+    role: 'Kurucu & Genel Müdür',
+    company: site.legalName,
+    note: `${site.stats.completedProjects}+ tamamlanan proje`,
+    current: true,
+  },
+];
+
+// Computed from the career dates above.
+const founderFacts = [
+  { value: '1990', label: 'İTÜ İnşaat Fakültesi mezuniyeti' },
+  { value: `${site.foundedYear - 1991} yıl`, label: 'Tekfen, Baytur ve Maya’da şantiye deneyimi' },
+  { value: `${yearsOfExperience} yıl`, label: 'Sayda’nın kurucusu ve genel müdürü' },
 ];
 ---
 
@@ -174,15 +191,20 @@ const founderCareer = [
 
   <Intro />
 
-  <!-- 2. Who we are: statement + sectors beside a large photo -->
+  <!-- 2. Who we are: statement beside a photo collage, then the detail blocks -->
   <section class="ab-who">
     <div class="container ab-who__inner">
       <div class="ab-who__content">
         <p class="ab-label ab-label--light">Biz Kimiz?</p>
-        <h2 data-words>Konuttan otele, dört alanda <span>taahhüt ve ince işler.</span></h2>
+        <h2 data-words>Konuttan otele, ticari yapılardan sağlığa <span>taahhüt ve ince işler.</span></h2>
         <p class="ab-who__text">
           {site.legalName} {site.foundedYear} yılında kurulmuş ve bu tarihten beri birçok büyük proje için çeşitli
           müteahhitlik ve alt müteahhitlik “uzman ekip” hizmetleri yüklenmiş, bunları başarıyla teslim etmiştir.
+        </p>
+        <p class="ab-who__more">
+          Bu yapıların anahtar teslim müteahhitliğinin yanı sıra gayrimenkul geliştirme, kentsel dönüşüm ve proje
+          yönetimi işleri yapılmaktadır. Ayrıca seçkin ve prestijli projelere alt yüklenici (uzman ekip) olarak taahhüt
+          hizmetleri verilmektedir.
         </p>
         <p class="ab-who__more">
           Çırağan Palace Hotel Kempinski, Enternasyonal Turizm Yatırım A.Ş., Visa International EU, Nestlé Gıda Sanayi
@@ -197,17 +219,6 @@ const founderCareer = [
           Residence ve Sinpaş Yapı’nın Aqua Manors projeleri, alt müteahhit olarak hizmet verdiği projelerden
           bazılarıdır.
         </p>
-
-        <ul class="ab-who__sectors">
-          {
-            sectors.map((sector) => (
-              <li>
-                <Icon name={sector.icon} size={26} />
-                {sector.title}
-              </li>
-            ))
-          }
-        </ul>
       </div>
 
       <figure class="ab-who__media">
@@ -226,6 +237,64 @@ const founderCareer = [
         </figcaption>
       </figure>
     </div>
+
+    <!-- Detail: building types, trades, largest jobs, suppliers (old site + company catalogue, public/katalog.pdf) -->
+    <div class="container ab-who__details">
+      <div class="ab-who__block">
+        <h3 class="ab-who__subhead">Hangi yapılarda çalışıyoruz?</h3>
+        <ul class="ab-who__types">
+          {company.buildingTypes.map((type) => <li>{type}</li>)}
+        </ul>
+      </div>
+
+      <div class="ab-who__block">
+        <h3 class="ab-who__subhead">Kaba yapıdan dekorasyona</h3>
+        <ul class="ab-who__works">
+          {
+            company.workItems.map((item) => (
+              <li>
+                <b>{item.title}</b>
+                <span>{item.text}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="ab-who__block">
+        <h3 class="ab-who__subhead">En büyük işlerimizden</h3>
+        <ul class="ab-who__jobs">
+          {
+            largestJobs.map((job) => (
+              <li>
+                <a href={job.href}>
+                  <b>
+                    {job.area}
+                    <small>m²</small>
+                  </b>
+                  <span>{job.name}</span>
+                  <em>{job.type}</em>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="ab-who__block">
+        <h3 class="ab-who__subhead">Çözüm ortaklarımız</h3>
+        <dl class="ab-who__partners">
+          {
+            company.solutionPartners.map((row) => (
+              <div>
+                <dt>{row.category}</dt>
+                <dd>{row.brands}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+    </div>
   </section>
 
   <!-- 2b. Founder: bio + career -->
@@ -242,27 +311,46 @@ const founderCareer = [
         </div>
         <p class="ab-founder__text">
           Şirketin kurucusu ve genel müdürü Ali Orhan Onur, 1990 yılında İstanbul Teknik Üniversitesi İnşaat
-          Fakültesi’nden mezun olmuştur. Yurt dışında dil ve iş idaresi eğitiminin ardından askerlik hizmetini
-          yapmıştır.
+          Fakültesi’nden mezun olmuştur. Londra’da işletme master programını tamamladıktan sonra ülkesinde inşaat
+          sektöründe çalışmalarına başlamıştır.
         </p>
         <p class="ab-founder__text">
-          1991–1993 yılları arasında Tekfen-İmpresit Ortak Girişimi’nin T.A.G. Otoyol projesinde Precast Saha ve
-          Viyadük inşası Saha Şefi olarak çalışmış, ardından 1993–1995 yılları arasında Baytur İnşaat A.Ş.’nin
-          Ataşehir projesinde Mozaik Çarşı TUS Kaba Yapı Şefi, 1995–1996 yılları arasında ise Maya İnşaat A.Ş.’nin
-          Akatlar Mayadrom projesinde TUS Şantiye Şefi olarak görev yapmıştır. {site.foundedYear} yılından beri kurucusu olduğu firmada çalışmalarına devam
-          etmektedir.
+          1991–1993 yılları arasında Tekfen-İmpresit Ortak Girişimi’nin T.A.G. Otoyol projesinde, ardından 1993–1995
+          yılları arasında Baytur İnşaat A.Ş.’de, 1995–1996 yılları arasında ise Maya İnşaat A.Ş.’de görev yapmıştır.
+          {site.foundedYear}’da kurmuş olduğu Sayda İnşaat’ta çalışmalarına devam etmektedir.
         </p>
+
+        <ul class="ab-founder__facts">
+          {
+            founderFacts.map((fact) => (
+              <li>
+                <b>{fact.value}</b>
+                <span>{fact.label}</span>
+              </li>
+            ))
+          }
+        </ul>
+
+        <a class="ab-founder__values" href="/hakkimizda/vizyon-misyon">
+          <span>
+            <small>Kurumsal değerlerimiz</small>
+            Görevimiz, vizyonumuz ve hedefimiz
+          </span>
+          <Icon name="arrow" size={18} />
+        </a>
       </div>
 
       <ol class="ab-founder__career">
         {
           founderCareer.map((step) => (
-            <li>
-              <span class="ab-founder__years">{step.years}</span>
-              <span class="ab-founder__step">
-                <b>{step.role}</b>
-                {step.place}
+            <li class:list={{ 'is-current': step.current }}>
+              <span class="ab-founder__meta">
+                <span class="ab-founder__years">{step.years}</span>
+                <span class="ab-founder__tag">{step.tag}</span>
               </span>
+              {step.role && <b class="ab-founder__job">{step.role}</b>}
+              <span class="ab-founder__company">{step.company}</span>
+              <span class="ab-founder__note">{step.note}</span>
             </li>
           ))
         }
@@ -270,37 +358,36 @@ const founderCareer = [
     </div>
   </section>
 
-  <!-- 3. Journey: sticky giant year + milestones -->
+  <!-- 3. Journey: one job per year, small cards zigzagging along a centre line -->
   <section class="ab-journey">
-    <div class="container ab-journey__inner">
-      <div class="ab-journey__aside">
+    <div class="container">
+      <div class="ab-journey__head">
         <p class="ab-label">Yolculuğumuz</p>
-        <div class="ab-journey__sticky">
-          <span class="ab-journey__current" data-journey-year>{timeline[0].year}</span>
-          <span class="ab-journey__caption">{site.foundedYear}'dan bugüne</span>
-        </div>
+        <h2>{site.foundedYear}’dan bugüne, <span>yıl yıl projelerimiz.</span></h2>
       </div>
 
       <ol class="ab-journey__list">
         {
-          timeline.map((item, i) => (
-            <li class:list={['ab-journey__item', { 'is-active': i === 0 }]} data-year={item.year}>
-              <span class="ab-journey__item-year">{item.year}</span>
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-              {item.image && (
-                <a
-                  href={item.href}
-                  class:list={['ab-journey__photo', { 'ab-journey__photo--cert': 'certificate' in item }]}
-                >
-                  <img src={item.image} alt="" loading="lazy" />
-                  <span>
-                    {'certificate' in item ? 'Sertifikalar' : 'Projeyi incele'} <Icon name="arrow" size={14} />
+          timeline.map((item) => {
+            const Tag = item.href ? 'a' : 'div';
+            return (
+              <li class="ab-journey__item">
+                <Tag class="ab-journey__card" href={item.href}>
+                  <img
+                    class:list={['ab-journey__thumb', { 'ab-journey__thumb--cert': item.certificate }]}
+                    src={item.image}
+                    alt=""
+                    loading="lazy"
+                  />
+                  <span class="ab-journey__text">
+                    <span class="ab-journey__year">{item.year}</span>
+                    <b>{item.title}</b>
+                    <span>{item.text}</span>
                   </span>
-                </a>
-              )}
-            </li>
-          ))
+                </Tag>
+              </li>
+            );
+          })
         }
       </ol>
     </div>
@@ -398,29 +485,6 @@ const founderCareer = [
 
 <script>
   function initAbout() {
-    // Journey: the sticky year follows whichever milestone is in the middle of the viewport.
-    const yearEl = document.querySelector<HTMLElement>('[data-journey-year]');
-    const items = document.querySelectorAll<HTMLElement>('.ab-journey__item');
-    if (yearEl && items.length) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (!entry.isIntersecting) return;
-            items.forEach((el) => el.classList.toggle('is-active', el === entry.target));
-            const year = (entry.target as HTMLElement).dataset.year ?? '';
-            if (yearEl.textContent !== year) {
-              yearEl.classList.remove('is-swap');
-              void yearEl.offsetWidth;
-              yearEl.textContent = year;
-              yearEl.classList.add('is-swap');
-            }
-          });
-        },
-        { rootMargin: '-45% 0px -45% 0px' }
-      );
-      items.forEach((el) => observer.observe(el));
-    }
-
     // Expertise: the hovered/focused panel opens.
     const panels = document.querySelectorAll<HTMLElement>('.ab-panel');
     panels.forEach((panel) => {
@@ -538,34 +602,151 @@ const founderCareer = [
     color: rgba(255, 255, 255, 0.78);
   }
 
-  .ab-who__sectors {
+  .ab-who__details {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    width: 100%;
-    max-width: 560px;
-    margin: 8px 0 0;
+    gap: clamp(40px, 4vw, 64px) clamp(32px, 4vw, 72px);
+    margin-top: clamp(64px, 7vw, 112px);
+    padding-top: clamp(48px, 5vw, 72px);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .ab-who__block {
+    display: grid;
+    align-content: start;
+    gap: 20px;
+  }
+
+  .ab-who__subhead {
+    font-family: var(--font-display);
+    font-stretch: 110%;
+    font-weight: 800;
+    font-size: 1.375rem;
+    letter-spacing: -0.01em;
+  }
+
+  .ab-who__types,
+  .ab-who__works,
+  .ab-who__jobs {
+    margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  .ab-who__sectors li {
+  .ab-who__types {
     display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 18px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .ab-who__types li {
+    padding: 12px 16px;
     border: 1px solid rgba(255, 255, 255, 0.14);
     border-left: 3px solid var(--color-orange);
     background: rgba(255, 255, 255, 0.04);
     font-family: var(--font-display);
     font-stretch: 108%;
     font-weight: 700;
-    font-size: 1.0625rem;
+    font-size: 0.9375rem;
   }
 
-  .ab-who__sectors :global(svg) {
-    flex: none;
+  .ab-who__works {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 28px;
+  }
+
+  .ab-who__works li {
+    display: grid;
+    gap: 4px;
+    padding-left: 14px;
+    border-left: 2px solid rgba(245, 162, 27, 0.6);
+  }
+
+  .ab-who__works b {
+    font-size: 0.9375rem;
+  }
+
+  .ab-who__works span {
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  .ab-who__jobs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .ab-who__jobs a {
+    display: grid;
+    gap: 6px;
+    height: 100%;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.04);
+    color: #fff;
+    transition:
+      border-color var(--transition),
+      background var(--transition);
+  }
+
+  .ab-who__jobs a:hover {
+    border-color: var(--color-orange);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .ab-who__jobs b {
+    font-family: var(--font-display);
+    font-stretch: 120%;
+    font-weight: 900;
+    font-size: clamp(1.75rem, 1.4vw + 1rem, 2.25rem);
+    line-height: 1;
     color: var(--color-orange);
+  }
+
+  .ab-who__jobs small {
+    margin-left: 4px;
+    font-size: 0.5em;
+    font-weight: 700;
+  }
+
+  .ab-who__jobs span {
+    font-weight: 700;
+  }
+
+  .ab-who__jobs em {
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.55);
+  }
+
+  .ab-who__partners {
+    display: grid;
+    margin: 0;
+  }
+
+  .ab-who__partners div {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .ab-who__partners dt {
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  .ab-who__partners dd {
+    margin: 0;
+    font-weight: 600;
   }
 
   .ab-who__more {
@@ -642,29 +823,114 @@ const founderCareer = [
     color: var(--color-text-muted);
   }
 
-  .ab-founder__career {
-    margin: 0;
-    padding: 8px 0 0;
+  .ab-founder__facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 8px 0 0;
+    padding: 0;
     list-style: none;
-    border-left: 2px solid var(--color-border);
+  }
+
+  .ab-founder__facts li {
+    display: grid;
+    align-content: start;
+    gap: 8px;
+    padding: 20px;
+    border-top: 3px solid var(--color-orange);
+    background: var(--color-bg);
+  }
+
+  .ab-founder__facts b {
+    font-family: var(--font-display);
+    font-stretch: 120%;
+    font-weight: 900;
+    font-size: clamp(1.625rem, 1.2vw + 1rem, 2.125rem);
+    line-height: 1;
+    color: var(--color-navy-deep);
+  }
+
+  .ab-founder__facts span {
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--color-text-muted);
+  }
+
+  .ab-founder__values {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 22px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-navy-deep);
+    font-weight: 700;
+    transition:
+      border-color var(--transition),
+      color var(--transition);
+  }
+
+  .ab-founder__values span {
+    display: grid;
+    gap: 2px;
+  }
+
+  .ab-founder__values small {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-orange-text);
+  }
+
+  .ab-founder__values :global(svg) {
+    flex: none;
+    color: var(--color-orange);
+    transition: transform var(--transition);
+  }
+
+  .ab-founder__values:hover {
+    border-color: var(--color-orange);
+  }
+
+  .ab-founder__values:hover :global(svg) {
+    transform: translateX(4px);
+  }
+
+  /* Career as stacked cards on a thin rail */
+  .ab-founder__career {
+    position: relative;
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 8px 0 0 28px;
+    list-style: none;
+  }
+
+  .ab-founder__career::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    bottom: 0;
+    left: 6px;
+    width: 2px;
+    background: var(--color-border);
   }
 
   .ab-founder__career li {
     position: relative;
     display: grid;
-    gap: 6px;
-    padding: 0 0 32px 32px;
-  }
-
-  .ab-founder__career li:last-child {
-    padding-bottom: 0;
+    gap: 4px;
+    padding: 20px 22px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
   }
 
   .ab-founder__career li::before {
     content: '';
     position: absolute;
-    top: 4px;
-    left: -7px;
+    top: 26px;
+    left: -28px;
     width: 12px;
     height: 12px;
     border-radius: 50%;
@@ -672,8 +938,21 @@ const founderCareer = [
     border: 2px solid var(--color-orange);
   }
 
-  .ab-founder__career li:last-child::before {
+  .ab-founder__career li.is-current {
+    border-color: var(--color-navy-deep);
+    background: var(--color-navy-deep);
+  }
+
+  .ab-founder__career li.is-current::before {
     background: var(--color-orange);
+  }
+
+  .ab-founder__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 6px;
   }
 
   .ab-founder__years {
@@ -685,17 +964,51 @@ const founderCareer = [
     color: var(--color-navy-deep);
   }
 
-  .ab-founder__step {
-    display: grid;
-    gap: 2px;
+  .ab-founder__tag {
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--color-bg-light);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-orange-text);
+  }
+
+  .ab-founder__job {
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--color-text);
+  }
+
+  .ab-founder__company {
     font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-navy);
+  }
+
+  .ab-founder__note {
+    font-size: 0.875rem;
     line-height: 1.5;
     color: var(--color-text-muted);
   }
 
-  .ab-founder__step b {
-    font-size: 1rem;
-    color: var(--color-text);
+  .is-current .ab-founder__years,
+  .is-current .ab-founder__job {
+    color: #fff;
+  }
+
+  .is-current .ab-founder__company {
+    color: var(--color-orange);
+  }
+
+  .is-current .ab-founder__note {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .is-current .ab-founder__tag {
+    background: var(--color-orange);
+    color: var(--color-navy-deep);
   }
 
   /* image sits on the left, text on the right */
@@ -772,167 +1085,143 @@ const founderCareer = [
     background: var(--color-bg);
   }
 
-  /* minmax(0, …) keeps the columns fixed so a wider year ("2000+") can't push the timeline line */
-  .ab-journey__inner {
+  .ab-journey__head {
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: 80px;
-  }
-
-  .ab-journey__sticky {
-    position: sticky;
-    top: calc(var(--header-h) + 80px);
-    display: grid;
+    justify-items: center;
     gap: 16px;
-    margin-top: 40px;
+    margin-bottom: clamp(40px, 5vw, 64px);
+    text-align: center;
   }
 
-  .ab-journey__current {
+  .ab-journey__head h2 {
+    max-width: 22ch;
     font-family: var(--font-display);
-    font-stretch: 125%;
-    font-weight: 900;
-    font-size: clamp(4rem, 8vw, 9rem);
-    line-height: 0.85;
-    letter-spacing: -0.04em;
-    white-space: nowrap;
+    font-stretch: 115%;
+    font-weight: 800;
+    font-size: clamp(2rem, 2.4vw + 1rem, 3.25rem);
+    line-height: 1.04;
+    letter-spacing: -0.025em;
+    color: var(--color-navy-deep);
+  }
+
+  .ab-journey__head h2 span {
     color: var(--color-navy);
   }
 
-  .ab-journey__current.is-swap {
-    animation: ab-year-in 500ms ease;
-  }
-
-  @keyframes ab-year-in {
-    from {
-      opacity: 0;
-      transform: translateY(24px);
-    }
-  }
-
-  .ab-journey__caption {
-    font-size: 0.9375rem;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--color-text-muted);
-  }
-
+  /* Centre line; cards alternate left and right of it */
   .ab-journey__list {
+    position: relative;
+    display: grid;
+    gap: 16px;
     margin: 0;
     padding: 0;
     list-style: none;
-    border-left: 2px solid var(--color-border);
+  }
+
+  .ab-journey__list::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    margin-left: -1px;
+    background: var(--color-border);
   }
 
   .ab-journey__item {
     position: relative;
-    display: grid;
-    align-content: center;
-    gap: 12px;
-    min-height: 44vh;
-    padding: 56px 0 56px 48px;
-    opacity: 0.35;
-    transition: opacity 400ms ease;
+    width: calc(50% - 36px);
+  }
+
+  .ab-journey__item:nth-child(even) {
+    justify-self: end;
+  }
+
+  /* Each card starts halfway down its neighbour on the other side, so the list is about half as tall */
+  .ab-journey__item + .ab-journey__item {
+    margin-top: -48px;
   }
 
   .ab-journey__item::before {
     content: '';
     position: absolute;
-    left: -9px;
     top: 50%;
-    width: 16px;
-    height: 16px;
+    right: -43px;
+    width: 12px;
+    height: 12px;
+    margin-top: -6px;
     border-radius: 50%;
     background: var(--color-bg);
-    border: 3px solid var(--color-border-strong);
-    transform: translateY(-50%);
-    transition:
-      background 300ms,
-      border-color 300ms;
+    border: 2px solid var(--color-orange);
   }
 
-  .ab-journey__item.is-active {
-    opacity: 1;
+  .ab-journey__item:nth-child(even)::before {
+    right: auto;
+    left: -43px;
   }
 
-  .ab-journey__item.is-active::before {
-    background: var(--color-orange);
+  .ab-journey__card {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 12px 12px 18px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: inherit;
+    text-align: right;
+    transition: border-color var(--transition);
+  }
+
+  .ab-journey__item:nth-child(even) .ab-journey__card {
+    flex-direction: row;
+    padding: 12px 18px 12px 12px;
+    text-align: left;
+  }
+
+  a.ab-journey__card:hover {
     border-color: var(--color-orange);
   }
 
-  .ab-journey__item-year {
-    font-size: 0.875rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    color: var(--color-orange-text);
-  }
-
-  .ab-journey__item h3 {
-    font-family: var(--font-display);
-    font-stretch: 112%;
-    font-weight: 800;
-    font-size: clamp(1.75rem, 1.8vw + 1rem, 2.75rem);
-    line-height: 1.05;
-    color: var(--color-navy-deep);
-  }
-
-  .ab-journey__item p {
-    max-width: 40ch;
-    font-size: 1.125rem;
-    line-height: 1.6;
-    color: var(--color-text-muted);
-  }
-
-  .ab-journey__photo {
-    position: relative;
-    display: block;
-    max-width: 520px;
-    margin-top: 12px;
-    overflow: hidden;
-    border-radius: var(--radius);
-    background: var(--color-navy-deep);
-  }
-
-  .ab-journey__photo img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
+  .ab-journey__thumb {
+    flex: none;
+    width: 84px;
+    height: 64px;
     object-fit: cover;
-    transition: transform 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    background: var(--color-bg-light);
   }
 
-  /* certificate scans are portrait: show the top of the page on navy */
-  .ab-journey__photo--cert img {
+  /* certificate scans are portrait: show the whole page */
+  .ab-journey__thumb--cert {
     object-fit: contain;
-    padding: 18px;
+    padding: 4px;
   }
 
-  .ab-journey__photo span {
-    position: absolute;
-    left: 14px;
-    bottom: 12px;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 7px 12px;
-    background: var(--color-orange);
+  .ab-journey__text {
+    flex: 1;
+    display: grid;
+    gap: 3px;
+  }
+
+  .ab-journey__year {
+    font-family: var(--font-display);
+    font-stretch: 120%;
+    font-weight: 900;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--color-navy);
+  }
+
+  .ab-journey__text b {
+    font-size: 0.9375rem;
     color: var(--color-navy-deep);
-    font-size: 0.8125rem;
-    font-weight: 700;
-    opacity: 0;
-    transform: translateY(6px);
-    transition:
-      opacity var(--transition),
-      transform var(--transition);
   }
 
-  .ab-journey__photo:hover img {
-    transform: scale(1.05);
-  }
-
-  .ab-journey__photo:hover span,
-  .ab-journey__photo:focus-visible span {
-    opacity: 1;
-    transform: none;
+  .ab-journey__text span:last-child {
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--color-text-muted);
   }
 
   /* 4. Values */
@@ -1262,7 +1551,8 @@ const founderCareer = [
 
   /* Responsive */
   @media (max-width: 1024px) {
-    .ab-who__inner {
+    .ab-who__inner,
+    .ab-who__details {
       grid-template-columns: 1fr;
     }
 
@@ -1281,26 +1571,33 @@ const founderCareer = [
       grid-template-columns: 1fr;
     }
 
-    .ab-journey__inner {
-      grid-template-columns: 1fr;
-      gap: 24px;
+    /* One column: the line moves to the left edge */
+    .ab-journey__list::before {
+      left: 6px;
     }
 
-    .ab-journey__sticky {
-      display: none;
+    .ab-journey__item,
+    .ab-journey__item:nth-child(even) {
+      justify-self: stretch;
+      width: auto;
+      margin-left: 28px;
     }
 
-    .ab-journey__item {
-      min-height: 0;
-      padding-block: 28px;
-      opacity: 1;
+    .ab-journey__item + .ab-journey__item {
+      margin-top: 0;
     }
 
-    .ab-journey__item::before {
-      top: 36px;
-      transform: none;
-      background: var(--color-orange);
-      border-color: var(--color-orange);
+    .ab-journey__item::before,
+    .ab-journey__item:nth-child(even)::before {
+      right: auto;
+      left: -28px;
+    }
+
+    .ab-journey__card,
+    .ab-journey__item:nth-child(even) .ab-journey__card {
+      flex-direction: row;
+      padding: 12px 18px 12px 12px;
+      text-align: left;
     }
 
     .ab-values__list {
@@ -1348,8 +1645,20 @@ const founderCareer = [
       white-space: normal;
     }
 
-    .ab-who__sectors {
+    .ab-who__works,
+    .ab-who__partners div,
+    .ab-founder__facts {
       grid-template-columns: 1fr;
+    }
+
+    .ab-founder__facts li {
+      grid-template-columns: 5.5rem 1fr;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .ab-who__partners div {
+      gap: 2px;
     }
 
     .ab-values__list {

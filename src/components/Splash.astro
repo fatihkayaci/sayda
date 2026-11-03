@@ -26,7 +26,7 @@ import site from '../data/site.json';
       seen = !!sessionStorage.getItem('sayda-splash');
       sessionStorage.setItem('sayda-splash', '1');
     } catch (e) {}
-    // The hero waits for this before starting its first zoom, so it isn't spent behind the splash.
+    // The hero waits for this before starting its slide timer, so the first slide isn't spent behind the splash.
     var done = function () {
       window.__saydaSplashDone = true;
       window.dispatchEvent(new Event('sayda:splash-done'));

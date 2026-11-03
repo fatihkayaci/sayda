@@ -3,14 +3,17 @@ import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import SectionHead from '../../components/SectionHead.astro';
 import NewsletterBand from '../../components/NewsletterBand.astro';
-import posts from '../../data/blog.json';
+import blogPosts from '../../data/blog.json';
 import site from '../../data/site.json';
 import { articleLd as buildArticleLd, breadcrumbLd as buildBreadcrumbLd } from '../../utils/schema';
-import { blogCategoryLabel, readMinutes as postReadMinutes, type BlogBlock } from '../../utils/blog';
+import { blogCategoryLabel, readMinutes as postReadMinutes, type BlogBlock, type BlogPost } from '../../utils/blog';
+
+const posts = blogPosts as BlogPost[];
 import { formatNewsDate } from '../../utils/news';
 
 export function getStaticPaths() {
-  return posts.map((post) => ({
+  // getStaticPaths runs on its own, so it reads blog.json directly rather than the `posts` const below.
+  return (blogPosts as BlogPost[]).map((post) => ({
     params: { slug: post.slug },
     props: { post },
   }));

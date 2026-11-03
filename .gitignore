@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # SMTP password for form.php (lives only on the server)
 public/form-config.php
+
+# Local backups of replaced content (hero photos, blog drafts); the originals are in git history
+archive/

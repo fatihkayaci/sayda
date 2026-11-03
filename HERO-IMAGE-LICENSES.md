@@ -1,6 +1,6 @@
 # Ana sayfa hero görselleri — lisans / izin takibi
 
-Ana sayfa slider'ındaki (`src/components/home/Hero.astro`) 5 görselin hepsi
+Ana sayfa slider'ındaki (`src/components/home/Hero.astro`) aşağıdaki 8 görselin hepsi
 projenin işvereninin, geliştiricisinin ya da mimarının web sitesinden alındı.
 Hiçbiri serbest lisanslı değil, **kullanım izni alınması gerekiyor.** İzin
 gelene kadar her slaytta görselin sahibi sağ altta kaynak olarak yazıyor.
@@ -10,13 +10,21 @@ en garantisi).
 
 | # | Proje | Dosya | Görselin sahibi | Kaynak sayfa | Orijinal dosya | İzin |
 |---|-------|-------|-----------------|--------------|----------------|------|
-| 1 | Büyükyalı | `public/img/home/hero-buyukyali-tower.webp` | Chapman Taylor (mimar). İşveren: Özak GYO – Yenigün – Ziylan ortaklığı | https://www.chapmantaylor.com/projects/buyukyali | `Buyukyali_2021_L_K_6478.JPG` (2048×1505) | Bekliyor |
+| 1 | Büyükyalı | `public/img/home/hero-buyukyali.webp` (kuşbakışı render, 2026-11-03'ten beri; önceki gece kulesi `hero-buyukyali-tower.webp` hâlâ og:image) | Chapman Taylor (mimar). İşveren: Özak GYO – Yenigün – Ziylan ortaklığı | https://www.chapmantaylor.com/news/buyukyali-residential-mega-project-in-istanbul-progressing-well | 1500×1000 | Bekliyor |
 | 2 | Vadistanbul | `public/img/home/hero-vadistanbul-bulvar.webp` | Artaş Holding (Artaş – İnvest Adi Ortaklığı) | https://www.artasholding.com/tr-tr/proje/vadistanbul-bulvar/ | `https://www.artasholding.com/Images/Photos/6216f6b3-c047-45b6-9779-2ab9639f7d3e.jpg` (2000×1100) | Bekliyor |
 | 3 | Gaziantep Şehir Hastanesi | `public/img/home/hero-gaziantep-hospital.webp` | Meridiam (proje ortağı; ortak: Rönesans) | https://www.meridiam.com/assets/gaziantep-hospital-turkey/ | `https://www.meridiam.com/wp-content/uploads/2023/09/Gaziantep-GSHDRONE14.jpg` (2048×1152) | Bekliyor |
 | 4 | Referans Beşiktaş | `public/img/home/hero-referans-besiktas.webp` | Kiler GYO (render) | https://www.referansbesiktas.com/ | `https://www.referansbesiktas.com/images/proje-cover.jpg` (1627×1017) | Bekliyor |
 | 5 | Referans Kartal Loca | `public/img/home/hero-referans-kartal-loca.webp` | Kiler GYO | https://referanskartalloca.com.tr/ | `https://referanskartalloca.com.tr/wp-content/themes/referanskartalloca/img/banner-1920x800px-design-min.jpg` (1920×800, soldaki "Güven veren…" rozeti kırpıldı) | Bekliyor |
+| 6 | Varyap Meridian | `public/img/home/hero-varyap-meridian.webp` | Varyap (render) | https://www.varyap.com/proje/varyap-meridian | `https://www.varyap.com/images/projects/varyap-meridian.jpg` (1920×950) | Bekliyor |
+| 7 | Yasmin Resort | `public/img/home/hero-yasmin-resort.webp` | Yasmin Bodrum Resort | https://yasminbodrum.com/ | `https://yasminbodrum.com/img/e30bb8ae6255c3da.webp` (2560×1600) | Bekliyor |
 
 Notlar:
+
+- 6 ve 7 (2026-11-03) eski sitedeki 1349px'lik Sayda fotoğraflarının yerine,
+  aynı projelerin daha büyük görselleri olarak kondu (firma "internetten bulun" dedi).
+  Eski hâlleri `archive/hero-2026-11-02/images/` altında. Terrace Bahçe'de Tiba görseli
+  denendi, beğenilmedi; eski akşam fotoğrafı geri kondu. Referans Güneşli için
+  daha büyüğü bulunamadı, eski sitedeki Sayda görseli (1349px) duruyor.
 
 - 4 ve 5 aynı işveren (Kiler GYO), tek yazıyla ikisi için izin istenebilir.
 - 4 numara bir render, gerçek fotoğraf değil.
@@ -56,11 +64,11 @@ Her kapağın `-960.webp` ve `-640.webp` küçük kopyaları da var.
 | 9 | NİDAPARK İSTİNYE SATIŞ OFİSİ PROJESİ | `public/img/projects/nidapark-istinye-satis-ofisi/nidapark-istinye-satis-ofisi-cover.webp` | Nidapark İstinye | https://www.nidaparkistinye.com/tr | https://www.nidaparkistinye.com/assets/img/dis-mekan/nidapark_istinye_vadi.jpg | Bekliyor |
 | 10 | OMSAN TUZLA LOJİSTİK MERKEZİ | `public/img/projects/omsan-depo-lojistik-merkezi/omsan-depo-lojistik-merkezi-cover.webp` | Akyürek Elmas Mimarlık | https://www.caglaakyurek.com/portfolio/omsan-lojistik-merkezi/ | https://www.caglaakyurek.com/img/cagla-akyurek-mimarlik-omsan-lojistik-merkezi-0.jpg | Bekliyor |
 | 11 | REFERANS BEŞİKTAŞ PROJESİ İNCE İŞLERİ BİZ YAPIYORUZ | `public/img/projects/referans-besiktas-abbasaga/referans-besiktas-abbasaga-cover.webp` | Kiler GYO | https://www.referansbesiktas.com/ | https://www.referansbesiktas.com/images/proje-cover.jpg | Bekliyor |
-| 13 | REFERANS KARTAL LOCA PROJESİ 1. ETAP | `public/img/projects/referans-kartal-loca-1/referans-kartal-loca-1-cover.webp` | Kiler GYO | https://referanskartalloca.com.tr/ | https://referanskartalloca.com.tr/wp-content/themes/referanskartalloca/img/gallery/img1-h.jpg | Bekliyor |
+| 13 | REFERANS KARTAL LOCA PROJESİ 1. ETAP | `public/img/projects/referans-kartal-loca-1/referans-kartal-loca-1-cover.webp` | Kiler GYO | https://referanskartalloca.com.tr/ | https://referanskartalloca.com.tr/wp-content/themes/referanskartalloca/img/gallery/img1-h.jpg (gündüz, iki kule; 2026-11-03'ten beri, 2. etapla aynı olmasın diye) | Bekliyor |
 | 14 | REFERANS KARTAL LOCA PROJESİ 2. ETAP | `public/img/projects/referans-kartal-loca-2/referans-kartal-loca-2-cover.webp` | Kiler GYO | https://referanskartalloca.com.tr/ | https://referanskartalloca.com.tr/wp-content/themes/referanskartalloca/img/banner-1920x800px-design-min.jpg | Bekliyor |
 | 15 | RÖNESANS SAMSUN AVM PROJESİ (PİAZZA AVM) | `public/img/projects/piazza-avm-anamon-otel/piazza-avm-anamon-otel-cover.webp` | Rönesans Gayrimenkul | https://rgy.com.tr/portfoy/samsun-piazza | https://rgy.com.tr/content/files/kapak-694565de01b3e61208.40013120.webp | Bekliyor |
 | 16 | SULTANBEYLİ AVM & OFİS PROJESİ (ATLAS PARK AVM) | `public/img/projects/atlas-park-avm-ofis/atlas-park-avm-ofis-cover.webp` | Ergün Mimarlık | https://www.ergunmimarlik.com.tr/proje-detay/AtlasAVM | https://www.ergunmimarlik.com.tr/upload/atlas_9.jpg | Bekliyor |
-| 17 | SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-cover.webp` | flowcomm, CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dolmabah%C3%A7e_Mosque_and_S%C3%BCzer_Plaza_in_the_background.jpg | https://commons.wikimedia.org/wiki/File:Dolmabah%C3%A7e_Mosque_and_S%C3%BCzer_Plaza_in_the_background.jpg | Serbest lisans (CC BY 2.0), kaynak yazılı |
+| 17 | SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-cover.webp` | Matti Blume, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Suzer_Plaza,_Istanbul_(P1100211).jpg | 2764×3453 orijinalden 3:2 kırpıldı (2026-11-03; önceki kapak flowcomm fotoğrafı artık galeride `ext-07`) | Serbest lisans (CC BY 2.0), kaynak yazılı |
 | 18 | TERRACE BAHCE PROJESİ | `public/img/projects/terrace-bahce-konut/terrace-bahce-konut-cover.webp` | Tiba | https://tiba.com.tr/projeler/inanlar-insaat-a-s-2/ | https://tiba.com.tr/wp-content/uploads/2014/11/inanlar-03.jpg | Bekliyor |
 | 19 | Torun Tower Ofis Projesi | `public/img/projects/torun-tower-ofis/torun-tower-ofis-cover.webp` | PMO | https://www.pmo.com.tr/torun-tower | https://static.wixstatic.com/media/e69d95_df9490392633431e9b86d04d4816e46e~mv2_d_1500_1726_s_2.jpg | Bekliyor |
 | 20 | VADİSTANBUL PROJESİ 3. ETABI | `public/img/projects/vadistanbul/vadistanbul-cover.webp` | Artaş Holding | https://www.artasholding.com/tr-tr/proje/vadistanbul-bulvar/ | https://www.artasholding.com/Images/Photos/c92f0a19-3bee-4ef8-8463-923bf19abe3f.jpg | Bekliyor |
@@ -178,7 +186,7 @@ yeterli.
 | Gaziantep Entegre Sağlık Kampüsü Projesi | `public/img/projects/gaziantep-entegre-saglik-kampusu/gaziantep-entegre-saglik-kampusu-ext-04.webp` | YG01, CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gaziantep_City_Hospital.IMG_2273.jpg | — | Serbest lisans, kaynak yazılı |
 | Gaziantep Entegre Sağlık Kampüsü Projesi | `public/img/projects/gaziantep-entegre-saglik-kampusu/gaziantep-entegre-saglik-kampusu-ext-05.webp` | YG01, CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gaziantep_City_Hospital.IMG_2261.jpg | — | Serbest lisans, kaynak yazılı |
 | SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-01.webp` | Mimar77, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Suzer_2.jpg | — | Serbest lisans, kaynak yazılı |
-| SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-02.webp` | Matti Blume, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Suzer_Plaza,_Istanbul_(P1100211).jpg | — | Serbest lisans, kaynak yazılı |
+| SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-07.webp` | flowcomm, CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dolmabah%C3%A7e_Mosque_and_S%C3%BCzer_Plaza_in_the_background.jpg | — | Serbest lisans, kaynak yazılı |
 | SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-03.webp` | Николай Максимович, CC BY 3.0 | https://commons.wikimedia.org/wiki/File:S%C3%BCzer_Plaza,_Istanbul,_Turkey_-_panoramio.jpg | — | Serbest lisans, kaynak yazılı |
 | SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-04.webp` | Francesco Bini, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Veduta_dal_bosforo,_moschea_di_Dolmabah%C3%A7e_e_grattacielo_di_S%C3%BCzer_Plaza_Ritz-Carlton.jpg | — | Serbest lisans, kaynak yazılı |
 | SÜZER PLAZA OFİS PROJESİ | `public/img/projects/suzer-plaza-ofis/suzer-plaza-ofis-ext-05.webp` | TheRunnerUp, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2014-04-12_Dolmabah%C3%A7e-Palast_Hotel_Ritz-Carlton.jpg | — | Serbest lisans, kaynak yazılı |
@@ -224,7 +232,7 @@ yukarıdaki kapak tablosunda aynı projeye ait satırların yerine geçer.**
 | M1 REAL AVM GENİŞLETME PROJESİ | `public/img/projects/m1-real-avm/m1-real-avm-cover.webp` | Fiba Commercial Properties | https://fibacp.com.tr/portfolio/m1-adana-avm/ | https://fibacp.com.tr/wp-content/uploads/2026/08/M1-ADANA-scaled.jpg | Bekliyor |
 | KİLER BEŞİKTAŞ ABBASAĞA KONUT PROJESİ SATIŞ OFİSİ BİZ YAPIYORUZ | `public/img/projects/kiler-besiktas-abbasaga-satis-ofisi/kiler-besiktas-abbasaga-satis-ofisi-cover.webp` | Kültür Envanteri | https://kulturenvanteri.com/yer/suslu-karakol/ | https://cdn.kulturenvanteri.com/wp-content/uploads/2023/01/Suslu-Karakol.jpg | Bekliyor |
 | DİMAŞ ANTREPO PROJESİ | `public/img/projects/dimas-antrepo/dimas-antrepo-cover.webp` | DEA Yapı | https://deayapi.com/projeler/dimas-tepeoren-lojistik-antrepo-anahtar-teslimi-i-nsaati/ | https://deayapi.com/wp-content/uploads/2026/04/b-dimas-tepeoren-lojistik-antrepo-insaati-16123491296117.jpg | Bekliyor |
-| REFERANS KARTAL LOCA PROJESİ 1. ETAP | `public/img/projects/referans-kartal-loca-1/referans-kartal-loca-1-cover.webp` | Kiler GYO | https://referanskartalloca.com.tr/ | 2. etapla aynı gece görseli (banner-1920x800px-design-min.jpg) | Bekliyor |
+| REFERANS KARTAL LOCA PROJESİ 1. ETAP | `public/img/projects/referans-kartal-loca-1/referans-kartal-loca-1-cover.webp` | Kiler GYO | https://referanskartalloca.com.tr/ | img1-h.jpg (gündüz, iki kule) | Bekliyor |
 | TERRACE BAHCE PROJESİ | `public/img/projects/terrace-bahce-konut/terrace-bahce-konut-cover.webp` | Tiba | https://tiba.com.tr/projeler/inanlar-insaat-a-s-2/ | https://tiba.com.tr/wp-content/uploads/2014/11/inanlar-03.jpg | Bekliyor |
 | NİDAPARK İSTİNYE SATIŞ OFİSİ PROJESİ | `public/img/projects/nidapark-istinye-satis-ofisi/nidapark-istinye-satis-ofisi-cover.webp` | Nidapark İstinye | https://www.nidaparkistinye.com/tr | https://www.nidaparkistinye.com/assets/img/dis-mekan/nidapark_istinye_vadi.jpg | Bekliyor |
 

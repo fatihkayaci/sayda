@@ -19,9 +19,11 @@ interface Props {
   hideCtaBanner?: boolean;
   jsonLd?: object[];
   publishedTime?: string;
+  /** Header floats transparently over the page's first section (home hero) until the page scrolls. */
+  overlayHeader?: boolean;
 }
 
-const { title, description, organizationSchema, ogImage, hideCtaBanner, jsonLd, publishedTime } = Astro.props;
+const { title, description, organizationSchema, ogImage, hideCtaBanner, jsonLd, publishedTime, overlayHeader } = Astro.props;
 ---
 
 <!doctype html>
@@ -49,7 +51,7 @@ const { title, description, organizationSchema, ogImage, hideCtaBanner, jsonLd, 
       )
     }
   </head>
-  <body>
+  <body class:list={{ 'overlay-header': overlayHeader }}>
     <Splash />
     <Header transition:persist />
     <main>

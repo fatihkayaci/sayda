@@ -40,5 +40,16 @@
     { "employer": "İş-Koray G.M.Y.O.", "project": "Kasaba" },
     { "employer": "Maya İnşaat A.Ş.", "project": "Etiler Residence" },
     { "employer": "Sinpaş Yapı Endüstri A.Ş.", "project": "Aqua Manors" }
+  ],
+  "_solutionPartnersSource": "Şirket kataloğu (public/katalog.pdf), s. 3: Çözüm Ortaklarımız.",
+  "solutionPartners": [
+    { "category": "Gazbeton, tuğla", "brands": "Ytong, Akg, Kilsan" },
+    { "category": "Alçı ve çimento esaslı sıva ve levhalar", "brands": "Dalsan, Knauf, Entegre, Rigips, ABS" },
+    { "category": "Boya ve mantolama", "brands": "Filli Boya, Polisan, DYO, CBS, Jotun, Baumit" },
+    { "category": "Yapı kimyasalları", "brands": "BASF, Bostik, Henkel, Köster, Weber, Conica" },
+    { "category": "Demir profil", "brands": "Yücel Boru, Tosçelik" },
+    { "category": "Isı yalıtım levha", "brands": "Mardav, İzocam, Özpor" },
+    { "category": "Alüminyum", "brands": "Assaş Alüminyum" },
+    { "category": "Çatı örtüsü", "brands": "Braas, Ondülin, Yalteks, Standart" }
   ]
 }
