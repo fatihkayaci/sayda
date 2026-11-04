@@ -55,17 +55,14 @@ const format = (n: number, decimals: number) =>
 <section class="projects-hero" data-projects-hero>
   <div class="projects-hero__media" aria-hidden="true">
     {
-      slides.map((slide, i) => (
-        <img
-          class:list={{ 'is-on': i === 0 }}
-          src={slide.image}
-          srcset={srcset(slide.image, 960, 1920)}
-          sizes="100vw"
-          alt=""
-          fetchpriority={i === 0 ? 'high' : undefined}
-          loading={i === 0 ? undefined : 'lazy'}
-        />
-      ))
+      slides.map((slide, i) =>
+        i === 0 ? (
+          <img class="is-on" src={slide.image} srcset={srcset(slide.image, 960, 1920)} sizes="100vw" alt="" fetchpriority="high" />
+        ) : (
+          // Fetched by the script just before its turn, so it doesn't compete with the first photo (LCP).
+          <img data-src={slide.image} data-srcset={srcset(slide.image, 960, 1920)} sizes="100vw" alt="" />
+        )
+      )
     }
   </div>
 
@@ -232,11 +229,24 @@ const format = (n: number, decimals: number) =>
       if (images.length < 2 || heroTimers.has(hero)) return;
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
+      const load = (i: number) => {
+        const img = images[i % images.length] as HTMLImageElement;
+        if (!img.dataset.src) return;
+        img.srcset = img.dataset.srcset ?? '';
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      };
+      const loadNext = () => setTimeout(() => load(1), 3000);
+      if (document.readyState === 'complete') loadNext();
+      else window.addEventListener('load', loadNext, { once: true });
+
       let current = 0;
       heroTimers.set(
         hero,
         window.setInterval(() => {
           current = (current + 1) % images.length;
+          load(current);
+          load(current + 1);
           [images, captions].forEach((list) => list.forEach((el, i) => el.classList.toggle('is-on', i === current)));
         }, 5500)
       );

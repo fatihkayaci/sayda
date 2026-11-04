@@ -5,7 +5,6 @@ import Seo from '../components/Seo.astro';
 import Header from '../components/Header.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import Footer from '../components/Footer.astro';
-import Splash from '../components/Splash.astro';
 import site from '../data/site.json';
 // Preloaded so headings don't reflow when the font swaps in (latin-ext carries ş, ğ, İ, ı).
 import archivoLatin from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
@@ -52,7 +51,7 @@ const { title, description, organizationSchema, ogImage, hideCtaBanner, jsonLd, 
     }
   </head>
   <body class:list={{ 'overlay-header': overlayHeader }}>
-    <Splash />
+    {/* The intro splash (components/Splash.astro) is off: it covered the hero and cost ~5 points of mobile Lighthouse score. */}
     <Header transition:persist />
     <main>
       <slot />

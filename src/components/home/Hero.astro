@@ -24,22 +24,6 @@ interface Slide {
 //   see HERO-IMAGE-LICENSES.md. Keep the credit visible.
 const slideData: Slide[] = [
   {
-    image: '/img/home/hero-buyukyali.webp',
-    title: 'Kentsel Çözümde Güvenilir Ortak',
-    project: 'buyukyali',
-    focus: '50% 40%',
-    name: 'Büyükyalı',
-    credit: 'Görsel: Chapman Taylor',
-    creditHref: 'https://www.chapmantaylor.com/news/buyukyali-residential-mega-project-in-istanbul-progressing-well',
-  },
-  {
-    image: '/img/home/hero-referans-gunesli.webp',
-    title: 'Kentsel Dönüşümde Güvenilir Yapılar',
-    project: 'referans-gunesli',
-    focus: '50% 0%',
-    name: 'Referans Güneşli',
-  },
-  {
     image: '/img/home/hero-vadistanbul-bulvar.webp',
     title: 'Geleceği Birlikte İnşa Ediyoruz',
     project: 'vadistanbul',
@@ -56,6 +40,22 @@ const slideData: Slide[] = [
     name: 'Varyap Meridian',
     credit: 'Görsel: Varyap',
     creditHref: 'https://www.varyap.com/proje/varyap-meridian',
+  },
+  {
+    image: '/img/home/hero-buyukyali-tower.webp',
+    title: 'Kentsel Çözümde Güvenilir Ortak',
+    project: 'buyukyali',
+    focus: '50% 35%',
+    name: 'Büyükyalı',
+    credit: 'Görsel: Chapman Taylor',
+    creditHref: 'https://www.chapmantaylor.com/projects/buyukyali',
+  },
+  {
+    image: '/img/home/hero-referans-gunesli.webp',
+    title: 'Kentsel Dönüşümde Güvenilir Yapılar',
+    project: 'referans-gunesli',
+    focus: '50% 0%',
+    name: 'Referans Güneşli',
   },
   {
     image: '/img/home/hero-gaziantep-hospital.webp',
@@ -192,9 +192,22 @@ const slides = slideData.map((slide) => {
       const dur = Number(hero.dataset.interval) || 6000;
       let current = 0;
 
+      // Other slides' photos are fetched one at a time, just ahead of their turn: fetching all eight at
+      // page load competes with the first photo and Lighthouse counts it against LCP.
+      const load = (i: number) => {
+        const img = slides[(i + slides.length) % slides.length].querySelector<HTMLImageElement>('img[data-src]');
+        if (!img) return;
+        img.srcset = img.dataset.srcset ?? '';
+        img.src = img.dataset.src ?? '';
+        img.removeAttribute('data-src');
+      };
+
       const show = (next: number) => {
         const target = (next + slides.length) % slides.length;
         if (target === current) return;
+        load(target);
+        load(target + 1);
+        load(target - 1);
         // The outgoing photo stays underneath while the new one wipes in over it.
         slides.forEach((el, i) => {
           el.classList.toggle('is-leaving', i === current);
@@ -223,14 +236,10 @@ const slides = slideData.map((slide) => {
         show(current + 1);
         start();
       });
-      const loadRest = () =>
-        hero.querySelectorAll<HTMLImageElement>('img[data-src]').forEach((img) => {
-          img.srcset = img.dataset.srcset ?? '';
-          img.src = img.dataset.src ?? '';
-          img.removeAttribute('data-src');
-        });
-      if (document.readyState === 'complete') loadRest();
-      else window.addEventListener('load', loadRest, { once: true });
+      // The second photo comes in a few seconds after load, well before the first slide change (6s).
+      const loadNext = () => setTimeout(() => load(1), 3000);
+      if (document.readyState === 'complete') loadNext();
+      else window.addEventListener('load', loadNext, { once: true });
 
       hero.addEventListener('animationend', (e) => {
         const slide = (e.target as Element).closest('.hero__slide');
@@ -460,13 +469,16 @@ const slides = slideData.map((slide) => {
   .hero__shade {
     position: absolute;
     inset: 0;
+    z-index: 3;
     background: radial-gradient(ellipse 60% 45% at 50% 50%, rgba(28, 29, 46, 0.6) 0%, rgba(28, 29, 46, 0.2) 60%, rgba(28, 29, 46, 0) 100%);
     pointer-events: none;
   }
 
+  /* Slides use z-index 0–2 for the wipe; the shade, slogan and arrows sit above all of them */
   .hero__content {
     position: relative;
-    z-index: 1;
+    z-index: 4;
+    pointer-events: none;
     display: grid;
     place-items: center;
     text-align: center;
@@ -500,7 +512,7 @@ const slides = slideData.map((slide) => {
   .hero__arrow {
     position: absolute;
     top: 50%;
-    z-index: 2;
+    z-index: 5;
     display: grid;
     place-items: center;
     width: 56px;

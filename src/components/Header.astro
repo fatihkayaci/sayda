@@ -58,7 +58,10 @@ const claimedByChild = navLinks.some((item) => activeChildHref(item.children));
 <header class="header" transition:persist="sayda-header">
   <div class="header__inner">
     <a href="/" class="header__logo">
-      <img src={site.logo} alt="Sayda İnşaat" width="196" height="46" />
+      <span class="header__brand">
+        <img src={site.logo} alt="Sayda İnşaat" width="196" height="46" />
+        <span class="header__tagline">{site.foundedYear}’dan beri güvenle inşa eder</span>
+      </span>
     </a>
 
     <nav class="header__nav" id="mainMenu">
@@ -199,11 +202,28 @@ const claimedByChild = navLinks.some((item) => activeChildHref(item.children));
     clip-path: polygon(0 0, 100% 0, calc(100% - 28px) 100%, 0 100%);
   }
 
+  /* Logo with the tagline under it; the font scales with the logo so the line spans its full width */
+  .header__brand {
+    --logo-h: 40px;
+    position: relative;
+    display: grid;
+    gap: 3px;
+  }
+
   .header__logo img {
     position: relative;
     display: block;
-    height: 40px;
+    height: var(--logo-h);
     width: auto;
+  }
+
+  .header__tagline {
+    font-size: calc(var(--logo-h) * 0.267);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    color: var(--color-navy);
   }
 
   @media (min-width: 1330px) {
@@ -220,8 +240,9 @@ const claimedByChild = navLinks.some((item) => activeChildHref(item.children));
       clip-path: polygon(0 0, 100% 0, calc(100% - 44px) 100%, 0 100%);
     }
 
-    .header__logo img {
-      height: 56px;
+    .header__brand {
+      --logo-h: 52px;
+      gap: 5px;
     }
 
     .header .header__actions {

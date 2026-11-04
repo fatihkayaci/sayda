@@ -27,7 +27,7 @@ const [first] = videos;
     <div class="vid__grid">
       <div class="vid__player" data-player>
         <button type="button" class="vid__cover" data-play aria-label={`${first.title} videosunu oynat`}>
-          <img src={`/img/videos/${first.id}.webp`} alt="" data-cover-img />
+          <img src={`/img/videos/${first.id}.webp`} alt="" loading="lazy" decoding="async" data-cover-img />
           <span class="vid__play" aria-hidden="true"></span>
           <span class="vid__title" data-cover-title>{first.title}</span>
         </button>
@@ -44,7 +44,7 @@ const [first] = videos;
                 data-title={v.title}
               >
                 <span class="vid__thumb">
-                  <img src={`/img/videos/${v.id}.webp`} alt="" />
+                  <img src={`/img/videos/${v.id}.webp`} alt="" loading="lazy" decoding="async" />
                 </span>
                 <span class="vid__name">{v.title}</span>
               </button>
