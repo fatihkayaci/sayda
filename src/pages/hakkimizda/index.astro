@@ -55,7 +55,7 @@ const timeline: { year: string; title: string; text: string; image: string; href
   { year: '2019', title: 'Gaziantep Entegre Sağlık Kampüsü', text: '640.000 m², ince işler (Şubat 2018 – Haziran 2019)', ...thumbOf('gaziantep-entegre-saglik-kampusu') },
   // 2020 is NOT from a dated source: placed here at the user's request (2026-11-03) — confirm with the client.
   { year: '2020', title: 'Gaziantep Şehir Hastanesi', text: '638.000 m² ana hastane binası kuleleri, ince işler', ...thumbOf('gaziantep-sehir-hastanesi') },
-  { year: '2021', title: 'Referans Kartal Loca', text: 'Konut projesinin ince işleri', ...thumbOf('referans-kartal-loca-2') },
+  { year: '2021', title: 'Referans Kartal Loca 1 & 2', text: '1. ve 2. etap konutların ince işleri', ...thumbOf('referans-kartal-loca-1') },
   { year: '2022', title: 'Süslü Karakol', text: 'Kiler Beşiktaş satış ofisi renovasyonu', ...thumbOf('kiler-besiktas-abbasaga-satis-ofisi') },
   {
     year: '2023',
@@ -73,6 +73,8 @@ const timeline: { year: string; title: string; text: string; image: string; href
     href: '/sertifikalar',
     certificate: true,
   },
+  // No project page or photo yet (client, 2026-11-04): placeholder image until a photo arrives.
+  { year: '2026', title: 'Anadolu Hisarı Yalı Projesi', text: 'Yalı projesi', image: '/img/sayda-insaat-hero02.webp' },
 ];
 
 const expertise = [
@@ -123,27 +125,27 @@ const yearsOfExperience = new Date().getFullYear() - site.foundedYear;
 // Dates follow the old site; the company catalogue (public/katalog.pdf) has Tekfen 1992–94 and Baytur/Maya 1994–96 (to confirm).
 const founderCareer = [
   {
-    years: '1990',
+    years: '1989',
     tag: 'Eğitim',
     role: 'Mezuniyet',
     company: 'İstanbul Teknik Üniversitesi İnşaat Fakültesi',
-    note: 'Ardından Londra’da işletme master programı',
+    note: 'Ardından Londra’da İşletme ve Finans üzerine master eğitimi',
   },
   {
     years: '1991–1993',
-    tag: 'Saha',
+    tag: 'Yönetim',
     company: 'Tekfen-İmpresit Ortak Girişimi',
     note: 'T.A.G. Otoyol projesi',
   },
   {
     years: '1993–1995',
-    tag: 'Saha',
+    tag: 'Yönetim',
     company: 'Baytur İnşaat A.Ş.',
     note: 'Ataşehir projesi',
   },
   {
     years: '1995–1996',
-    tag: 'Saha',
+    tag: 'Yönetim',
     company: 'Maya İnşaat A.Ş.',
     note: 'Akatlar Mayadrom projesi',
   },
@@ -159,8 +161,8 @@ const founderCareer = [
 
 // Computed from the career dates above.
 const founderFacts = [
-  { value: '1990', label: 'İTÜ İnşaat Fakültesi mezuniyeti' },
-  { value: `${site.foundedYear - 1991} yıl`, label: 'Tekfen, Baytur ve Maya’da şantiye deneyimi' },
+  { value: '1989', label: 'İTÜ İnşaat Mühendisliği mezuniyeti' },
+  { value: `${site.foundedYear - 1991} yıl`, label: 'Tekfen, Baytur ve Maya’da proje yönetimi deneyimi' },
   { value: `${yearsOfExperience} yıl`, label: 'Sayda’nın kurucusu ve genel müdürü' },
 ];
 ---
@@ -310,14 +312,15 @@ const founderFacts = [
           </div>
         </div>
         <p class="ab-founder__text">
-          Şirketin kurucusu ve genel müdürü Ali Orhan Onur, 1990 yılında İstanbul Teknik Üniversitesi İnşaat
-          Fakültesi’nden mezun olmuştur. Londra’da işletme master programını tamamladıktan sonra ülkesinde inşaat
-          sektöründe çalışmalarına başlamıştır.
+          1966 İstanbul doğumlu olan Ali Orhan Onur orta öğrenimini Kabataş Erkek Lisesi’nde, yüksek öğrenimini
+          İstanbul Teknik Üniversitesi İnşaat Mühendisliği’nde yapmıştır. Üniversiteden mezun olduktan sonra
+          Londra’da İşletme ve Finans üzerine master eğitimi yapmıştır.
         </p>
         <p class="ab-founder__text">
-          1991–1993 yılları arasında Tekfen-İmpresit Ortak Girişimi’nin T.A.G. Otoyol projesinde, ardından 1993–1995
-          yılları arasında Baytur İnşaat A.Ş.’de, 1995–1996 yılları arasında ise Maya İnşaat A.Ş.’de görev yapmıştır.
-          {site.foundedYear}’da kurmuş olduğu Sayda İnşaat’ta çalışmalarına devam etmektedir.
+          Türkiye’ye döndükten sonra 1991–1993 yılları arasında Tekfen-İmpresit Ortak Girişimi’nin T.A.G. Otoyol
+          projesinde, ardından 1993–1995 yılları arasında Baytur İnşaat A.Ş.’de, 1995–1996 yılları arasında ise Maya
+          İnşaat A.Ş.’de üst düzey görevlerde bulunmuştur. Bilgi ve tecrübesiyle {site.foundedYear}’da kurmuş olduğu
+          Sayda İnşaat’ta çalışmalarına devam etmektedir.
         </p>
 
         <ul class="ab-founder__facts">
