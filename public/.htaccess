@@ -23,6 +23,18 @@ RewriteRule ^rehber/?$ /blog/ [R=301,L]
 RewriteRule ^rehber/(.*)$ /blog/$1 [R=301,L]
 RewriteRule ^kentsel-donusum/?$ /faaliyet-alanlari/kentsel-donusum/ [R=301,L]
 
+# İlk taslak blog yazıları (2026-11'de kaldırıldı) en yakın yeni yazıya
+RewriteRule ^blog/6306-sayili-kentsel-donusum-kanunu-nedir/?$ /blog/6306-sayili-kanun-nedir/ [R=301,L]
+RewriteRule ^blog/riskli-yapi-tespiti-nasil-yapilir/?$ /blog/riskli-yapi-tespit-raporu-kac-gunde-cikar/ [R=301,L]
+RewriteRule ^blog/kat-karsiligi-insaat-sozlesmesinde-dikkat-edilmesi-gerekenler/?$ /blog/kentsel-donusumde-muteahhit-nasil-secilir/ [R=301,L]
+
+# Eski WordPress dönemi adresleri (?page_id=...) ana sayfaya
+RewriteCond %{QUERY_STRING} (^|&)page_id=
+RewriteRule ^$ /? [R=301,L]
+
+# Siteye hiç ait olmamış spam adresler: kalıcı olarak yok (410)
+RewriteRule ^vrmak/ - [G,L]
+
 # Hizmetler bölümü Faaliyet Alanları adını aldı (2026-10)
 RewriteRule ^hizmetler/otel-renovasyonu/?$ /faaliyet-alanlari/bina-ve-tesis-renovasyonu/ [R=301,L]
 RewriteRule ^hizmetler/?$ /faaliyet-alanlari/ [R=301,L]
