@@ -5,8 +5,8 @@ import SectionHead from '../../components/SectionHead.astro';
 import NewsletterBand from '../../components/NewsletterBand.astro';
 import blogPosts from '../../data/blog.json';
 import site from '../../data/site.json';
-import { articleLd as buildArticleLd, breadcrumbLd as buildBreadcrumbLd } from '../../utils/schema';
-import { blogCategoryLabel, readMinutes as postReadMinutes, type BlogBlock, type BlogPost } from '../../utils/blog';
+import { articleLd as buildArticleLd, breadcrumbLd as buildBreadcrumbLd, faqLd } from '../../utils/schema';
+import { blogCategoryLabel, inline, plain, readMinutes as postReadMinutes, type BlogBlock, type BlogPost } from '../../utils/blog';
 
 const posts = blogPosts as BlogPost[];
 import { formatNewsDate } from '../../utils/news';
@@ -68,6 +68,10 @@ const breadcrumbLd = buildBreadcrumbLd(
   [{ label: 'Ana Sayfa', href: '/' }, { label: 'Blog', href: '/blog' }, { label: post.title }],
   pagePath
 );
+const faqItems = blocks.flatMap((block) =>
+  block.type === 'faq' ? block.items.map((item) => ({ question: plain(item.question), answer: plain(item.answer) })) : []
+);
+const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] : [articleLd, breadcrumbLd];
 ---
 
 <Layout
@@ -75,7 +79,7 @@ const breadcrumbLd = buildBreadcrumbLd(
   description={seoDescription}
   ogImage={post.image}
   publishedTime={post.date}
-  jsonLd={[articleLd, breadcrumbLd]}
+  jsonLd={jsonLd}
 >
   <article>
     <header class="gd-head">
@@ -155,7 +159,7 @@ const breadcrumbLd = buildBreadcrumbLd(
             blocks.map((block) => {
               switch (block.type) {
                 case 'lead':
-                  return <p class="gd-content__lead">{block.text}</p>;
+                  return <p class="gd-content__lead" set:html={inline(block.text)} />;
                 case 'heading':
                   return (
                     <h2 id={slugify(block.text)} class="gd-content__heading">
@@ -173,7 +177,7 @@ const breadcrumbLd = buildBreadcrumbLd(
                   return (
                     <div class="gd-note">
                       <span class="gd-note__label">Not</span>
-                      <p>{block.text}</p>
+                      <p set:html={inline(block.text)} />
                     </div>
                   );
                 case 'steps':
@@ -184,14 +188,62 @@ const breadcrumbLd = buildBreadcrumbLd(
                           <span class="gd-steps__num">{String(index + 1).padStart(2, '0')}</span>
                           <span>
                             {item.title && <strong>{item.title}</strong>}
-                            {item.text}
+                            <Fragment set:html={inline(item.text)} />
                           </span>
                         </li>
                       ))}
                     </ol>
                   );
+                case 'list':
+                  return (
+                    <ul class="gd-list">
+                      {block.items.map((item) => (
+                        <li set:html={inline(item)} />
+                      ))}
+                    </ul>
+                  );
+                case 'table':
+                  return (
+                    <div class="gd-table">
+                      <table>
+                        <thead>
+                          <tr>
+                            {block.head.map((cell) => (
+                              <th scope="col" set:html={inline(cell)} />
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {block.rows.map((row) => (
+                            <tr>
+                              {row.map((cell) => (
+                                <td set:html={inline(cell)} />
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                case 'faq':
+                  return (
+                    <div class="gd-faq">
+                      {block.items.map((item) => (
+                        <details>
+                          <summary set:html={inline(item.question)} />
+                          <p set:html={inline(item.answer)} />
+                        </details>
+                      ))}
+                    </div>
+                  );
+                case 'sources':
+                  return (
+                    <p class="gd-sources">
+                      <strong>Kaynaklar:</strong> <Fragment set:html={inline(block.text)} />
+                    </p>
+                  );
                 default:
-                  return <p>{block.text}</p>;
+                  return <p set:html={inline(block.text)} />;
               }
             })
           }
@@ -576,6 +628,119 @@ const breadcrumbLd = buildBreadcrumbLd(
     margin-bottom: 4px;
     font-weight: 700;
     color: var(--color-navy-deep);
+  }
+
+  .gd-content p :global(a),
+  .gd-content li :global(a),
+  .gd-content td :global(a) {
+    color: var(--color-navy);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--color-orange);
+    text-underline-offset: 3px;
+  }
+
+  .gd-content :global(strong) {
+    color: var(--color-navy-deep);
+  }
+
+  .gd-list {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding-left: 22px;
+    list-style: disc;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--color-text-muted);
+  }
+
+  .gd-list li::marker {
+    color: var(--color-orange-dark);
+  }
+
+  .gd-table {
+    overflow-x: auto;
+    border-top: 2px solid var(--color-navy-deep);
+  }
+
+  .gd-table table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+  }
+
+  .gd-table th {
+    padding: 14px 16px 14px 0;
+    border-bottom: 1px solid var(--color-border-strong);
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-navy);
+  }
+
+  .gd-table td {
+    padding: 14px 16px 14px 0;
+    border-bottom: 1px solid var(--color-border-strong);
+    vertical-align: top;
+    color: var(--color-text-muted);
+  }
+
+  .gd-table td:first-child {
+    font-weight: 700;
+    color: var(--color-navy-deep);
+  }
+
+  .gd-faq {
+    border-top: 2px solid var(--color-navy-deep);
+  }
+
+  .gd-faq details {
+    border-bottom: 1px solid var(--color-border-strong);
+  }
+
+  .gd-faq summary {
+    position: relative;
+    padding: 18px 40px 18px 0;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--color-navy-deep);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .gd-faq summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .gd-faq summary::after {
+    content: '+';
+    position: absolute;
+    top: 14px;
+    right: 4px;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--color-orange-dark);
+  }
+
+  .gd-faq details[open] summary::after {
+    content: '−';
+  }
+
+  .gd-content .gd-faq p {
+    padding-bottom: 18px;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .gd-content .gd-sources {
+    font-size: 0.875rem;
+    line-height: 1.7;
   }
 
   .gd-cta {

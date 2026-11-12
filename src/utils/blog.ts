@@ -1,6 +1,7 @@
 export const blogCategories: { key: string; label: string }[] = [
   { key: 'kentsel-donusum', label: 'Kentsel Dönüşüm' },
   { key: 'kat-karsiligi', label: 'Kat Karşılığı' },
+  { key: 'muteahhitlik', label: 'Müteahhitlik' },
 ];
 
 export const blogCategoryLabel: Record<string, string> = Object.fromEntries(
@@ -8,13 +9,46 @@ export const blogCategoryLabel: Record<string, string> = Object.fromEntries(
 );
 
 // Post bodies live in `blog.json` as blocks; a post may override its reading time with `readMinutes`.
+// Text may carry **bold** and [links](/path); render it with `inline()`.
 export type BlogBlock =
-  | { type: 'lead' | 'p' | 'heading' | 'note'; text: string }
+  | { type: 'lead' | 'p' | 'heading' | 'note' | 'sources'; text: string }
   | { type: 'quote'; text: string; author?: string }
-  | { type: 'steps'; items: { title?: string; text: string }[] };
+  | { type: 'steps'; items: { title?: string; text: string }[] }
+  | { type: 'list'; items: string[] }
+  | { type: 'table'; head: string[]; rows: string[][] }
+  | { type: 'faq'; items: { question: string; answer: string }[] };
 
-const blockText = (block: BlogBlock) =>
-  block.type === 'steps' ? block.items.map((i) => `${i.title ?? ''} ${i.text}`).join(' ') : block.text;
+const blockText = (block: BlogBlock): string => {
+  switch (block.type) {
+    case 'steps':
+      return block.items.map((i) => `${i.title ?? ''} ${i.text}`).join(' ');
+    case 'list':
+      return block.items.join(' ');
+    case 'table':
+      return [block.head, ...block.rows].flat().join(' ');
+    case 'faq':
+      return block.items.map((i) => `${i.question} ${i.answer}`).join(' ');
+    default:
+      return block.text;
+  }
+};
+
+const escapeHtml = (text: string) =>
+  text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Turns the small markup used in blog.json (**bold**, [text](href)) into HTML; everything else is escaped. */
+export function inline(text: string): string {
+  return escapeHtml(text)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label: string, href: string) =>
+      href.startsWith('/')
+        ? `<a href="${href}">${label}</a>`
+        : `<a href="${href}" target="_blank" rel="noopener">${label}</a>`
+    );
+}
+
+/** Plain text of inline markup, for JSON-LD and other places that take no HTML. */
+export const plain = (text: string) => text.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 
 export function readMinutes(post: { blocks: unknown[]; readMinutes?: number }): number {
   if (post.readMinutes) return post.readMinutes;
@@ -22,7 +56,7 @@ export function readMinutes(post: { blocks: unknown[]; readMinutes?: number }): 
   return Math.max(1, Math.round(words / 200));
 }
 
-// Shape of a post in `blog.json` (typed here so the pages still compile while the list is empty).
+// Shape of a post in `blog.json`.
 export interface BlogPost {
   slug: string;
   title: string;

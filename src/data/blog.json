@@ -1,1 +1,942 @@
-[]
+[
+  {
+    "slug": "6306-sayili-kanun-nedir",
+    "title": "6306 Sayılı Kanun Nedir?",
+    "seoTitle": "6306 Sayılı Kanun Nedir? Hak Sahipleri ve Destekler (2026)",
+    "seoDescription": "6306 sayılı kanun riskli binaların yenilenmesini düzenler. Kimler hak sahibidir, karar nasıl alınır, hangi destekler var? 2026 güncel.",
+    "date": "2026-11-12",
+    "image": "/img/projects/referans-kartal-loca-2/referans-kartal-loca-2-cover.webp",
+    "excerpt": "6306 sayılı kanun riskli binaların yenilenmesini düzenler. Kimler hak sahibidir, karar nasıl alınır, hangi destekler var? 2026 güncel.",
+    "category": "kentsel-donusum",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "6306 sayılı Kanun, depremde yıkılma ya da ağır hasar riski taşıyan binaların yıkılıp yeniden yapılmasını düzenleyen \"kentsel dönüşüm kanunu\"dur. Tam adı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun'dur; 16 Mayıs 2012'de kabul edilmiş, 31 Mayıs 2012'de Resmî Gazete'de yayımlanmıştır. 2023'teki değişiklikten sonra riskli bir binada yenileme kararı için maliklerin **salt çoğunluğu** yeterlidir."
+      },
+      {
+        "type": "heading",
+        "text": "6306 sayılı kanun neyi kapsar?"
+      },
+      {
+        "type": "p",
+        "text": "Kanun üç tür alanı tanımlar ve her biri için farklı bir süreç işler:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kavram",
+          "Ne demek",
+          "Kim belirler"
+        ],
+        "rows": [
+          [
+            "Riskli yapı",
+            "Ekonomik ömrünü tamamlamış ya da yıkılma veya ağır hasar riski bilimsel verilerle tespit edilmiş tek bir bina",
+            "Lisanslı kuruluşun raporu, İl Müdürlüğü onayı"
+          ],
+          [
+            "Riskli alan",
+            "Zemini ya da yapılaşması nedeniyle can ve mal kaybı riski taşıyan bölge",
+            "Cumhurbaşkanı kararı"
+          ],
+          [
+            "Rezerv yapı alanı",
+            "Dönüşüm uygulamalarında kullanılmak üzere ayrılan alan",
+            "Bakanlık"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Kentsel dönüşümün İstanbul'daki en yaygın biçimi, tek bir binanın riskli yapı olarak tespit edilip yenilenmesidir. 2023'ten beri sürecin yönetiminde **Kentsel Dönüşüm Başkanlığı** yetkilidir."
+      },
+      {
+        "type": "heading",
+        "text": "Kimler hak sahibi sayılır?"
+      },
+      {
+        "type": "p",
+        "text": "Kanun üç grubu korur:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Malikler",
+            "text": "Tapuda adı olan herkes, hissesi oranında."
+          },
+          {
+            "title": "Kiracılar",
+            "text": "Binada oturan ya da işyeri bulunan kiracılar. En az 1 yıldır oturan kiracılara konut, işyeri, kredi veya konut sertifikası verilebilir."
+          },
+          {
+            "title": "Sınırlı aynî hak sahipleri",
+            "text": "Örneğin intifa hakkı olanlar; binada oturmaları şartıyla."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bu gruplara kira yardımı, geçici konut ya da işyeri verilebilir. Kiracıya bir defaya mahsus 2 aylık kira tutarında, sınırlı aynî hak sahibine 5 aylık tutarda ödeme yapılır."
+      },
+      {
+        "type": "heading",
+        "text": "Kentsel dönüşüm kararı nasıl alınır?"
+      },
+      {
+        "type": "p",
+        "text": "Riskli yapı tespiti kesinleşen binada, maliklerin **hisseleri oranında salt çoğunluğu** (yarıdan fazlası) yıkım, yeni proje ve müteahhit seçimi için yeterlidir. Bu oran 7 Kasım 2023 tarihli 7471 sayılı Kanun'la üçte ikiden salt çoğunluğa indirildi."
+      },
+      {
+        "type": "p",
+        "text": "Karara katılmayan malikler için süreç şöyle işler:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Karar ve teklif, katılmayan malike noter aracılığıyla ya da muhtarlıkta 15 gün ilanla bildirilir.",
+          "Malik 15 gün içinde kabul etmezse payı satışa çıkar.",
+          "Pay, Başkanlığın belirlediği râyiç değerin altında olmamak üzere önce diğer maliklere açık artırmayla satılır.",
+          "Satılmazsa karara uymayı kabul eden üçüncü kişilere satış denenir."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Yıkımdan sonra açılan bir ortaklığın giderilmesi davası da salt çoğunluk kararının uygulanmasını durdurmaz."
+      },
+      {
+        "type": "heading",
+        "text": "Riskli yapı kararına itiraz edilebilir mi?"
+      },
+      {
+        "type": "p",
+        "text": "Evet. Tespit, maliklere e-Devlet üzerinden bildirilir ve muhtarlıkta 15 gün ilan edilir. İlanın son gününden itibaren **15 gün içinde** binanın bulunduğu ildeki Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'ne itiraz edilebilir. İtirazı, dördü üniversite öğretim üyesi olan 7 kişilik bir teknik heyet inceler. Kanuna dayanan idari işlemlere karşı tebliğten itibaren 30 gün içinde dava da açılabilir."
+      },
+      {
+        "type": "heading",
+        "text": "Bina ne zaman yıkılmak zorunda?"
+      },
+      {
+        "type": "p",
+        "text": "Tespit kesinleşince maliklere binayı yıkmaları için **en fazla 90 gün** süre verilir. Bu sürede yıkılmayan bina, mülki amir eliyle tahliye edilip yıktırılır; masraf hisse oranında maliklerden alınır."
+      },
+      {
+        "type": "heading",
+        "text": "Devlet hangi destekleri veriyor?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Destek",
+          "Kapsam"
+        ],
+        "rows": [
+          [
+            "Kira yardımı",
+            "Riskli yapılarda 18 ay. Başvuru tahliye ya da yıkımdan itibaren 1 yıl içinde. Aylık tutarı Kentsel Dönüşüm Başkanlığı belirler."
+          ],
+          [
+            "Kredi faiz desteği",
+            "Protokollü bankalardan; tahliye ya da yıkımdan itibaren en geç 3 yıl içinde başvuru. Aynı kişi hem kira yardımı hem faiz desteği alamaz."
+          ],
+          [
+            "Harç ve vergi istisnası",
+            "Noter ve tapu harcı, damga vergisi, belediye harçları ve bazı vergilerden muafiyet. Mevcut inşaat alanının 1,5 katına kadar belediye harcı alınmaz."
+          ],
+          [
+            "Düşük KDV",
+            "Riskli yapı parselinde konutun 150 m²'ye kadar olan net alanı için %1 KDV."
+          ],
+          [
+            "Yarısı Bizden (İstanbul)",
+            "Konut başına 875.000 TL hibe + 875.000 TL kredi; ayrıca 125.000 TL taşınma desteği. İşyerine 437.500 TL hibe + 437.500 TL kredi."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "\"Yarısı Bizden\" kampanyasından kimler yararlanabilir?"
+      },
+      {
+        "type": "p",
+        "text": "İstanbul'da 6306 kapsamında riskli yapı tespiti onaylanmış binaların malikleri yararlanabilir. Gelire ve kredi notuna bakılmaz. Destek, ruhsat alınıp kat irtifakı kurulduktan sonra verilir ve müteahhidin hesabına üç eşit taksitte ödenir: subasman seviyesinde, kaba inşaat bitince ve inşaat tamamlanınca."
+      },
+      {
+        "type": "p",
+        "text": "Dikkat edilmesi gereken üç şart var:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Yeni projedeki daire sayısı ya da inşaat alanı mevcut olanın 1,5 katını geçerse destek verilmez.",
+          "1 Nisan 2023'ten önce yeni yapı ruhsatı alınmışsa yararlanılamaz.",
+          "Hibe taahhütnamesi ve kredi sözleşmesi **31 Aralık 2027'ye kadar** imzalanmalıdır (20 Ekim 2026'da bu tarihe uzatıldı)."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Kredi 24 ay geri ödemesiz, ilk 12 taksiti faizsiz ve en fazla 120 ay vadelidir."
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Riskli yapı tespiti için tüm maliklerin onayı gerekir mi?",
+            "answer": "Hayır. Tek bir malik başvurup tespit yaptırabilir. Bir bina için kural olarak tek rapor düzenlenir."
+          },
+          {
+            "question": "Kiracı kentsel dönüşümde hak sahibi midir?",
+            "answer": "Evet. Binada oturan kiracıya bir defaya mahsus 2 aylık kira tutarında ödeme yapılır; en az 1 yıldır oturan kiracıya konut ya da kredi de verilebilir."
+          },
+          {
+            "question": "Kentsel dönüşümde karar için kaç malik gerekir?",
+            "answer": "Riskli yapılarda hisseleri oranında maliklerin salt çoğunluğu yeterlidir."
+          },
+          {
+            "question": "Riskli yapıyı yıkmak için ne kadar süre verilir?",
+            "answer": "En fazla 90 gün."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Binanız riskli yapı olarak tespit edildiyse ya da sürecin başındaysanız [kentsel dönüşüm hizmetimize](/faaliyet-alanlari/kentsel-donusum) göz atabilir, süreci birlikte planlamak için [bize ulaşabilirsiniz](/iletisim)."
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır, hukuki danışmanlık yerine geçmez. Tutarlar ve süreler mevzuat değişikliklerine bağlıdır."
+      },
+      {
+        "type": "sources",
+        "text": "[6306 sayılı Kanun (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [6306 Uygulama Yönetmeliği](https://www.lexpera.com.tr/mevzuat/yonetmelikler/6306-sayili-kanunun-uygulama-yonetmeligi) · [Yarısı Bizden, 8189 sayılı Karar](https://www.resmigazete.gov.tr/eskiler/2024/02/20240223-7.pdf) · [9768 sayılı Karar, güncel tutarlar](https://www.resmigazete.gov.tr/eskiler/2025/05/20250501.htm) · [11902 sayılı Karar, süre uzatması](https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-5.pdf)"
+      }
+    ]
+  },
+  {
+    "slug": "6306-uygulama-yonetmeligi-kentsel-donusum-sureci",
+    "title": "Kentsel Dönüşüm Süreci Adım Adım",
+    "seoTitle": "6306 Uygulama Yönetmeliği: Kentsel Dönüşüm Süreci Adım Adım",
+    "seoDescription": "Riskli yapı tespitinden tapu teslimine kadar kentsel dönüşümün 8 adımı, süreleri ve kimin ne yaptığı. 2026 güncel yönetmeliğe göre.",
+    "date": "2026-11-12",
+    "image": "/img/projects/terrace-bahce-konut/terrace-bahce-konut-hd-02.webp",
+    "excerpt": "Riskli yapı tespitinden tapu teslimine kadar kentsel dönüşümün 8 adımı, süreleri ve kimin ne yaptığı. 2026 güncel yönetmeliğe göre.",
+    "category": "kentsel-donusum",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Kentsel dönüşüm, 6306 sayılı Kanun'un Uygulama Yönetmeliği'ne göre 8 adımda ilerler: tespit, rapor onayı ve tapuya şerh, tebliğ, itiraz, malik kararı, tahliye ve yıkım, ruhsat ve inşaat, iskan ve tapu. Yönetmelik ilk olarak 15 Aralık 2012'de yayımlandı; son değişikliği 4 Şubat 2026 tarihlidir."
+      },
+      {
+        "type": "heading",
+        "text": "Kentsel dönüşüm süreci hangi adımlardan oluşur?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Riskli yapı tespiti",
+            "text": "Malik ya da kanuni temsilcisi, Bakanlıkça lisanslanmış bir kuruluşa tespit yaptırır. Başvuru elektronik sistem üzerinden yapılır; tek malikin başvurması yeterlidir."
+          },
+          {
+            "title": "Rapor onayı ve tapuya şerh",
+            "text": "Kuruluş raporu İl Müdürlüğü'ne gönderir. Rapor eksikse düzeltme için 30 gün verilir. Eksik yoksa bina **en geç 10 iş günü** içinde tapuya \"riskli yapı\" olarak bildirilir."
+          },
+          {
+            "title": "Tebliğ",
+            "text": "Karar maliklere e-Devlet üzerinden bildirilir, muhtarlıkta ve Başkanlığın sitesinde 15'er gün ilan edilir. Tutanak binaya da asılır."
+          },
+          {
+            "title": "İtiraz (isteğe bağlı)",
+            "text": "İlanın son gününden itibaren 15 gün içinde İl Müdürlüğü'ne dilekçe verilir. 7 kişilik teknik heyet inceler. Heyet raporu uygun bulursa tespit kesinleşir; bulmazsa tapudaki şerh kaldırılır."
+          },
+          {
+            "title": "Malik kararı ve müteahhit seçimi",
+            "text": "Malikler hisseleri oranında salt çoğunlukla karar alır. Toplantı çağrısı noterle ya da muhtarlıkta 15 gün ilanla yapılır. Katılmayanların payı açık artırmayla satılır."
+          },
+          {
+            "title": "Tahliye ve yıkım",
+            "text": "Maliklere en fazla 90 gün süre verilir. Belgeler tamamlandıktan sonra yıkım ruhsatı 6 iş günü içinde verilir. Süresinde yıkılmayan bina mülki amir eliyle yıktırılır."
+          },
+          {
+            "title": "Ruhsat ve inşaat",
+            "text": "Ruhsattan önce müteahhit, yapı yaklaşık maliyetinin **%6'sı** kadar teminat verir (bina tamamlama sigortası yapılmışsa aranmaz). Kat irtifakı kurulur, inşaat başlar."
+          },
+          {
+            "title": "İskan ve tapu",
+            "text": "Yapı kullanma izni (iskan) alınır, teminat iade edilir, kat mülkiyetine geçilir ve tapular dağıtılır."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hangi aşamada kim sorumlu?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Aşama",
+          "Malik",
+          "Müteahhit",
+          "Kurum"
+        ],
+        "rows": [
+          [
+            "Tespit",
+            "Başvurur, ücreti öder",
+            "—",
+            "Lisanslı kuruluş raporu hazırlar"
+          ],
+          [
+            "Onay ve şerh",
+            "—",
+            "—",
+            "İl Müdürlüğü onaylar, tapuya bildirir"
+          ],
+          [
+            "İtiraz",
+            "İtiraz edebilir",
+            "—",
+            "Teknik heyet karar verir"
+          ],
+          [
+            "Karar",
+            "Salt çoğunlukla karar alır",
+            "Teklif verir",
+            "Pay satışını Başkanlık yürütür"
+          ],
+          [
+            "Tahliye ve yıkım",
+            "90 gün içinde tahliye eder",
+            "Genellikle yıkımı üstlenir",
+            "Yıkım ruhsatını belediye verir"
+          ],
+          [
+            "İnşaat",
+            "Kira yardımına başvurur",
+            "%6 teminat verir, inşa eder",
+            "Ruhsatı belediye verir"
+          ],
+          [
+            "Teslim",
+            "Tapusunu alır",
+            "İskanı alır",
+            "Teminatı iade eder"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hangi belgeler gerekir?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Tapu kaydı ve kimlik bilgileri",
+          "Riskli yapı tespit raporu ve kesinleşme yazısı",
+          "Malik karar tutanağı (salt çoğunluk)",
+          "Noterde düzenlenmiş kat karşılığı inşaat sözleşmesi",
+          "Kira yardımı için tahliye belgesi",
+          "Yeni proje için mimari ve statik projeler"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Süreç nerede uzar?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Malikler arası anlaşmazlık",
+            "text": "Salt çoğunluk sağlanamadığında pay satışı aşaması aylar sürebilir."
+          },
+          {
+            "title": "Eksik rapor",
+            "text": "İl Müdürlüğü'nün iade ettiği rapor 30 günlük düzeltme süresi demektir."
+          },
+          {
+            "title": "Müteahhit sorunu",
+            "text": "Müteahhit 1 yıl içinde işe başlamazsa ya da iş 6 aydır yeterli ekiple yürütülmüyorsa malikler salt çoğunlukla sözleşmeyi feshedebilir. Bu, en pahalı gecikmedir; müteahhit seçimi bu yüzden en kritik karardır."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Kentsel dönüşüm ne kadar sürer?",
+            "answer": "Mevzuatta toplam bir süre yok; süre en çok malik anlaşmasına ve projenin büyüklüğüne bağlıdır. Mevzuattaki sabit süreler: 10 iş günü (tapuya bildirim), 15 gün (ilan ve itiraz), en fazla 90 gün (tahliye), 6 iş günü (yıkım ruhsatı)."
+          },
+          {
+            "question": "Elektrik, su ve doğalgaz kesilir mi?",
+            "answer": "Yönetmelikte yıkılmayan binada abonelikleri kesme hükmü vardı; Danıştay 12 Şubat 2026'da bu hükmün yürütümesini durdurdu."
+          },
+          {
+            "question": "Kira yardımı ne zaman başvurulur?",
+            "answer": "Tahliye ya da yıkımdan itibaren 1 yıl içinde."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sürecin her adımında yanınızda olabiliriz: [kentsel dönüşüm hizmetimiz](/faaliyet-alanlari/kentsel-donusum) · [6306 sayılı Kanun nedir?](/blog/6306-sayili-kanun-nedir) · [İletişim](/iletisim)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır, hukuki danışmanlık yerine geçmez."
+      },
+      {
+        "type": "sources",
+        "text": "[6306 Uygulama Yönetmeliği (konsolide metin)](https://www.lexpera.com.tr/mevzuat/yonetmelikler/6306-sayili-kanunun-uygulama-yonetmeligi) · [6306 sayılı Kanun](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf)"
+      }
+    ]
+  },
+  {
+    "slug": "riskli-yapi-tespit-raporu-kac-gunde-cikar",
+    "title": "Riskli Yapı Tespit Raporu Kaç Günde Çıkar?",
+    "seoTitle": "Riskli Yapı Tespit Raporu Kaç Günde Çıkar? Süreç, Ücret, İtiraz",
+    "seoDescription": "Riskli yapı tespiti nasıl yapılır, rapor ne zaman çıkar, ücreti kim öder, itiraz nasıl edilir? 2026 resmi fiyatlarıyla.",
+    "date": "2026-11-12",
+    "image": "/img/projects/referans-besiktas-abbasaga/referans-besiktas-abbasaga-ext-01.webp",
+    "excerpt": "Riskli yapı tespiti nasıl yapılır, rapor ne zaman çıkar, ücreti kim öder, itiraz nasıl edilir? 2026 resmi fiyatlarıyla.",
+    "category": "kentsel-donusum",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Riskli yapı tespit raporunun kaç günde çıkacağı mevzuatta belirlenmemiştir; süre, seçilen kuruluşun iş yüküne ve binanın büyüklüğüne göre değişir. Mevzuatta yazılı tek kesin süre, rapor onaylandıktan sonra binanın **en geç 10 iş günü** içinde tapuya \"riskli yapı\" olarak bildirilmesidir. Bu yazıda sürecin her adımını, ücreti ve itiraz hakkını anlatıyoruz."
+      },
+      {
+        "type": "heading",
+        "text": "Riskli yapı tespiti için kime başvurulur?"
+      },
+      {
+        "type": "p",
+        "text": "Tespiti yalnızca Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın lisans verdiği kuruluşlar yapabilir: yapı denetim kuruluşları, laboratuvarlar, üniversiteler ve mühendislik büroları. Lisanslı kuruluşlar tüm Türkiye'de çalışabilir. Başvuru kuruluş aracılığıyla Bakanlığın elektronik sistemine kaydedilir."
+      },
+      {
+        "type": "p",
+        "text": "Başvuru için **tek bir malik yeterlidir**; diğer maliklerin onayı gerekmez. Ancak bir bina için kural olarak tek rapor düzenlenir; aynı binaya ikinci kez tespit yaptırmak yaptırıma tabidir."
+      },
+      {
+        "type": "heading",
+        "text": "Tespit süreci hangi adımlardan oluşur?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kayıt",
+            "text": "Kuruluş binayı sisteme kaydeder. Kayıttan sonra 2 ay içinde tespit yapılmazsa malik kaydı sildirebilir; 6 ayda yapılmazsa kayıt kendiliğinden silinir."
+          },
+          {
+            "title": "Rölöve",
+            "text": "Binanın mevcut durumu çizilir, kolon ve perde yerleri belirlenir."
+          },
+          {
+            "title": "Karot numunesi",
+            "text": "Beton dayanımını ölçmek için taşıyıcı elemanlardan silindir biçiminde numune alınır ve laboratuvarda test edilir."
+          },
+          {
+            "title": "Donatı tespiti",
+            "text": "Beton içindeki demirin çapı ve aralığı incelenir. Bakanlık esaslarına göre kolon ve perdelerin en az %20'sinde yapılır."
+          },
+          {
+            "title": "Analiz ve rapor",
+            "text": "Veriler Riskli Yapıların Tespit Edilmesine İlişkin Esaslar'a (2019) göre değerlendirilir, rapor sisteme yüklenir."
+          },
+          {
+            "title": "İl Müdürlüğü incelemesi",
+            "text": "Rapor eksikse kuruluşa düzeltme için 30 gün verilir. Eksik yoksa bina 10 iş günü içinde tapuya bildirilir."
+          },
+          {
+            "title": "Tebliğ",
+            "text": "Sonuç maliklere e-Devlet'ten bildirilir ve muhtarlıkta 15 gün ilan edilir."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Riskli yapı tespiti ne kadara mal olur?"
+      },
+      {
+        "type": "p",
+        "text": "Ücret maliklere aittir ve kuruluşun teklifine göre değişir. Fikir vermesi için Kentsel Dönüşüm Başkanlığı'nın kendi yaptığı tespitler için yayımladığı 2026 fiyatları (KDV dahil, bina başına):"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Bina türü",
+          "Kapsam",
+          "2026 fiyatı"
+        ],
+        "rows": [
+          [
+            "Betonarme, az katlı",
+            "300 m²'ye kadar",
+            "139.712 TL (aşan her 100 m² için +6.631 TL)"
+          ],
+          [
+            "Betonarme, orta katlı",
+            "3.300 m²'ye kadar",
+            "412.174 TL"
+          ],
+          [
+            "Betonarme, yüksek katlı",
+            "7.200 m²'ye kadar",
+            "788.048 TL"
+          ],
+          [
+            "Yığıma",
+            "İnceleme katı başına",
+            "113.863 TL"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bu liste Başkanlığın kendi hizmet fiyatıdır; özel lisanslı kuruluşlar farklı fiyat verebilir. Tespiti idare kendisi yaptığında masraf malikler arasında hisse oranında paylaştırılır ve tebligattan sonra 1 ay içinde ödenir."
+      },
+      {
+        "type": "heading",
+        "text": "Rapora itiraz edilebilir mi?"
+      },
+      {
+        "type": "p",
+        "text": "Evet. Muhtarlık ilanının son gününden itibaren **15 gün içinde**, binanın bulunduğu ildeki İl Müdürlüğü'ne dilekçeyle itiraz edilir. İtirazı, dördü üniversite öğretim üyesi olmak üzere 7 kişilik teknik heyet inceler; heyet ayda en az bir kez toplanır."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Heyet raporu uygun bulursa tespit kesinleşir.",
+          "Heyet binayı riskli bulmazsa tapudaki riskli yapı şerhi kaldırılır."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Rapor çıktıktan sonra ne olur?"
+      },
+      {
+        "type": "p",
+        "text": "Tespit kesinleşince maliklere binayı yıkmaları için **en fazla 90 gün** süre verilir. Bu sürede malikler salt çoğunlukla karar alıp müteahhit seçer; kiracılar ve malikler kira yardımına başvurabilir. İstanbul'da kesinleşmiş riskli yapılar \"Yarısı Bizden\" kampanyasından da yararlanabilir."
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Riskli yapı tespiti zorunlu mu?",
+            "answer": "Malik isterse yaptırır; Bakanlık ya da belediye de tespiti kendisi yapabilir veya maliklere süre vererek isteyebilir."
+          },
+          {
+            "question": "Kiracı riskli yapı tespiti yaptırabilir mi?",
+            "answer": "Hayır. Başvuruyu malik ya da kanuni temsilcisi yapar; malik olmayanın talebiyle tespit yapan kuruluşa yaptırım uygulanır."
+          },
+          {
+            "question": "Bina riskli çıkmazsa ne olur?",
+            "answer": "Kentsel dönüşüm 6306 kapsamında ilerleyemez; malikler genel hükümlerle (Kat Mülkiyeti Kanunu) yenileme yapabilir."
+          },
+          {
+            "question": "Bir binaya iki kez tespit yapılabilir mi?",
+            "answer": "Kural olarak hayır; tek rapor düzenlenir. Sonuca katılmıyorsanız yol, 15 gün içinde itirazdır."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Raporunuz çıktıysa sonraki adımları birlikte planlayalım: [kentsel dönüşüm süreci adım adım](/blog/6306-uygulama-yonetmeligi-kentsel-donusum-sureci) · [İletişim](/iletisim)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır, hukuki ya da teknik danışmanlık yerine geçmez."
+      },
+      {
+        "type": "sources",
+        "text": "[Bakanlık SSS: riskli yapı tespiti](https://csb.gov.tr/sss-detay/2918) · [Kentsel Dönüşüm Başkanlığı 2026 Uygulama Birim Fiyat Listesi](https://kdb.gov.tr/files/dosyalar/20263131432237404.pdf) · [Bakanlık sunumu: tespit esasları](https://webdosya.csb.gov.tr/db/altyapi/icerikler/1-genel-20211104105053.pdf) · [6306 sayılı Kanun](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf)"
+      }
+    ]
+  },
+  {
+    "slug": "muteahhit-is-bitirme-belgesi-nedir",
+    "title": "Müteahhit İş Bitirme Belgesi Nedir?",
+    "seoTitle": "Müteahhit İş Bitirme Belgesi Nedir, Nasıl Alınır? (2026)",
+    "seoDescription": "İş bitirme, iş durum ve iş deneyim belgesi farkları, 2026 yetki belgesi grupları ve bir müteahhidin belgesinin nasıl kontrol edileceği.",
+    "date": "2026-11-12",
+    "image": "/img/projects/torun-tower-ofis/torun-tower-ofis-cover.webp",
+    "excerpt": "İş bitirme, iş durum ve iş deneyim belgesi farkları, 2026 yetki belgesi grupları ve bir müteahhidin belgesinin nasıl kontrol edileceği.",
+    "category": "muteahhitlik",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "İş bitirme belgesi, bir müteahhidin bir inşaat işini tamamladığını ve bu işin tutarını gösteren resmi belgedir. Müteahhidin hangi büyüklükte iş üstlenebileceğini belirleyen yetki belgesi grubu, bu belgelerdeki tutarlara göre verilir. Bu yüzden bina sahipleri için de bir müteahhidin gerçek deneyimini gösteren en somut belgedir."
+      },
+      {
+        "type": "heading",
+        "text": "İş bitirme, iş durum ve iş deneyim belgesi arasındaki fark nedir?"
+      },
+      {
+        "type": "p",
+        "text": "\"İş deneyim belgesi\" bir çatı kavramdır; Yapı Müteahhitlerinin Sınıflandırılması Yönetmeliği dört türünü kabul eder:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Belge",
+          "Neyi gösterir",
+          "Kim kullanır"
+        ],
+        "rows": [
+          [
+            "İş bitirme belgesi",
+            "Tamamlanmış bir işin tamamı",
+            "Müteahhit"
+          ],
+          [
+            "İş durum belgesi",
+            "Devam eden bir işin o ana kadar gerçekleşen kısmı",
+            "Müteahhit"
+          ],
+          [
+            "İş denetleme belgesi",
+            "Bir işte yapılan denetim görevi",
+            "Mühendis, mimar"
+          ],
+          [
+            "İş yönetme belgesi",
+            "Bir işte yapılan yönetim görevi",
+            "Mühendis, mimar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "İş bitirme belgesi nasıl alınır?"
+      },
+      {
+        "type": "p",
+        "text": "Belgeyi alınan işin türü belirler:"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Kamu işleri",
+            "text": "İşi yaptıran idare düzenler ve Kamu İhale Kurumu'nun EKAP sistemine kaydeder."
+          },
+          {
+            "title": "Özel sektör işleri",
+            "text": "Müteahhit, Bakanlığın **ŞANTİYE-M** sistemi (eski adıyla YAMBİS) üzerinden başvurur. Kat ya da arsa karşılığı işlerde yapı kullanma izin belgesi (iskan) esas alınır."
+          },
+          {
+            "title": "Doğrulama",
+            "text": "Özel sektör işlerinde, işin en az %80'inin belgede adı geçen müteahhit tarafından yapıldığı ruhsat, SGK işyeri bildirgesi ve faturalarla kanıtlanmalıdır."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Grup belirlenirken son 15 yıldaki en büyük işin 2 katı ya da son 5 yıldaki işlerin toplamı dikkate alınır."
+      },
+      {
+        "type": "heading",
+        "text": "Yetki belgesi grupları nelerdir? (2026)"
+      },
+      {
+        "type": "p",
+        "text": "Gruplar, her yıl güncellenen \"yapı sınır bedeline\" göre hesaplanır. 2026 için bu bedel 1.238.250.000 TL'dir."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Grup",
+          "Gereken iş deneyimi",
+          "Üstlenebileceği en büyük iş"
+        ],
+        "rows": [
+          [
+            "A",
+            "2,48 milyar TL",
+            "Sınırsız"
+          ],
+          [
+            "B",
+            "1,73 milyar TL",
+            "1,73 milyar TL"
+          ],
+          [
+            "B1",
+            "1,49 milyar TL",
+            "1,49 milyar TL"
+          ],
+          [
+            "C",
+            "1,24 milyar TL",
+            "1,24 milyar TL"
+          ],
+          [
+            "C1",
+            "1,03 milyar TL",
+            "1,03 milyar TL"
+          ],
+          [
+            "D",
+            "825,5 milyon TL",
+            "825,5 milyon TL"
+          ],
+          [
+            "D1",
+            "619,1 milyon TL",
+            "619,1 milyon TL"
+          ],
+          [
+            "E",
+            "412,8 milyon TL",
+            "474,7 milyon TL"
+          ],
+          [
+            "E1",
+            "247,7 milyon TL",
+            "330,2 milyon TL"
+          ],
+          [
+            "F",
+            "123,8 milyon TL",
+            "247,7 milyon TL"
+          ],
+          [
+            "F1",
+            "105,3 milyon TL",
+            "184,2 milyon TL"
+          ],
+          [
+            "G",
+            "86,7 milyon TL",
+            "130,0 milyon TL"
+          ],
+          [
+            "G1",
+            "61,9 milyon TL",
+            "92,9 milyon TL"
+          ],
+          [
+            "H",
+            "Aranmaz",
+            "44,2 milyon TL"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Pratikte anlamı: H grubu bir müteahhit yaklaşık 44 milyon TL'nin üzerindeki bir binayı üstlenemez. Orta büyüklükte bir apartmanın kentsel dönüşümü için bile müteahhidin grubunun yapının maliyetini karşıladığını kontrol etmek gerekir."
+      },
+      {
+        "type": "heading",
+        "text": "Bir müteahhidin belgesini nasıl kontrol edersiniz?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Müteahhitten **yetki belgesi numarasını ve grubunu** yazılı olarak isteyin.",
+          "e-Devlet'teki \"Müteahhit Bilgileri Sorgulama\" hizmetinden doğrulayın.",
+          "Grubun, projenizin yaklaşık maliyetini karşıladığına bakın (yukarıdaki tablo).",
+          "İş bitirme belgelerindeki projeleri görün; mümkünse yerinde gezin.",
+          "Belgelerin gerçek işlerden alındığını sorgulayın: 27 Ocak 2026 değişikliğiyle, usulsüz yollarla alınmış bir grupla üstlenilen işlerden gelen belgeler artık kullanılamıyor."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sayda İnşaat'ın belgeleri"
+      },
+      {
+        "type": "p",
+        "text": "1996'dan bu yana tamamladığımız projelerin iş bitirme belgeleri ve işveren yazıları [sertifikalar sayfamızda](/sertifikalar) açıktır: Akbatı AVM, Oyakkent, Omsan Tuzla Lojistik Merkezi, Samsun Piazza AVM ve Çırağan Palace Kempinski bunlardan bazılarıdır."
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "İş bitirme belgesi ile yetki belgesi aynı şey mi?",
+            "answer": "Hayır. İş bitirme belgesi tek bir işi belgeler; yetki belgesi, bu belgelerin toplamına göre müteahhide verilen grubu gösterir."
+          },
+          {
+            "question": "YAMBİS hala var mı?",
+            "answer": "Sistemin adı 26 Aralık 2024'te ŞANTİYE-M olarak değişti."
+          },
+          {
+            "question": "Grup tutarları ne sıklıkla değişir?",
+            "answer": "Her yıl; yapı yaklaşık birim maliyetleri güncellendikçe."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Kentsel dönüşümde müteahhit seçimi için tam kontrol listesine bakın: [Kentsel dönüşümde müteahhit nasıl seçilir?](/blog/kentsel-donusumde-muteahhit-nasil-secilir) · [Projelerimiz](/projeler)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır. Grup tutarları 2026 yılı içindir ve her yıl yenilenir."
+      },
+      {
+        "type": "sources",
+        "text": "[Yapı Müteahhitlerinin Sınıflandırılması Yönetmeliği](https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=31301&mevzuatTur=KurumVeKurulusYonetmeligi&mevzuatTertip=5) · [2026 yeterlilik şartları tablosu (İl Müdürlüğü)](https://webdosya.csb.gov.tr/v2/batman/2026/02/Yap-M-teahhitli-i-Yeterlilik-artlar-2026-20260205100112.pdf) · [e-Devlet: Müteahhit Bilgileri Sorgulama](https://www.turkiye.gov.tr/csb-muteahhit-bilgileri-sorgulama)"
+      }
+    ]
+  },
+  {
+    "slug": "kentsel-donusumde-muteahhit-nasil-secilir",
+    "title": "Kentsel Dönüşümde Müteahhit Nasıl Seçilir?",
+    "seoTitle": "Kentsel Dönüşümde Müteahhit Seçimi: 10 Maddelik Kontrol Listesi",
+    "seoDescription": "Yetki belgesinden sözleşme maddelerine, kentsel dönüşüm için müteahhit seçerken kontrol edilecek 10 madde ve uyarı işaretleri.",
+    "date": "2026-11-12",
+    "image": "/img/projects/varyap-meridien-konut/varyap-meridien-konut-hd-08.webp",
+    "excerpt": "Yetki belgesinden sözleşme maddelerine, kentsel dönüşüm için müteahhit seçerken kontrol edilecek 10 madde ve uyarı işaretleri.",
+    "category": "kentsel-donusum",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Kentsel dönüşümde müteahhit seçerken önce yetki belgesi grubuna ve tamamlanmış projelerine, sonra sözleşmedeki teslim süresine, gecikme cezasına ve teminatlara bakılmalıdır. En düşük teklif ya da en yüksek daire payı tek başına ölçüt değildir: 6306 sayılı Kanun, müteahhit 1 yıl içinde işe başlamazsa ya da iş 6 ay durursa sözleşmenin feshedilebilmesini bu yüzden düzenler."
+      },
+      {
+        "type": "heading",
+        "text": "Müteahhit seçerken nelere bakılmalı? 10 maddelik kontrol listesi"
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Yetki belgesi grubu",
+            "text": "Grup, projenin yaklaşık maliyetini karşılıyor mu? e-Devlet'ten doğrulayın. (Ayrıntı: [İş bitirme belgesi nedir?](/blog/muteahhit-is-bitirme-belgesi-nedir))"
+          },
+          {
+            "title": "Tamamlanmış projeler",
+            "text": "İş bitirme belgeleri olan, yerinde gezilebilecek en az 2–3 proje görmek isteyin."
+          },
+          {
+            "title": "Önceki müşteriler",
+            "text": "Teslim edilen bir binanın sakinleriyle konuşun: süresinde teslim edildi mi, sorunlar çözüldü mü?"
+          },
+          {
+            "title": "Mali güç",
+            "text": "Ruhsattan önce idareye yapı maliyetinin %6'sı kadar teminat verilir. Bunu karşılayamayan firma inşaatı da taşıyamaz."
+          },
+          {
+            "title": "Noterde sözleşme",
+            "text": "Kat karşılığı sözleşmesi noterde \"düzenleme şeklinde\" yapılmalıdır; aksi halde geçersizdir. Adi yazılı sözleşmeyle işe başlanmaz."
+          },
+          {
+            "title": "Teslim süresi ve gecikme cezası",
+            "text": "Tarih net yazılmalı, gecikmenin her ayı için malike ödenecek tutar belirlenmeli."
+          },
+          {
+            "title": "Kira yardımı",
+            "text": "İnşaat süresince kirayı kim ödeyecek, ne kadar ve hangi tarihe kadar? Sözleşmede yazılı olmalı."
+          },
+          {
+            "title": "Arsa payının aşamalı devri",
+            "text": "Müteahhide düşen pay, inşaat ilerledikçe aşama aşama devredilmeli. Mevzuat da müteahhit payının satışını inşaatın ilerleme oranına bağlar."
+          },
+          {
+            "title": "Teknik şartname",
+            "text": "Kullanılacak malzemelerin markası ve sınıfı (beton, demir, yalıtım, doğrama, seramik) sözleşmenin eki olmalı."
+          },
+          {
+            "title": "Yarısı Bizden uyumu",
+            "text": "İstanbul'daysanız proje, mevcut alanın 1,5 katını geçmeyecek şekilde tasarlanırsa 875.000 TL hibe + 875.000 TL kredi desteğinden yararlanılabilir. Müteahhit bunu teklifine katmış mı?"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hangi teklifler uyarı işareti taşır?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Uyarı işareti",
+          "Neden riskli"
+        ],
+        "rows": [
+          [
+            "Piyasanın çok üstünde daire payı",
+            "Maliyet karşılanamaz; iş yarıda kalır ya da malzemeden kısılır."
+          ],
+          [
+            "Belirsiz teslim tarihi (\"yaklaşık 2 yıl\")",
+            "Gecikmede hak talep edemezsiniz."
+          ],
+          [
+            "Noter yerine adi sözleşme önerisi",
+            "Sözleşme hukuken geçersizdir."
+          ],
+          [
+            "Arsa payının tamamının başta devri",
+            "İş durursa elinizde güvence kalmaz."
+          ],
+          [
+            "Tamamlanmış proje gösterememe",
+            "Deneyim doğrulanamaz."
+          ],
+          [
+            "Kira yardımı için yazılı taahhüt vermeme",
+            "İnşaat boyunca kirayı siz ödersiniz."
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Müteahhit işi yarıda bırakırsa ne olur?"
+      },
+      {
+        "type": "p",
+        "text": "6306 sayılı Kanun'a göre müteahhit kaynaklı nedenlerle 1 yıl içinde işe başlanmazsa ya da iş en az 6 aydır yeterli ekip ve ekipmanla yürütülmüyorsa, malikler salt çoğunlukla fesih kararı alabilir. Kentsel Dönüşüm Başkanlığı müteahhide 30 gün süre verir; süre dolunca sözleşme feshedilmiş sayılır. Müteahhidin o güne kadar ödediği kira yardımları geri istenemez. Yine de fesih, aylarca kaybedilmiş zaman demektir; doğru müteahhidi baştan seçmek her zaman daha ucuzdur."
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Kat karşılığı oranı kaç olmalı?",
+            "answer": "Resmi bir oran yoktur; oran bölgeye, imar haklarına ve projeye göre pazarlıkla belirlenir. Birden fazla teklif alıp karşılaştırmak en sağlıklı yoldur."
+          },
+          {
+            "question": "Kentsel dönüşümde KDV oranı kaç?",
+            "answer": "Riskli yapı parselinde malike verilen konutun 150 m²'ye kadar olan net alanı için %1, aşan kısmı için genel oran uygulanır. Kendi durumunuz için mali müşavirinize danışın."
+          },
+          {
+            "question": "Müteahhidi kim seçer?",
+            "answer": "Malikler, hisseleri oranında salt çoğunlukla seçer."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sayda İnşaat 1996'dan bu yana konut, ofis, AVM, otel ve sağlık yapıları tamamladı. Belgelerimizi [sertifikalar sayfamızda](/sertifikalar), tamamlanmış işlerimizi [projeler sayfamızda](/projeler) inceleyebilirsiniz. Teklif için: [İletişim](/iletisim)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır, hukuki ya da mali danışmanlık yerine geçmez."
+      },
+      {
+        "type": "sources",
+        "text": "[6306 sayılı Kanun, m.6 ve m.7](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [Kat karşılığı sözleşmesinin şekil şartı](https://www.hukukihaber.net/arsa-payi-karsiligi-insaat-sozlesmesinin-sekli-ve-sekle-aykiriligin-hukuki-sonuclari/amp) · [Kentsel dönüşümde KDV oranı (2026)](https://www.isfaymm.com/mali-bulten/kentsel-donusum-kdv-orani-2026) · [Yarısı Bizden, 9768 sayılı Karar](https://www.resmigazete.gov.tr/eskiler/2025/05/20250501.htm)"
+      }
+    ]
+  }
+]
