@@ -6,7 +6,7 @@ import NewsletterBand from '../../components/NewsletterBand.astro';
 import blogPosts from '../../data/blog.json';
 import site from '../../data/site.json';
 import { articleLd as buildArticleLd, breadcrumbLd as buildBreadcrumbLd, faqLd } from '../../utils/schema';
-import { blogCategoryLabel, inline, plain, readMinutes as postReadMinutes, type BlogBlock, type BlogPost } from '../../utils/blog';
+import { blogAuthor, blogCategoryLabel, inline, plain, readMinutes as postReadMinutes, type BlogBlock, type BlogPost } from '../../utils/blog';
 
 const posts = blogPosts as BlogPost[];
 import { formatNewsDate } from '../../utils/news';
@@ -63,6 +63,7 @@ const articleLd = buildArticleLd({
   image: post.image,
   datePublished: post.date,
   path: pagePath,
+  author: { name: blogAuthor.name, jobTitle: blogAuthor.role, path: '/hakkimizda' },
 });
 const breadcrumbLd = buildBreadcrumbLd(
   [{ label: 'Ana Sayfa', href: '/' }, { label: 'Blog', href: '/blog' }, { label: post.title }],
@@ -97,6 +98,10 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
         <p class="gd-head__excerpt">{post.excerpt}</p>
 
         <ul class="gd-head__meta">
+          <li class="gd-head__author">
+            <span class="gd-author__avatar" aria-hidden="true">{blogAuthor.initials}</span>
+            <a href={blogAuthor.href}>{blogAuthor.name}</a>
+          </li>
           <li>
             <Icon name="calendar" size={18} />
             <time datetime={post.date}>{formatNewsDate(post.date)}</time>
@@ -247,6 +252,15 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
               }
             })
           }
+
+          <aside class="gd-author" aria-label="Yazar">
+            <span class="gd-author__avatar" aria-hidden="true">{blogAuthor.initials}</span>
+            <div>
+              <p class="gd-author__label">Yazar</p>
+              <a class="gd-author__name" href={blogAuthor.href}>{blogAuthor.name}</a>
+              <p class="gd-author__role">{blogAuthor.role}</p>
+            </div>
+          </aside>
 
           <div class="gd-cta">
             <div>
@@ -403,6 +417,64 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
 
   .gd-head__meta :global(svg) {
     color: var(--color-orange-dark);
+  }
+
+  .gd-head__author a {
+    color: var(--color-navy-deep);
+  }
+
+  .gd-head__author a:hover {
+    color: var(--color-navy);
+  }
+
+  .gd-author__avatar {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--color-navy-deep);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #fff;
+  }
+
+  .gd-author {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 56px !important;
+    padding: 24px 0;
+    border-block: 1px solid var(--color-border-strong);
+  }
+
+  .gd-author .gd-author__avatar {
+    width: 56px;
+    height: 56px;
+    font-size: 1rem;
+  }
+
+  .gd-content .gd-author__label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+
+  .gd-author__name {
+    font-family: var(--font-display);
+    font-stretch: 108%;
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: var(--color-navy-deep);
+  }
+
+  .gd-content .gd-author__role {
+    font-size: 0.9375rem;
+    line-height: 1.5;
   }
 
   .gd-figure {
@@ -640,7 +712,9 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
     text-underline-offset: 3px;
   }
 
-  .gd-content :global(strong) {
+  .gd-content p :global(strong),
+  .gd-content li :global(strong),
+  .gd-content td :global(strong) {
     color: var(--color-navy-deep);
   }
 

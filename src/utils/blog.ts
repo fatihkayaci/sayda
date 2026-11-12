@@ -56,6 +56,14 @@ export function readMinutes(post: { blocks: unknown[]; readMinutes?: number }): 
   return Math.max(1, Math.round(words / 200));
 }
 
+// Every post is written in the founder's name (see the founder section on /hakkimizda).
+export const blogAuthor = {
+  name: 'Ali Orhan Onur',
+  role: 'Kurucu & Genel Müdür, İnşaat Mühendisi',
+  initials: 'AO',
+  href: '/hakkimizda#kurucu',
+};
+
 // Shape of a post in `blog.json`.
 export interface BlogPost {
   slug: string;

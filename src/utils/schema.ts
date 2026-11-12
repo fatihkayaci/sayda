@@ -27,6 +27,7 @@ export function articleLd(opts: {
   image: string;
   datePublished: string;
   path: string;
+  author?: { name: string; jobTitle: string; path: string };
 }) {
   return {
     '@context': 'https://schema.org',
@@ -36,7 +37,15 @@ export function articleLd(opts: {
     image: [abs(opts.image)],
     datePublished: opts.datePublished,
     mainEntityOfPage: pageUrl(opts.path),
-    author: organization,
+    author: opts.author
+      ? {
+          '@type': 'Person',
+          name: opts.author.name,
+          jobTitle: opts.author.jobTitle,
+          url: pageUrl(opts.author.path),
+          worksFor: organization,
+        }
+      : organization,
     publisher: { ...organization, logo: { '@type': 'ImageObject', url: abs(site.logo) } },
   };
 }
