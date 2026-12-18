@@ -204,6 +204,10 @@
           {
             "question": "Riskli yapıyı yıkmak için ne kadar süre verilir?",
             "answer": "En fazla 90 gün."
+          },
+          {
+            "question": "Kentsel dönüşüm şerhi (riskli yapı şerhi) nedir?",
+            "answer": "Riskli yapı tespiti kesinleşince tapu kaydının beyanlar hanesine işlenen \"riskli yapı\" belirtmesidir. Satışı engellemez ama alıcıyı uyarır. Bina yıkıldıktan sonra tapu müdürlüğünce kaldırılır; yerine taşınmazın 6306 sayılı Kanun kapsamında kaldığı belirtilir."
           }
         ]
       },
@@ -217,7 +221,7 @@
       },
       {
         "type": "sources",
-        "text": "[6306 sayılı Kanun (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [6306 Uygulama Yönetmeliği](https://www.lexpera.com.tr/mevzuat/yonetmelikler/6306-sayili-kanunun-uygulama-yonetmeligi) · [Yarısı Bizden, 8189 sayılı Karar](https://www.resmigazete.gov.tr/eskiler/2024/02/20240223-7.pdf) · [9768 sayılı Karar, güncel tutarlar](https://www.resmigazete.gov.tr/eskiler/2025/05/20250501.htm) · [11902 sayılı Karar, süre uzatması](https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-5.pdf)"
+        "text": "[6306 sayılı Kanun (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [6306 Uygulama Yönetmeliği](https://www.lexpera.com.tr/mevzuat/yonetmelikler/6306-sayili-kanunun-uygulama-yonetmeligi) · [Yarısı Bizden, 8189 sayılı Karar](https://www.resmigazete.gov.tr/eskiler/2024/02/20240223-7.pdf) · [9768 sayılı Karar, güncel tutarlar](https://www.resmigazete.gov.tr/eskiler/2025/05/20250501.htm) · [11902 sayılı Karar, süre uzatması](https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-5.pdf) · [TKGM 2024/1 sayılı Genelge](https://www.tkgm.gov.tr/sites/default/files/2024-02/2024-1%20say%C4%B1l%C4%B1%20genelge.pdf)"
       }
     ]
   },
@@ -392,6 +396,14 @@
           {
             "question": "Kira yardımı ne zaman başvurulur?",
             "answer": "Tahliye ya da yıkımdan itibaren 1 yıl içinde."
+          },
+          {
+            "question": "Riskli yapı ne zaman boşaltılmak zorunda?",
+            "answer": "Tespit kesinleştikten sonra maliklere binayı yıkmaları için en fazla 90 gün süre verilir. Bu sürede boşaltılıp yıkılmayan bina, mülki amir eliyle tahliye edilir."
+          },
+          {
+            "question": "Kentsel dönüşümde kat irtifakı ne zaman kurulur?",
+            "answer": "Yeni binanın yapı ruhsatı alındıktan sonra, onaylı mimari projeye göre tapu müdürlüğünde kurulur. İstanbul'daki Yarısı Bizden desteğinin ödenmesi için de ruhsat ve kat irtifakı şartı aranır."
           }
         ]
       },
@@ -564,6 +576,14 @@
           {
             "question": "Bir binaya iki kez tespit yapılabilir mi?",
             "answer": "Kural olarak hayır; tek rapor düzenlenir. Sonuca katılmıyorsanız yol, 15 gün içinde itirazdır."
+          },
+          {
+            "question": "Karot alındıktan sonra sonuç kaç günde çıkar?",
+            "answer": "Mevzuatta bir süre yoktur. Karot numuneleri laboratuvarda test edildikten sonra rapor hazırlanır; süre kuruluşun iş yüküne göre değişir. Kesin tarihi kuruluştan sözleşmede yazılı olarak isteyin."
+          },
+          {
+            "question": "Binamın riskli yapı olup olmadığını nereden öğrenirim?",
+            "answer": "Tespit sonucu maliklere e-Devlet üzerinden bildirilir ve muhtarlıkta 15 gün ilan edilir. e-Devlet'teki Çevre, Şehircilik ve İklim Değişikliği Bakanlığı \"Riskli Yapı Sorgulama\" hizmetinden de bakabilirsiniz."
           }
         ]
       },
@@ -799,6 +819,18 @@
           {
             "question": "Grup tutarları ne sıklıkla değişir?",
             "answer": "Her yıl; yapı yaklaşık birim maliyetleri güncellendikçe."
+          },
+          {
+            "question": "İş bitirme belgesi nasıl sorgulanır?",
+            "answer": "Kamu işlerinden alınan belgeler, üzerindeki belge numarasıyla EKAP üzerinden doğrulanabilir. Müteahhidin yetki belgesi numarası ve grubu ise e-Devlet'teki \"Müteahhit Bilgileri Sorgulama\" hizmetinden görülür."
+          },
+          {
+            "question": "İş durum belgesi ne zaman alınır?",
+            "answer": "İş henüz bitmeden, o ana kadar yapılan kısım için alınır. Kamu yapım işlerinde bunun için sözleşme bedelinin en az %80'inin gerçekleşmiş olması gerekir. Belge, düzenlendiği tarihten itibaren bir yıl kullanılabilir."
+          },
+          {
+            "question": "İş bitirme tutanağı nedir?",
+            "answer": "Günlük dilde işin bittiğini kayda geçiren tutanak için kullanılır. Kamu işlerinde bunun karşılığı geçici kabul tutanağıdır; iş bitirme belgesi, geçici kabulden sonra bu tutanak ve hakedişlere dayanarak düzenlenir."
           }
         ]
       },
@@ -947,6 +979,14 @@
           {
             "question": "Müteahhidi kim seçer?",
             "answer": "Malikler, hisseleri oranında salt çoğunlukla seçer."
+          },
+          {
+            "question": "Kentsel dönüşümde müteahhide vekâlet verilir mi?",
+            "answer": "Verilebilir, ama sınırlı olmalıdır: yalnızca ruhsat ve belediye işlemleri gibi belirli işler için, süreli ve tapu satışı ya da ipotek yetkisi içermeyen bir vekâletname tercih edin. Genel vekâletname vermeyin; imzadan önce bir avukata gösterin."
+          },
+          {
+            "question": "Müteahhit teslimi geciktirirse ne olur?",
+            "answer": "Sözleşmede yazılı gecikme cezası uygulanır. Bu yüzden sözleşmeye kesin teslim tarihi ve aylık gecikme bedeli yazdırın; ceza maddesi yoksa hakkınızı ancak dava yoluyla, daha uzun sürede arayabilirsiniz."
           }
         ]
       },
