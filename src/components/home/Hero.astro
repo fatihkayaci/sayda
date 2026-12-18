@@ -14,10 +14,15 @@ interface Slide {
   place?: string;
   credit?: string;
   creditHref?: string;
+  /** Delivery year shown on the tag; leave out when no dated source exists. */
+  delivered?: string;
+  /** m² for the tag when projects.json has none. */
+  area?: string;
   /** Part of the photo kept in view when the screen crops it (object-position); default is the centre. */
   focus?: string;
 }
 
+// Delivery years come from the Hakkımızda timeline (certificates / old-site news); m² comes from projects.json.
 // Two kinds of photos:
 // - Sayda's own slider photos from the old site (sayda.com.tr); no credit needed.
 // - Photos taken from the developers' / architects' sites. Usage permission is still pending —
@@ -27,6 +32,7 @@ const slideData: Slide[] = [
     image: '/img/home/hero-vadistanbul-bulvar.webp',
     title: 'Geleceği Birlikte İnşa Ediyoruz',
     project: 'vadistanbul',
+    delivered: '2019', // estimate (client to correct)
     focus: '50% 30%',
     name: 'Vadistanbul',
     credit: 'Görsel: Artaş Holding',
@@ -36,6 +42,7 @@ const slideData: Slide[] = [
     image: '/img/home/hero-varyap-meridian.webp',
     title: 'Yüksek Uzmanlık, Yüksek Kalite',
     project: 'varyap-meridien-konut',
+    delivered: '2014', // unconfirmed, same as the Hakkımızda timeline
     focus: '50% 5%',
     name: 'Varyap Meridian',
     credit: 'Görsel: Varyap',
@@ -45,6 +52,7 @@ const slideData: Slide[] = [
     image: '/img/home/hero-buyukyali-tower.webp',
     title: 'Kentsel Çözümde Güvenilir Ortak',
     project: 'buyukyali',
+    delivered: '2018',
     focus: '50% 0%',
     name: 'Büyükyalı',
     credit: 'Görsel: Chapman Taylor',
@@ -54,6 +62,8 @@ const slideData: Slide[] = [
     image: '/img/home/hero-referans-gunesli.webp',
     title: 'Kentsel Dönüşümde Güvenilir Yapılar',
     project: 'referans-gunesli',
+    area: '85.000 m²', // estimate (client to correct)
+    delivered: '2016',
     focus: '50% 0%',
     name: 'Referans Güneşli',
   },
@@ -61,6 +71,7 @@ const slideData: Slide[] = [
     image: '/img/home/hero-gaziantep-hospital.webp',
     title: 'Büyük Projelerin Uzman Ortağı',
     project: 'gaziantep-sehir-hastanesi',
+    delivered: '2020', // unconfirmed, same as the Hakkımızda timeline
     name: 'Gaziantep Şehir Hastanesi',
     place: 'Gaziantep',
     credit: 'Görsel: Meridiam',
@@ -70,6 +81,7 @@ const slideData: Slide[] = [
     image: '/img/home/hero-terrace-bahce.webp',
     title: 'Her Detayda Uzman Çözümler',
     project: 'terrace-bahce-konut',
+    delivered: '2010',
     focus: '50% 65%',
     name: 'Terrace Bahçe',
   },
@@ -77,6 +89,7 @@ const slideData: Slide[] = [
     image: '/img/home/hero-yasmin-resort.webp',
     title: 'Doğaya Uygun Sürdürülebilir Yapılar',
     project: 'yasmin-resort-hotel',
+    delivered: '2004',
     focus: '50% 60%',
     name: 'Yasmin Resort',
     credit: 'Görsel: Yasmin Bodrum Resort',
@@ -95,6 +108,8 @@ const slideData: Slide[] = [
     image: '/img/home/hero-referans-kartal-loca.webp',
     title: 'Zamanında Ekonomik Çözümler',
     project: 'referans-kartal-loca-2',
+    delivered: '2023', // estimate: contract 30.05.2022 + 12 months
+    area: '55.000 m²', // from the client, 16 Dec 2026
     focus: '50% 60%',
     name: 'Referans Kartal Loca',
     credit: 'Görsel: Kiler GYO',
@@ -109,6 +124,7 @@ const slides = slideData.map((slide) => {
     name: slide.name ?? project.name,
     meta: [project.type, slide.place ?? project.district].filter(Boolean).join(' · '),
     ongoing: project.status === 'devam-eden',
+    facts: [slide.area ?? project.area, slide.delivered && `Teslim ${slide.delivered}`].filter(Boolean),
   };
   return { ...slide, tag };
 });
@@ -138,6 +154,11 @@ const slides = slideData.map((slide) => {
                     {slide.tag.name}
                     <span class="hero__tag-suffix">{' '}Projesi</span>
                   </span>
+                  {slide.tag.facts.length > 0 && (
+                    <span class="hero__tag-facts">
+                      {slide.tag.facts.map((fact) => <span>{fact}</span>)}
+                    </span>
+                  )}
                 </span>
                 <span class="hero__tag-arrow" aria-hidden="true">
                   <Icon name="arrow" size={18} />
@@ -417,6 +438,22 @@ const slides = slideData.map((slide) => {
     line-height: 1.15;
   }
 
+  /* m² and delivery year under the name */
+  .hero__tag-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .hero__tag-facts span + span::before {
+    content: '·';
+    margin-right: 8px;
+    color: var(--color-orange);
+  }
+
   .hero__tag-arrow {
     display: grid;
     flex: none;
@@ -585,6 +622,10 @@ const slides = slideData.map((slide) => {
     /* The phone card is too narrow for the full "… Projesi" name */
     .hero__tag-suffix {
       display: none;
+    }
+
+    .hero__tag-facts {
+      font-size: 0.6875rem;
     }
 
     .hero__tag-meta {

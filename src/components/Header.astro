@@ -60,7 +60,7 @@ const claimedByChild = navLinks.some((item) => activeChildHref(item.children));
     <a href="/" class="header__logo">
       <span class="header__brand">
         <img src={site.logo} alt="Sayda İnşaat" width="196" height="46" />
-        <span class="header__tagline">{site.foundedYear}’dan beri güvenle inşa eder</span>
+        <span class="header__tagline">“{site.foundedYear}’dan beri güvenle inşa eder”</span>
       </span>
     </a>
 
@@ -207,7 +207,7 @@ const claimedByChild = navLinks.some((item) => activeChildHref(item.children));
     --logo-h: 40px;
     position: relative;
     display: grid;
-    gap: 3px;
+    gap: 6px;
   }
 
   .header__logo img {
@@ -242,7 +242,7 @@ const claimedByChild = navLinks.some((item) => activeChildHref(item.children));
 
     .header__brand {
       --logo-h: 52px;
-      gap: 5px;
+      gap: 9px;
     }
 
     .header .header__actions {

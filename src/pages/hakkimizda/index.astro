@@ -51,7 +51,7 @@ const timeline: { year: string; title: string; text: string; image: string; href
   { year: '2015', title: 'Atlas Park AVM', text: 'Sultanbeyli AVM ve ofis ince işleri', ...thumbOf('atlas-park-avm-ofis') },
   { year: '2016', title: 'Referans Güneşli', text: 'Konut ve AVM bloklarının ince işleri', ...thumbOf('referans-gunesli') },
   { year: '2017', title: 'M1 Adana AVM', text: 'Genişletme, betonarme kaba yapı', ...thumbOf('m1-real-avm') },
-  { year: '2018', title: 'Büyükyalı', text: '560.000 m² konut, ince işler', ...thumbOf('buyukyali') },
+  { year: '2018', title: 'Büyükyalı', text: '70.000 m² konut, ince işler', ...thumbOf('buyukyali') },
   { year: '2019', title: 'Gaziantep Entegre Sağlık Kampüsü', text: '640.000 m², ince işler (Şubat 2018 – Haziran 2019)', ...thumbOf('gaziantep-entegre-saglik-kampusu') },
   // 2020 is NOT from a dated source: placed here at the user's request (2026-11-03) — confirm with the client.
   { year: '2020', title: 'Gaziantep Şehir Hastanesi', text: '638.000 m² ana hastane binası kuleleri, ince işler', ...thumbOf('gaziantep-sehir-hastanesi') },
@@ -110,9 +110,9 @@ const refRows = [refs.slice(0, 6), refs.slice(6)];
 // Largest jobs by area, straight from the project records (first figure of the area field).
 const largestJobs = [
   { slug: 'gaziantep-sehir-hastanesi', name: 'Gaziantep Şehir Hastanesi' },
-  { slug: 'buyukyali', name: 'Büyükyalı' },
+  { slug: 'vadistanbul', name: 'Vadistanbul' },
   { slug: 'oyakkent-konut', name: 'Oyakkent · 1. Etap' },
-  { slug: 'vadistanbul', name: 'Vadistanbul · 3. Etap' },
+  { slug: 'akbati-avm-konut', name: 'Akbatı AVM' },
 ].map(({ slug, name }) => {
   const project = projectBySlug(slug);
   return { name, href: project.href, type: project.type, area: project.area.match(/[\d.]+/)![0] };
