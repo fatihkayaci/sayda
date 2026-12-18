@@ -13,6 +13,8 @@ export const blogCategoryLabel: Record<string, string> = Object.fromEntries(
 export type BlogBlock =
   | { type: 'lead' | 'p' | 'heading' | 'note' | 'sources'; text: string }
   | { type: 'quote'; text: string; author?: string }
+  /** Contact box inside the text: a question about the reader's own case, then phone and form. */
+  | { type: 'cta'; title: string; text: string }
   | { type: 'steps'; items: { title?: string; text: string }[] }
   | { type: 'list'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
@@ -28,6 +30,8 @@ const blockText = (block: BlogBlock): string => {
       return [block.head, ...block.rows].flat().join(' ');
     case 'faq':
       return block.items.map((i) => `${i.question} ${i.answer}`).join(' ');
+    case 'cta':
+      return '';
     default:
       return block.text;
   }

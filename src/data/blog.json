@@ -113,6 +113,11 @@
         "text": "Evet. Tespit, maliklere e-Devlet üzerinden bildirilir ve muhtarlıkta 15 gün ilan edilir. İlanın son gününden itibaren **15 gün içinde** binanın bulunduğu ildeki Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü'ne itiraz edilebilir. İtirazı, dördü üniversite öğretim üyesi olan 7 kişilik bir teknik heyet inceler. Kanuna dayanan idari işlemlere karşı tebliğten itibaren 30 gün içinde dava da açılabilir."
       },
       {
+        "type": "cta",
+        "title": "Binanız için kentsel dönüşüm mü düşünüyorsunuz?",
+        "text": "Durumunuzu anlatın, hangi adımda olduğunuza birlikte bakalım."
+      },
+      {
         "type": "heading",
         "text": "Bina ne zaman yıkılmak zorunda?"
       },
@@ -218,12 +223,12 @@
   },
   {
     "slug": "6306-uygulama-yonetmeligi-kentsel-donusum-sureci",
-    "title": "Kentsel Dönüşüm Süreci Adım Adım",
-    "seoTitle": "6306 Uygulama Yönetmeliği: Kentsel Dönüşüm Süreci Adım Adım",
-    "seoDescription": "Riskli yapı tespitinden tapu teslimine kadar kentsel dönüşümün 8 adımı, süreleri ve kimin ne yaptığı. 2026 güncel yönetmeliğe göre.",
+    "title": "6306 Sayılı Kanunun Uygulama Yönetmeliği: Kentsel Dönüşüm Süreci",
+    "seoTitle": "6306 Sayılı Kanun Uygulama Yönetmeliği 2026: 8 Adımda Süreç",
+    "seoDescription": "6306 Uygulama Yönetmeliği sade dille: son değişiklik 4 Şubat 2026. Tespitten tapuya 8 adım, yasal süreler, gereken belgeler ve kimin ne yaptığı.",
     "date": "2026-11-12",
     "image": "/img/projects/terrace-bahce-konut/terrace-bahce-konut-hd-02.webp",
-    "excerpt": "Riskli yapı tespitinden tapu teslimine kadar kentsel dönüşümün 8 adımı, süreleri ve kimin ne yaptığı. 2026 güncel yönetmeliğe göre.",
+    "excerpt": "6306 Uygulama Yönetmeliği sade dille: son değişiklik 4 Şubat 2026. Tespitten tapuya 8 adım, yasal süreler, gereken belgeler ve kimin ne yaptığı.",
     "category": "kentsel-donusum",
     "blocks": [
       {
@@ -344,6 +349,11 @@
         ]
       },
       {
+        "type": "cta",
+        "title": "Siz sürecin hangi adımındasınız?",
+        "text": "Binanızın durumunu anlatın, sıradaki adımı birlikte planlayalım."
+      },
+      {
         "type": "heading",
         "text": "Süreç nerede uzar?"
       },
@@ -372,7 +382,7 @@
         "type": "faq",
         "items": [
           {
-            "question": "Kentsel dönüşüm ne kadar sürer?",
+            "question": "Kentsel dönüşüm süreci ne kadar sürer?",
             "answer": "Mevzuatta toplam bir süre yok; süre en çok malik anlaşmasına ve projenin büyüklüğüne bağlıdır. Mevzuattaki sabit süreler: 10 iş günü (tapuya bildirim), 15 gün (ilan ve itiraz), en fazla 90 gün (tahliye), 6 iş günü (yıkım ruhsatı)."
           },
           {
@@ -520,6 +530,11 @@
         ]
       },
       {
+        "type": "cta",
+        "title": "Riskli yapı raporunuz çıktı mı?",
+        "text": "Yıkım, proje ve müteahhit seçimi için sonraki adımı konuşalım."
+      },
+      {
         "type": "heading",
         "text": "Rapor çıktıktan sonra ne olur?"
       },
@@ -554,7 +569,7 @@
       },
       {
         "type": "p",
-        "text": "Raporunuz çıktıysa sonraki adımları birlikte planlayalım: [kentsel dönüşüm süreci adım adım](/blog/6306-uygulama-yonetmeligi-kentsel-donusum-sureci) · [İletişim](/iletisim)"
+        "text": "Raporunuz çıktıysa sonraki adımları birlikte planlayalım: [kentsel dönüşüm süreci adım adım](/blog/6306-uygulama-yonetmeligi-kentsel-donusum-sureci) · [kentsel dönüşüm hizmetimiz](/faaliyet-alanlari/kentsel-donusum) · [İletişim](/iletisim)"
       },
       {
         "type": "note",
@@ -569,11 +584,11 @@
   {
     "slug": "muteahhit-is-bitirme-belgesi-nedir",
     "title": "Müteahhit İş Bitirme Belgesi Nedir?",
-    "seoTitle": "Müteahhit İş Bitirme Belgesi Nedir, Nasıl Alınır? (2026)",
-    "seoDescription": "İş bitirme, iş durum ve iş deneyim belgesi farkları, 2026 yetki belgesi grupları ve bir müteahhidin belgesinin nasıl kontrol edileceği.",
+    "seoTitle": "Müteahhit İş Bitirme Belgesi Nasıl Alınır, Sorgulanır? 2026",
+    "seoDescription": "İnşaat iş bitirme belgesi nereden ve nasıl alınır, müteahhidin belgesi e-Devlet’ten nasıl sorgulanır? 2026 grupları ve tutarları tek tabloda.",
     "date": "2026-11-12",
     "image": "/img/projects/torun-tower-ofis/torun-tower-ofis-cover.webp",
-    "excerpt": "İş bitirme, iş durum ve iş deneyim belgesi farkları, 2026 yetki belgesi grupları ve bir müteahhidin belgesinin nasıl kontrol edileceği.",
+    "excerpt": "İnşaat iş bitirme belgesi nereden ve nasıl alınır, müteahhidin belgesi e-Devlet’ten nasıl sorgulanır? 2026 grupları ve tutarları tek tabloda.",
     "category": "muteahhitlik",
     "blocks": [
       {
@@ -741,7 +756,7 @@
       },
       {
         "type": "heading",
-        "text": "Bir müteahhidin belgesini nasıl kontrol edersiniz?"
+        "text": "Müteahhidin belgesi nasıl sorgulanır?"
       },
       {
         "type": "list",
@@ -752,6 +767,11 @@
           "İş bitirme belgelerindeki projeleri görün; mümkünse yerinde gezin.",
           "Belgelerin gerçek işlerden alındığını sorgulayın: 27 Ocak 2026 değişikliğiyle, usulsüz yollarla alınmış bir grupla üstlenilen işlerden gelen belgeler artık kullanılamıyor."
         ]
+      },
+      {
+        "type": "cta",
+        "title": "Binanız için belgeli bir müteahhit mi arıyorsunuz?",
+        "text": "Yetki belgemizi ve tamamladığımız işleri sizinle paylaşalım."
       },
       {
         "type": "heading",
@@ -784,7 +804,7 @@
       },
       {
         "type": "p",
-        "text": "Kentsel dönüşümde müteahhit seçimi için tam kontrol listesine bakın: [Kentsel dönüşümde müteahhit nasıl seçilir?](/blog/kentsel-donusumde-muteahhit-nasil-secilir) · [Projelerimiz](/projeler)"
+        "text": "Kentsel dönüşümde müteahhit seçimi için tam kontrol listesine bakın: [Kentsel dönüşümde müteahhit nasıl seçilir?](/blog/kentsel-donusumde-muteahhit-nasil-secilir) · [Kentsel dönüşüm hizmetimiz](/faaliyet-alanlari/kentsel-donusum) · [Projelerimiz](/projeler)"
       },
       {
         "type": "note",
@@ -897,6 +917,11 @@
         ]
       },
       {
+        "type": "cta",
+        "title": "Teklif mi topluyorsunuz?",
+        "text": "Binanızın bilgilerini iletin, bizim teklifimizi de bu listeyle karşılaştırın."
+      },
+      {
         "type": "heading",
         "text": "Müteahhit işi yarıda bırakırsa ne olur?"
       },
@@ -927,7 +952,7 @@
       },
       {
         "type": "p",
-        "text": "Sayda İnşaat 1996'dan bu yana konut, ofis, AVM, otel ve sağlık yapıları tamamladı. Belgelerimizi [sertifikalar sayfamızda](/sertifikalar), tamamlanmış işlerimizi [projeler sayfamızda](/projeler) inceleyebilirsiniz. Teklif için: [İletişim](/iletisim)"
+        "text": "Sayda İnşaat 1996'dan bu yana konut, ofis, AVM, otel ve sağlık yapıları tamamladı. Belgelerimizi [sertifikalar sayfamızda](/sertifikalar), tamamlanmış işlerimizi [projeler sayfamızda](/projeler) inceleyebilirsiniz. Hizmetimizin ayrıntıları: [İstanbul’da kentsel dönüşüm](/faaliyet-alanlari/kentsel-donusum). Teklif için: [İletişim](/iletisim)"
       },
       {
         "type": "note",
