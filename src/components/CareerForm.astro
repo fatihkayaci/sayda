@@ -125,6 +125,7 @@ const { syncHash = false, bare = false } = Astro.props;
     const positionTypeInput = document.getElementById('ikPositionType') as HTMLInputElement | null;
     const cvInput = document.querySelector<HTMLInputElement>('input[name="cv"]');
     const cvLabel = document.getElementById('ikCvLabel');
+    const kalfaRequired = document.querySelectorAll<HTMLInputElement>('input[name="birth_info"], input[name="address"]');
     const card = document.querySelector<HTMLElement>('.ik-form-card');
     if (!tabButtons.length) return;
 
@@ -140,6 +141,9 @@ const { syncHash = false, bare = false } = Astro.props;
       if (tabLabelEl) tabLabelEl.textContent = LABELS[tab];
       if (positionTypeInput) positionTypeInput.value = LABELS[tab];
       if (cvInput) cvInput.required = tab === 'beyaz';
+      kalfaRequired.forEach((input) => {
+        input.required = tab === 'kalfa';
+      });
       if (!card?.hasAttribute('data-sync-hash')) return;
       try {
         const url = tab === 'beyaz' ? location.pathname + location.search : '#' + HASHES[tab];

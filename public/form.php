@@ -173,6 +173,12 @@ foreach ($forms[$type]['required'] as $key) {
     }
 }
 
+// Kalfa (ekipli) başvurusunda doğum bilgisi ve adres de zorunlu
+if ($type === 'career' && field('position_type', 40) === 'Kalfa (Ekipli)'
+    && (field('birth_info') === '' || field('address') === '')) {
+    respond(false, 'Lütfen zorunlu alanları doldurun.', 422);
+}
+
 $email = clean_line(field('email', 200));
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     respond(false, 'Geçerli bir e-posta adresi girin.', 422);
@@ -187,8 +193,10 @@ $labels = [
     'service' => 'İlgilendiği hizmet',
     'message' => 'Mesaj',
     'position_type' => 'Başvuru türü',
+    'position' => 'Başvurulan pozisyon',
     'birth_info' => 'Doğum yeri/tarihi',
     'address' => 'Adres',
+    'team_info' => 'Ekip bilgisi',
 ];
 for ($i = 1; $i <= 3; $i++) {
     $labels["exp{$i}_project"] = "Proje $i - Proje adı";
