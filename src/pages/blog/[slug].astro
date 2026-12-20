@@ -210,19 +210,20 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
                 case 'table':
                   return (
                     <div class="gd-table">
-                      <table>
-                        <thead>
-                          <tr>
+                      {/* The roles keep the table readable to screen readers when phones lay its rows out as a grid. */}
+                      <table role="table">
+                        <thead role="rowgroup">
+                          <tr role="row">
                             {block.head.map((cell) => (
-                              <th scope="col" set:html={inline(cell)} />
+                              <th scope="col" role="columnheader" set:html={inline(cell)} />
                             ))}
                           </tr>
                         </thead>
-                        <tbody>
+                        <tbody role="rowgroup">
                           {block.rows.map((row) => (
-                            <tr>
-                              {row.map((cell) => (
-                                <td set:html={inline(cell)} />
+                            <tr role="row">
+                              {row.map((cell, col) => (
+                                <td role="cell" data-label={plain(block.head[col])} set:html={inline(cell)} />
                               ))}
                             </tr>
                           ))}
@@ -252,8 +253,17 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
                         <a class="gd-inline-cta__phone" href={site.phoneHref}>
                           <Icon name="phone" size={18} /> {site.phone}
                         </a>
-                        <a class="gd-inline-cta__form" href="/iletisim#quote-form">Ön Değerlendirme</a>
+                        <a class="gd-inline-cta__form" href="/iletisim#quote-form">Ücretsiz Ön Değerlendirme</a>
                       </div>
+                    </aside>
+                  );
+                case 'cta-line':
+                  return (
+                    <aside class="gd-cta-line" aria-label="Telefon">
+                      <span>{block.text}</span>
+                      <a href={site.phoneHref}>
+                        <Icon name="phone" size={18} /> {site.phone}
+                      </a>
                     </aside>
                   );
                 case 'sources':
@@ -274,16 +284,19 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
               <p class="gd-author__label">Yazar</p>
               <a class="gd-author__name" href={blogAuthor.href}>{blogAuthor.name}</a>
               <p class="gd-author__role">{blogAuthor.role}</p>
+              <p class="gd-author__proof">
+                {site.name}, {site.foundedYear}’dan beri {site.stats.completedProjects}+ proje tamamladı. <a href="/projeler">Projelerimizi inceleyin</a>
+              </p>
             </div>
           </aside>
 
           <div class="gd-cta">
             <div>
               <strong>Sürecinizi birlikte planlayalım.</strong>
-              <span>Binanız için ücretsiz ön değerlendirme talep edin.</span>
+              <span>Binanızın durumunu anlatın, adımları birlikte çıkaralım.</span>
             </div>
             <a href="/iletisim#quote-form">
-              Ön Değerlendirme <Icon name="arrow" size={18} />
+              Ücretsiz Ön Değerlendirme <Icon name="arrow" size={18} />
             </a>
           </div>
         </div>
@@ -490,6 +503,12 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
   .gd-content .gd-author__role {
     font-size: 0.9375rem;
     line-height: 1.5;
+  }
+
+  .gd-content .gd-author__proof {
+    margin-top: 8px;
+    font-size: 1rem;
+    line-height: 1.6;
   }
 
   .gd-figure {
@@ -832,6 +851,30 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
     line-height: 1.7;
   }
 
+  .gd-cta-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 24px;
+    padding-block: 14px;
+    border-block: 2px solid var(--color-orange);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--color-navy-deep);
+  }
+
+  .gd-cta-line a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--color-navy);
+  }
+
   .gd-inline-cta {
     display: grid;
     gap: 20px;
@@ -1007,8 +1050,9 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
       grid-template-columns: minmax(0, 1fr);
     }
 
+    /* Lets the share buttons move below the article while the contents list stays above it */
     .gd-aside {
-      position: static;
+      display: contents;
     }
 
     .gd-share {
@@ -1031,6 +1075,54 @@ const jsonLd = faqItems.length > 0 ? [articleLd, breadcrumbLd, faqLd(faqItems)] 
 
     .gd-figure img {
       aspect-ratio: 4 / 3;
+    }
+
+    /* Each row becomes its own block: first cell as the title, the others side by side under their column name */
+    .gd-table table {
+      display: block;
+      min-width: 0;
+    }
+
+    .gd-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    .gd-table tbody {
+      display: block;
+    }
+
+    .gd-table tr {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 16px;
+      padding-block: 16px;
+      border-bottom: 1px solid var(--color-border-strong);
+    }
+
+    .gd-table td {
+      padding: 0;
+      border: 0;
+    }
+
+    .gd-table td:first-child {
+      grid-column: 1 / -1;
+      font-size: 1.0625rem;
+    }
+
+    .gd-table td:nth-child(2):last-child {
+      grid-column: 1 / -1;
+    }
+
+    .gd-table td:not(:first-child)::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--color-navy);
     }
 
     .gd-more__head > a {

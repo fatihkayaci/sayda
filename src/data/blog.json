@@ -1003,5 +1003,199 @@
         "text": "[6306 sayılı Kanun, m.6 ve m.7](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [Kat karşılığı sözleşmesinin şekil şartı](https://www.hukukihaber.net/arsa-payi-karsiligi-insaat-sozlesmesinin-sekli-ve-sekle-aykiriligin-hukuki-sonuclari/amp) · [Kentsel dönüşümde KDV oranı (2026)](https://www.isfaymm.com/mali-bulten/kentsel-donusum-kdv-orani-2026) · [Yarısı Bizden, 9768 sayılı Karar](https://www.resmigazete.gov.tr/eskiler/2025/05/20250501.htm)"
       }
     ]
+  },
+  {
+    "slug": "kentsel-donusum-kac-ay-surer",
+    "title": "Kentsel Dönüşüm Kaç Ay Sürer? Ruhsat ve Tapu Ne Zaman Verilir?",
+    "seoTitle": "Kentsel Dönüşüm Kaç Ay Sürer? Ruhsat ve Tapu Takvimi (2026)",
+    "seoDescription": "Kentsel dönüşüm tespitten tapuya genellikle 2–3 yıl sürer. Hangi aşama kaç gün, ruhsat ve tapu ne zaman çıkar? Adım adım takvim.",
+    "date": "2026-12-20",
+    "image": "/img/projects/referans-kartal-loca-1/referans-kartal-loca-1-cover.webp",
+    "excerpt": "Genellikle 2–3 yıl sürer. Bu yazıda her aşamanın yasal süresini, uygulamada ne kadar sürdüğünü, ruhsat ve tapunun ne zaman çıktığını bulacaksınız.",
+    "category": "kentsel-donusum",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Kentsel dönüşüm, riskli yapı tespitinden yeni dairelerin tapusuna kadar orta büyüklükte bir apartmanda genellikle **2–3 yıl** sürer; malikler anlaşamazsa 4 yıla kadar uzayabilir. Bu sürenin yaklaşık yarısı inşaattır, geri kalanı tespit, karar, tahliye ve ruhsat işlemleridir. Mevzuatta toplam bir süre yoktur, ama aşamaların çoğunun yasal süresi bellidir."
+      },
+      {
+        "type": "heading",
+        "text": "Kentsel dönüşümün hangi aşaması ne kadar sürer?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Aşama",
+          "Mevzuattaki süre",
+          "Uygulamada genellikle"
+        ],
+        "rows": [
+          [
+            "Riskli yapı tespiti",
+            "Belirlenmemiş",
+            "2–8 hafta"
+          ],
+          [
+            "Rapor onayı ve tapuya bildirim",
+            "En geç 10 iş günü",
+            "2–4 hafta"
+          ],
+          [
+            "İlan ve itiraz",
+            "15 gün ilan, ardından 15 gün itiraz",
+            "Yaklaşık 1 ay"
+          ],
+          [
+            "Malik kararı ve müteahhit seçimi",
+            "Toplantı çağrısı için 15 gün",
+            "1–6 ay"
+          ],
+          [
+            "Tahliye",
+            "En fazla 90 gün",
+            "1–3 ay"
+          ],
+          [
+            "Yıkım",
+            "Yıkım ruhsatı 6 iş günü",
+            "2–4 hafta"
+          ],
+          [
+            "Proje ve yapı ruhsatı",
+            "Eksiksiz başvuruda en geç 30 gün",
+            "3–6 ay"
+          ],
+          [
+            "İnşaat",
+            "Sözleşmedeki süre",
+            "12–24 ay"
+          ],
+          [
+            "Yapı kullanma izni (iskan)",
+            "Başvurudan sonra 30 gün",
+            "1–2 ay"
+          ],
+          [
+            "Kat mülkiyeti tapusu",
+            "Belirlenmemiş",
+            "2–6 hafta"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "\"Uygulamada\" sütunu İstanbul'da 10–30 daireli bir apartman için tahmindir; binanın büyüklüğüne, malik sayısına ve belediyenin iş yüküne göre değişir. Bazı aşamalar üst üste yürüyebilir: örneğin yeni proje, tahliye ve yıkım sürerken hazırlanırsa 2–3 ay kazanılır."
+      },
+      {
+        "type": "cta-line",
+        "text": "Sizin binanız hangi aşamada? Arayın, birlikte bakalım."
+      },
+      {
+        "type": "heading",
+        "text": "Kentsel dönüşümde ruhsat ne zaman alınır?"
+      },
+      {
+        "type": "p",
+        "text": "Yeni binanın yapı ruhsatı, eski bina yıkıldıktan ve proje onaylandıktan sonra alınır. İmar Kanunu'na göre belediye, eksiksiz bir başvuruyu **en geç 30 gün** içinde sonuçlandırmalıdır. Süreyi asıl uzatan, başvurudan önceki hazırlıktır: zemin etüdü, mimari ve statik projeler, gerekiyorsa imar durumu düzeltmeleri."
+      },
+      {
+        "type": "p",
+        "text": "Ruhsattan önce şunların tamamlanmış olması gerekir:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Maliklerin hisseleri oranında salt çoğunlukla aldığı karar ve tebliğler. Şubat 2026 değişikliğinden beri belediye, ruhsat vermeden önce bunu Kentsel Dönüşüm Müdürlüğü'nden teyit ediyor.",
+          "Müteahhidin, yapı yaklaşık maliyetinin %6'sı kadar teminatı (bina tamamlama sigortası yapılmışsa aranmaz).",
+          "Zemin etüdü ve onaylı projeler.",
+          "Yapı denetim kuruluşuyla sözleşme."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kentsel dönüşümde tapu ne zaman verilir?"
+      },
+      {
+        "type": "p",
+        "text": "Kentsel dönüşümde tapu kaydı üç kez değişir. Kesin tapu, yani kat mülkiyetli tapu, bina bitip iskan alındıktan sonra verilir."
+      },
+      {
+        "type": "steps",
+        "items": [
+          {
+            "title": "Yıkımdan sonra: arsa payı",
+            "text": "Bina yıkılınca eski kat mülkiyeti tapudan kaldırılır, her malikin elinde arsa payı kalır. Riskli yapı şerhi de kaldırılır; yerine taşınmazın 6306 sayılı Kanun kapsamında olduğu yazılır."
+          },
+          {
+            "title": "Ruhsattan sonra: kat irtifakı",
+            "text": "Ruhsat alınınca onaylı projeye göre kat irtifakı kurulur ve hangi dairenin kime ait olacağı tapuya geçer. İstanbul'daki Yarısı Bizden desteğinin ödenmeye başlaması da bu aşamayı bekler."
+          },
+          {
+            "title": "İskandan sonra: kat mülkiyeti",
+            "text": "Bina tamamlanıp yapı kullanma izni alınınca kat irtifakı kat mülkiyetine çevrilir. Halk arasında \"kesin tapu\" denen budur."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Müteahhide devredilecek arsa paylarının tamamını peşin değil, inşaatın ilerlemesine göre kademeli devretmek malikler için daha güvenlidir. Bunun sözleşmeye açıkça yazılması gerekir."
+      },
+      {
+        "type": "cta",
+        "title": "Binanız için bir takvim mi çıkarmak istiyorsunuz?",
+        "text": "Hangi aşamada olduğunuzu anlatın, kalan süreyi birlikte hesaplayalım."
+      },
+      {
+        "type": "heading",
+        "text": "Kentsel dönüşüm neden uzar?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Malikler arası anlaşmazlık:** Salt çoğunluk sağlanamazsa ya da katılmayanların payı satışa çıkarsa bu aşama aylar sürebilir.",
+          "**Geciken tahliye:** 90 gün dolunca bina mülki amir eliyle boşaltılır, ama bu da ek zaman alır.",
+          "**Eksik rapor:** İl Müdürlüğü'nün iade ettiği rapor için 30 günlük düzeltme süresi verilir.",
+          "**Proje ve imar sorunları:** İmar durumu, otopark ya da emsal hesabındaki sorunlar ruhsatı geciktirir.",
+          "**Müteahhit kaynaklı gecikme:** Kesin teslim tarihi ve gecikme cezası yazılmamış sözleşmelerde inşaat uzayabilir."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Kentsel dönüşüm en kısa kaç ayda biter?",
+            "answer": "Her şey yolunda giderse tespitten iskana yaklaşık 20–24 ay. Bunun en az 12 ayı inşaattır."
+          },
+          {
+            "question": "Kentsel dönüşümde ruhsat kaç günde çıkar?",
+            "answer": "Başvuru eksiksizse belediye en geç 30 gün içinde sonuçlandırmalıdır. Projelerin hazırlanması bu süreye dahil değildir ve genellikle birkaç ay sürer."
+          },
+          {
+            "question": "Kentsel dönüşümde tapu ne zaman verilir?",
+            "answer": "Kat irtifaklı tapu ruhsattan sonra, kesin (kat mülkiyetli) tapu ise iskan alındıktan sonra verilir."
+          },
+          {
+            "question": "Kira yardımı inşaat bitene kadar verilir mi?",
+            "answer": "Hayır. Riskli yapılarda kira yardımı 18 ay verilir."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Süreci adım adım görmek için: [Kentsel dönüşüm süreci ve 6306 Uygulama Yönetmeliği](/blog/6306-uygulama-yonetmeligi-kentsel-donusum-sureci) · [Riskli yapı tespit raporu kaç günde çıkar?](/blog/riskli-yapi-tespit-raporu-kac-gunde-cikar) · [Kentsel dönüşüm hizmetimiz](/faaliyet-alanlari/kentsel-donusum) · [İletişim](/iletisim)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır. Uygulamadaki süreler tahminidir; binanın büyüklüğüne, malik sayısına ve belediyeye göre değişir."
+      },
+      {
+        "type": "sources",
+        "text": "[6306 sayılı Kanun](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [6306 Uygulama Yönetmeliği](https://www.lexpera.com.tr/mevzuat/yonetmelikler/6306-sayili-kanunun-uygulama-yonetmeligi) · [3194 sayılı İmar Kanunu](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.3194.pdf) · [TKGM 2024/1 sayılı Genelge](https://www.tkgm.gov.tr/sites/default/files/2024-02/2024-1%20say%C4%B1l%C4%B1%20genelge.pdf)"
+      }
+    ]
   }
 ]

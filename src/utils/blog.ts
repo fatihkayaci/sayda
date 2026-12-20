@@ -15,6 +15,8 @@ export type BlogBlock =
   | { type: 'quote'; text: string; author?: string }
   /** Contact box inside the text: a question about the reader's own case, then phone and form. */
   | { type: 'cta'; title: string; text: string }
+  /** One-line call to action with the phone number, for right after the part that answers the title. */
+  | { type: 'cta-line'; text: string }
   | { type: 'steps'; items: { title?: string; text: string }[] }
   | { type: 'list'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
@@ -31,6 +33,7 @@ const blockText = (block: BlogBlock): string => {
     case 'faq':
       return block.items.map((i) => `${i.question} ${i.answer}`).join(' ');
     case 'cta':
+    case 'cta-line':
       return '';
     default:
       return block.text;
