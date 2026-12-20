@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Splash from '../components/Splash.astro';
 import Hero from '../components/home/Hero.astro';
 import Intro from '../components/home/Intro.astro';
 import FeaturedProjects from '../components/home/FeaturedProjects.astro';
@@ -14,6 +15,7 @@ import Videos from '../components/home/Videos.astro';
   organizationSchema
   overlayHeader
 >
+  <Splash slot="splash" />
   <Hero />
   <Intro />
   <Services />

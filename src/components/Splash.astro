@@ -17,7 +17,7 @@ import site from '../data/site.json';
 </div>
 <noscript><style>#splash{display:none}</style></noscript>
 
-<script is:inline data-astro-rerun>
+<script is:inline>
   (function () {
     var el = document.getElementById('splash');
     if (!el) return;
@@ -36,9 +36,7 @@ import site from '../data/site.json';
       done();
       return;
     }
-    // The page loads underneath. Leave once it has loaded, but not before the drawing
-    // finishes (1.5s) and never later than 1.9s (+0.4s fade).
-    var start = Date.now();
+    // The page loads underneath. The whole intro takes 1s: 0.75s of drawing, then a 0.25s fade.
     var gone = false;
     var leave = function () {
       if (gone) return;
@@ -47,14 +45,13 @@ import site from '../data/site.json';
       done();
       setTimeout(function () {
         el.remove();
-      }, 400);
+      }, 250);
     };
-    var whenLoaded = function () {
-      setTimeout(leave, Math.max(0, 1500 - (Date.now() - start)));
-    };
-    if (document.readyState === 'complete') whenLoaded();
-    else window.addEventListener('load', whenLoaded, { once: true });
-    setTimeout(leave, 1900);
+    // Counted from the first frame, so a slow first paint doesn't cut the drawing short.
+    requestAnimationFrame(function () {
+      setTimeout(leave, 750);
+    });
+    setTimeout(leave, 3000);
   })();
 </script>
 
@@ -68,8 +65,8 @@ import site from '../data/site.json';
     overflow: hidden;
     background: var(--color-navy-deep);
     transition:
-      opacity 400ms ease,
-      transform 400ms ease;
+      opacity 250ms ease,
+      transform 250ms ease;
   }
 
   /* Blueprint grid */
@@ -83,7 +80,7 @@ import site from '../data/site.json';
       linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
     background-size: 40px 40px;
     background-position: center;
-    animation: splash-fade 400ms ease forwards;
+    animation: splash-fade 200ms ease forwards;
   }
 
   .splash.is-leaving {
@@ -101,7 +98,7 @@ import site from '../data/site.json';
   .splash__rule {
     position: absolute;
     background: rgba(255, 255, 255, 0.35);
-    animation: 650ms cubic-bezier(0.65, 0, 0.35, 1) forwards;
+    animation: 350ms cubic-bezier(0.65, 0, 0.35, 1) forwards;
   }
 
   .splash__rule--top,
@@ -125,25 +122,25 @@ import site from '../data/site.json';
   .splash__rule--top {
     top: 0;
     transform-origin: left;
-    animation-delay: 100ms;
+    animation-delay: 0ms;
   }
 
   .splash__rule--bottom {
     bottom: 0;
     transform-origin: right;
-    animation-delay: 220ms;
+    animation-delay: 60ms;
   }
 
   .splash__rule--left {
     left: 0;
     transform-origin: top;
-    animation-delay: 160ms;
+    animation-delay: 30ms;
   }
 
   .splash__rule--right {
     right: 0;
     transform-origin: bottom;
-    animation-delay: 280ms;
+    animation-delay: 90ms;
   }
 
   .splash__logo {
@@ -161,8 +158,8 @@ import site from '../data/site.json';
     stroke-dasharray: 1;
     stroke-dashoffset: 1;
     animation:
-      splash-draw 800ms 350ms cubic-bezier(0.65, 0, 0.35, 1) forwards,
-      splash-fill 350ms 1000ms ease forwards;
+      splash-draw 420ms 80ms cubic-bezier(0.65, 0, 0.35, 1) forwards,
+      splash-fill 180ms 430ms ease forwards;
   }
 
   /* Dimension line under the logo */
@@ -174,7 +171,7 @@ import site from '../data/site.json';
     height: 9px;
     border-inline: 1px solid var(--color-orange);
     opacity: 0;
-    animation: splash-fade 350ms 950ms ease forwards;
+    animation: splash-fade 180ms 400ms ease forwards;
   }
 
   .splash__dim::before {

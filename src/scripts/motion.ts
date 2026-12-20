@@ -1,12 +1,12 @@
 // Site-wide motion: scroll reveals, word-by-word headings, image wipes, count-up numbers and the
-// page-change curtain. Runs on first load and after every ClientRouter navigation.
+// page-change fade. Runs on first load and after every ClientRouter navigation.
 
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Images that are part of a hero, a logo strip or the lightbox keep their own behaviour.
 const NO_IMAGE_WIPE = '.hero, .page-hero, .project-hero, .projects-hero, .svc-hero, .clients, dialog, [data-no-reveal]';
 
-// Links that switch a tab in place (project filters, service pills) should feel instant, so no curtain.
+// Links that switch a tab in place (project filters, service pills) should feel instant, so no fade.
 const IN_PLACE_LINKS = 'a.svc-hero__pill, a.projects-filters__btn';
 
 function onVisible(targets: Iterable<Element>, threshold: number, run: (el: Element) => void, rootMargin = '0px') {
@@ -126,25 +126,22 @@ function start() {
 }
 
 start();
-document.addEventListener('astro:after-swap', () => {
-  // A new page arrives under the curtain: lift it.
-  const curtain = document.querySelector<HTMLElement>('.curtain');
-  if (!curtain?.classList.contains('is-in')) return;
-  curtain.classList.replace('is-in', 'is-out');
-  setTimeout(() => curtain.classList.remove('is-out'), 650);
+
+// The splash belongs to the entrance only: once any page has loaded, it stays away for the rest of the visit.
+try {
+  sessionStorage.setItem('sayda-splash', '1');
+} catch {}
+document.addEventListener('astro:before-swap', (event) => event.newDocument.getElementById('splash')?.remove());
+
+// A new page fades in quickly; nothing holds the navigation back.
+let inPlace = false;
+document.addEventListener('astro:before-preparation', (event) => {
+  inPlace = !!event.sourceElement?.closest(IN_PLACE_LINKS);
 });
+document.addEventListener('astro:after-swap', () => {
+  if (inPlace || reducedMotion()) return;
+  document.querySelector('main')?.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150, easing: 'ease-out' });
+});
+
 // Every step above skips what it has already handled, so running again on the first load is harmless.
 document.addEventListener('astro:page-load', start);
-
-// Before a navigation, the curtain covers the screen; the new page is fetched meanwhile.
-document.addEventListener('astro:before-preparation', (event) => {
-  const curtain = document.querySelector<HTMLElement>('.curtain');
-  if (!curtain || reducedMotion() || event.sourceElement?.closest(IN_PLACE_LINKS)) return;
-  const load = event.loader;
-  event.loader = async () => {
-    curtain.classList.remove('is-out');
-    curtain.getBoundingClientRect();
-    curtain.classList.add('is-in');
-    await Promise.all([load(), new Promise((resolve) => setTimeout(resolve, 450))]);
-  };
-});

@@ -26,7 +26,7 @@ const { title, description, organizationSchema, ogImage, hideCtaBanner, jsonLd, 
 ---
 
 <!doctype html>
-<!-- The page-change curtain replaces the router's default cross-fade. -->
+<!-- The short fade in scripts/motion.ts replaces the router's default cross-fade. -->
 <html lang="tr" transition:animate="none">
   <head>
     <meta charset="UTF-8" />
@@ -51,17 +51,14 @@ const { title, description, organizationSchema, ogImage, hideCtaBanner, jsonLd, 
     }
   </head>
   <body class:list={{ 'overlay-header': overlayHeader }}>
-    {/* The intro splash (components/Splash.astro) is off: it covered the hero and cost ~5 points of mobile Lighthouse score. */}
+    {/* Intro splash; only the home page fills this. */}
+    <slot name="splash" />
     <Header transition:persist />
     <main>
       <slot />
     </main>
     {!hideCtaBanner && <CtaBanner />}
     <Footer transition:persist />
-
-    <div class="curtain" aria-hidden="true" transition:persist="sayda-curtain">
-      <img class="curtain__logo" src={site.logo} alt="" width="287" height="66" />
-    </div>
 
     <script>
       import '../scripts/motion';
