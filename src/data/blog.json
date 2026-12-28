@@ -1197,5 +1197,393 @@
         "text": "[6306 sayılı Kanun](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf) · [6306 Uygulama Yönetmeliği](https://www.lexpera.com.tr/mevzuat/yonetmelikler/6306-sayili-kanunun-uygulama-yonetmeligi) · [3194 sayılı İmar Kanunu](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.3194.pdf) · [TKGM 2024/1 sayılı Genelge](https://www.tkgm.gov.tr/sites/default/files/2024-02/2024-1%20say%C4%B1l%C4%B1%20genelge.pdf)"
       }
     ]
+  },
+  {
+    "slug": "muteahhit-yuzde-kac-alir-ev-sahibi-para-oder-mi",
+    "title": "Kentsel Dönüşümde Müteahhit Yüzde Kaç Alır, Ev Sahibi Para Öder mi?",
+    "seoTitle": "Müteahhit Yüzde Kaç Alır? Ev Sahibi Para Öder mi? (2026)",
+    "seoDescription": "Kentsel dönüşümde müteahhidin payı nasıl belirlenir, ev sahibi ne zaman üste para öder? Daire sayısına göre tablo ve 2026 rakamlarıyla örnek hesap.",
+    "date": "2026-12-28",
+    "image": "/img/projects/buyukyali/buyukyali-cover.webp",
+    "excerpt": "Müteahhidin payını yeni binada çıkan fazladan daireler belirler. Fazla daire yoksa ya da azsa ev sahibi üste para öder. Tablo ve örnek hesapla anlattık.",
+    "category": "kentsel-donusum",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Müteahhidin alacağı pay için yasal bir oran yoktur. İstanbul'da kat karşılığı anlaşmalarda müteahhidin payı genellikle **%40–50** civarındadır; arsanın çok değerli olduğu semtlerde %35'e kadar inebilir. Ev sahibinin para ödeyip ödemeyeceği ise yeni binada kaç fazla daire çıktığına bağlıdır: fazla daireler inşaatın masrafını karşılıyorsa ödemez, karşılamıyorsa farkı öder."
+      },
+      {
+        "type": "heading",
+        "text": "Müteahhidin payı neye göre belirlenir?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**İmar hakkı:** Yeni binaya eskisinden ne kadar fazla alan yapılabildiği. En belirleyici konu budur.",
+          "**Semtteki daire fiyatı:** Daireler ne kadar pahalıysa müteahhit masrafını o kadar az daireyle çıkarır, ev sahiplerine daha çok pay kalır.",
+          "**İnşaat maliyeti:** Kat sayısı, zemin, bodrum ve otopark maliyeti değiştirir.",
+          "**Malzeme ve ek masraflar:** Teknik şartname, kira desteği ve taşınma gibi kalemler de paya yansır."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ev sahibi ne zaman üste para öder?"
+      },
+      {
+        "type": "p",
+        "text": "10 daireli eski bir binayı düşünelim. Herkes eskisiyle aynı büyüklükte bir daire alacak olsun:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Yeni binadaki daire",
+          "Müteahhide kalan",
+          "Müteahhidin payı",
+          "Ev sahibi para öder mi?"
+        ],
+        "rows": [
+          [
+            "20",
+            "10 daire",
+            "%50",
+            "Genellikle hayır"
+          ],
+          [
+            "15",
+            "5 daire",
+            "%33",
+            "Semtteki daire fiyatına bağlı"
+          ],
+          [
+            "12",
+            "2 daire",
+            "%17",
+            "Büyük olasılıkla evet"
+          ],
+          [
+            "10",
+            "Yok",
+            "%0",
+            "Evet, inşaatın bedelini malikler öder"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "İstanbul'da birçok eski apartman imar hakkını zaten kullanmıştır, bu yüzden yeni binada fazla daire çıkmayabilir. Böyle binalarda üç yol vardır: malikler inşaat bedelini öder, daireler küçülür ya da ikisi birlikte uygulanır."
+      },
+      {
+        "type": "cta-line",
+        "text": "Binanızda kaç daire çıkar, merak mı ediyorsunuz? Arayın, birlikte bakalım."
+      },
+      {
+        "type": "heading",
+        "text": "Ev sahibi ne kadar öder? 2026 örnek hesabı"
+      },
+      {
+        "type": "p",
+        "text": "2026 piyasa ortalamasına göre bir apartmanın metrekaresi, müteahhit kârı dahil yaklaşık **30.000 TL**'dir. Müteahhide hiç daire kalmayan bir binada, ortak alanlardan düşen payla birlikte daire başına 130 m² inşaat yapıldığını varsayalım:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Kalem",
+          "Daire başına"
+        ],
+        "rows": [
+          [
+            "İnşaat bedeli (130 m² × 30.000 TL)",
+            "3.900.000 TL"
+          ],
+          [
+            "Yarısı Bizden hibesi",
+            "− 875.000 TL"
+          ],
+          [
+            "Yarısı Bizden kredisi (geri ödenir)",
+            "− 875.000 TL"
+          ],
+          [
+            "Ev sahibinin cebinden çıkacak tutar",
+            "2.150.000 TL"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bu hesap KDV hariçtir ve yalnızca fikir verir. Kat sayısı, zemin ve seçilen malzeme bu rakamı değiştirir. Basına konuşan bir gayrimenkul uzmanı, Ekim 2026'da istenen ek ödemeleri Bağcılar için daire başına 350–400 bin TL, Bahçelievler için 1,2–1,5 milyon TL, Florya için yaklaşık 3 milyon TL olarak aktardı."
+      },
+      {
+        "type": "heading",
+        "text": "Yarısı Bizden desteği farkı karşılar mı?"
+      },
+      {
+        "type": "p",
+        "text": "Bir kısmını karşılar. İstanbul'da koşulları sağlayan binalarda konut başına **875.000 TL hibe, 875.000 TL kredi ve 125.000 TL taşınma desteği** verilir. Hibe geri ödenmez, kredi ödenir. Kampanyanın süresi 31 Aralık 2027'ye uzatıldı."
+      },
+      {
+        "type": "cta",
+        "title": "Binanız için gerçek rakamı öğrenmek ister misiniz?",
+        "text": "Adresinizi ve daire sayınızı iletin, imar durumuna bakıp size nasıl bir paylaşım çıkabileceğini anlatalım."
+      },
+      {
+        "type": "heading",
+        "text": "Teklifleri karşılaştırırken yüzdeye mi bakılmalı?"
+      },
+      {
+        "type": "p",
+        "text": "Yalnızca yüzdeye bakmak yanıltır. %55 veren bir teklif, daha küçük ya da arka cephede bir daire anlamına gelebilir. Her müteahhitten şunları yazılı isteyin:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Size düşen dairenin **net metrekaresi**, katı ve cephesi",
+          "Üste ödenecek para varsa tutarı, taksitleri ve sonradan artıp artmayacağı",
+          "KDV'yi, proje ve ruhsat masraflarını kimin ödeyeceği",
+          "Kira desteğinin tutarı ve süresi",
+          "Otopark ve deponun kime ait olacağı",
+          "Teslim tarihi ve gecikme cezası"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Piyasanın çok üstünde pay öneren teklife de dikkat edin: masrafını çıkaramayan müteahhit işi yarıda bırakabilir ya da malzemeden kısabilir."
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Müteahhit yüzde 50 alır mı?",
+            "answer": "Alabilir. Yarı yarıya paylaşım yaygındır ama kural değildir; imar hakkına ve semtteki daire fiyatlarına göre pazarlıkla belirlenir."
+          },
+          {
+            "question": "Ev sahibi hiç para ödemeden evini yenileyebilir mi?",
+            "answer": "Evet. Yeni binada müteahhidin masrafını ve kârını karşılayacak kadar fazla daire çıkıyorsa malikler para ödemeden yeni dairelerini alabilir."
+          },
+          {
+            "question": "Müteahhit sonradan ek para isteyebilir mi?",
+            "answer": "Bu, sözleşmeye bağlıdır. Tutarın sabit olduğu ve hangi durumda değişebileceği açıkça yazılmalıdır. İmzadan önce sözleşmeyi bir avukata gösterin."
+          },
+          {
+            "question": "Kentsel dönüşümde tapu ve noter harcı ödenir mi?",
+            "answer": "6306 sayılı Kanun kapsamındaki işlemler noter harcından, tapu harcından, belediye harçlarından ve damga vergisinden muaftır. Muafiyetin sizin işleminizi kapsayıp kapsamadığını tapu müdürlüğüne ya da belediyeye sorun."
+          },
+          {
+            "question": "Dairem küçülür mü?",
+            "answer": "Küçülebilir. İmar hakkı artmıyorsa müteahhide pay ayırmak, ortak alanları ve otoparkı sığdırmak için daireler küçülebilir. Bu yüzden teklifte net metrekareyi isteyin."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Devamı için: [Kentsel dönüşümde müteahhit nasıl seçilir?](/blog/kentsel-donusumde-muteahhit-nasil-secilir) · [Kentsel dönüşüm kaç ay sürer?](/blog/kentsel-donusum-kac-ay-surer) · [Kat karşılığı inşaat](/faaliyet-alanlari/kat-karsiligi-insaat) · [Kentsel dönüşüm hizmetimiz](/faaliyet-alanlari/kentsel-donusum) · [İletişim](/iletisim)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır, hukuki ya da mali danışmanlık yerine geçmez. Oranlar ve örnek hesap tahminidir; her binada değişir."
+      },
+      {
+        "type": "sources",
+        "text": "[Yarısı Bizden süre uzatımı, Ekim 2026](https://www.haberler.com/guncel/istanbul-da-yarisi-bizden-desteginin-suresi-31-20347080-haberi/) · [Ek ödeme tutarları, Milli Gazete, Ekim 2026](https://www.milligazete.com.tr/kentsel-donusumde-ek-odeme-uyarisi-3-milyon-tlyi-buluyor) · [6306 sayılı Kanun, m.7](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6306.pdf)"
+      }
+    ]
+  },
+  {
+    "slug": "ofis-tadilati-maliyeti-ne-kadar-kac-hafta-surer",
+    "title": "Ofis Tadilatı Ne Kadar Tutar, Kaç Hafta Sürer?",
+    "seoTitle": "Ofis Tadilatı 2026: m² Maliyeti, Süre ve Teklif Alma Rehberi",
+    "seoDescription": "Ofis tadilatının 2026 m² maliyeti, büyüklüğe göre süresi, gereken izinler ve teklif alırken istenecekler. 1.000 m² anahtar teslim ofis örneğiyle.",
+    "date": "2026-12-28",
+    "image": "/img/blog/ofis-tadilati.webp",
+    "excerpt": "Ofisinizi yaptırmadan önce bilmeniz gerekenler: m² maliyeti, süre, izinler ve teklifleri nasıl karşılaştıracağınız.",
+    "category": "muteahhitlik",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Anahtar teslim ofis tadilatı 2026'da metrekare başına yaklaşık **10.000–16.000 TL + KDV** tutar ve ofisin büyüklüğüne göre 3–16 hafta sürer. Fiyatı en çok klima ve elektrik altyapısı, cam bölmeler ve özel yapım mobilya değiştirir. Kesin rakam, ofis yerinde görüldükten sonra çıkar."
+      },
+      {
+        "type": "heading",
+        "text": "Ofis tadilatı ne kadar tutar?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ofis büyüklüğü",
+          "Yaklaşık bütçe (KDV hariç)",
+          "Yaklaşık uygulama süresi"
+        ],
+        "rows": [
+          [
+            "100 m²",
+            "1.000.000 – 1.600.000 TL",
+            "3–5 hafta"
+          ],
+          [
+            "250 m²",
+            "2.500.000 – 4.000.000 TL",
+            "5–8 hafta"
+          ],
+          [
+            "500 m²",
+            "5.000.000 – 8.000.000 TL",
+            "8–12 hafta"
+          ],
+          [
+            "1.000 m²",
+            "10.000.000 – 16.000.000 TL",
+            "12–16 hafta"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bütçeler piyasa ortalamasıyla hesaplanmıştır, teklif yerine geçmez. Süreler tasarım onaylandıktan sonraki uygulama içindir; özel üretim mobilya ve ithal malzeme süreyi uzatabilir."
+      },
+      {
+        "type": "cta-line",
+        "text": "Ofisinizin metrekaresini söyleyin, yaklaşık bütçeyi konuşalım."
+      },
+      {
+        "type": "heading",
+        "text": "Fiyatı neler değiştirir?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ofisin şu anki hali:** Hiç yapılmamış (shell & core) bir katta zemin, tavan ve tesisat baştan yapılır. Kullanılmış ofiste ise söküm masrafı vardır.",
+          "**Klima, elektrik ve data hattı:** Oda düzeni değişince bunların yeri de değişir.",
+          "**Cam bölme ve toplantı odaları:** Ses yalıtımı istendikçe maliyet artar.",
+          "**Mobilya:** Banko, dolap ve mutfak gibi özel yapım işler bütçeyi belirgin biçimde yükseltir.",
+          "**Binanın kuralları:** Birçok plazada gürültülü iş ve malzeme taşıma yalnızca belirli saatlerde yapılabilir."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ofis tadilatı için izin gerekir mi?"
+      },
+      {
+        "type": "p",
+        "text": "Boya, sıva, zemin ve tavan kaplaması ile elektrik ve sıhhi tesisat tamiri için İmar Kanunu'na göre ruhsat gerekmez. Taşıyıcı sisteme dokunan ya da ofisin kullanım amacını değiştiren işler ise ruhsata tabidir. Duvar yapılacak ya da kaldırılacaksa önce belediyeye danışın."
+      },
+      {
+        "type": "p",
+        "text": "Ofis kiralıksa mal sahibinden **yazılı izin** alın. Borçlar Kanunu'na göre yazılı izin veren mal sahibi, ayrıca yazılı olarak kararlaştırılmadıkça çıkarken ofisi eski haline getirmenizi isteyemez. Plazalarda bina yönetiminin onayı da istenebilir."
+      },
+      {
+        "type": "heading",
+        "text": "Çalışmaya devam ederken ofis yenilenebilir mi?"
+      },
+      {
+        "type": "p",
+        "text": "Çoğu ofiste yenilenebilir. Ofis bölümlere ayrılır, ekip bir bölümde çalışırken diğeri yapılır. Gürültülü ve tozlu işler mesai dışına alınır; akşam ve hafta sonu da çalışılarak süre kısaltılabilir. Bu yöntem işi bir miktar uzatır, ama geçici ofis kirasından ve taşınmadan kurtarır."
+      },
+      {
+        "type": "heading",
+        "text": "Teklif alırken neler istenmeli?"
+      },
+      {
+        "type": "p",
+        "text": "İki teklifi yalnızca toplam fiyata bakarak karşılaştırmayın. Ucuz görünen teklifte klima, elektrik ya da söküm eksik olabilir. Şunları yazılı isteyin:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "İş kalemleri ve miktarları (keşif listesi)",
+          "Malzemelerin markası ve modeli",
+          "Fiyata **dahil olmayan** işlerin listesi",
+          "Başlangıç ve teslim tarihi, gecikme olursa ne olacağı",
+          "Ödeme planı; ödemelerin biten işe bağlanması",
+          "Teslimden sonraki garanti süresi"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Mimar, elektrikçi, klimacı ve mobilyacıyla ayrı ayrı anlaşabilirsiniz. Anahtar teslimde ise bütün işlerden tek firma sorumludur; bir aksaklık olduğunda tek bir yeri ararsınız."
+      },
+      {
+        "type": "cta",
+        "title": "Ofisinizi mi yeniliyorsunuz?",
+        "text": "Metrekarenizi, semtinizi ve ne zaman taşınmak istediğinizi yazın. Ofisinizi yerinde görelim, size teklif hazırlayalım."
+      },
+      {
+        "type": "heading",
+        "text": "Sayda İnşaat hangi ofisleri yaptı?"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Proje",
+          "Yaptığımız iş"
+        ],
+        "rows": [
+          [
+            "[Capital Tower 10. kat ofisleri](/projeler/capital-tower-ofis)",
+            "1.000 m², anahtar teslim: ince işler, elektro-mekanik, ahşap, cam, metal, mobilya"
+          ],
+          [
+            "[Gayrettepe genel müdürlük katı](/projeler/genel-mudurluk-kum-koy-atik-ali-pasa)",
+            "Dekorasyon ve ince işler"
+          ],
+          [
+            "[Nidapark İstinye satış ofisi](/projeler/nidapark-istinye-satis-ofisi)",
+            "İnce işler"
+          ],
+          [
+            "[Torun Tower](/projeler/torun-tower-ofis)",
+            "40 katlı ofis kulesinin ince işleri"
+          ],
+          [
+            "[Vadistanbul 3. etap](/projeler/vadistanbul)",
+            "Ofis blokları ve otoparkların ince işleri"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "1996'dan bu yana ofis, otel, AVM ve konut projelerinde çalışıyoruz. Fotoğraflar için projelerin adına tıklayabilirsiniz."
+      },
+      {
+        "type": "heading",
+        "text": "Sık sorulan sorular"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "100 m² ofis tadilatı ne kadar tutar?",
+            "answer": "2026 piyasa ortalamasıyla yaklaşık 1.000.000 – 1.600.000 TL + KDV. Özel mobilya ve klima yenilemesi bu tutarı artırabilir."
+          },
+          {
+            "question": "Anahtar teslim ofis tadilatına neler dahildir?",
+            "answer": "Genellikle söküm, duvar, tavan, zemin, boya, elektrik, tesisat ve temizlik dahildir. Mobilya ve klima her teklifte olmayabilir, yazılı olarak sorun."
+          },
+          {
+            "question": "Kiralık ofiste tadilat masrafını kim öder?",
+            "answer": "Aksi yazılı olarak kararlaştırılmadıysa kiracı kendi istediği değişikliğin bedelini öder ve çıkarken değer artışı için para isteyemez. Mal sahibiyle kira indirimi konuşmak mümkündür."
+          },
+          {
+            "question": "Teklif için ne göndermeliyim?",
+            "answer": "Metrekare, semt, varsa kat planı, birkaç fotoğraf ve taşınmak istediğiniz tarih başlangıç için yeterlidir."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "İlgili sayfalar: [Bina ve tesis renovasyonu](/faaliyet-alanlari/bina-ve-tesis-renovasyonu) · [Anahtar teslim müteahhitlik](/faaliyet-alanlari/anahtar-teslim-muteahhitlik) · [Projelerimiz](/projeler) · [İletişim](/iletisim)"
+      },
+      {
+        "type": "note",
+        "text": "Bu yazı genel bilgilendirme amaçlıdır. Bütçe ve süreler tahminidir; ofisin durumuna ve seçilen malzemeye göre değişir."
+      },
+      {
+        "type": "sources",
+        "text": "[Ruhsat gerektirmeyen tadilatlar, İmar Kanunu m.21](https://hukukcularevi.com/basit-tamir-tadil-esasli-tadilat-ruhsat-imar-kanunu-21/) · [Kiracının tadilat hakkı, Borçlar Kanunu m.321](https://hukukcularevi.com/kiraci-tadilat-hakki-tbk-321-yazili-riza-eski-hale-getirme/)"
+      }
+    ]
   }
 ]
