@@ -297,4 +297,10 @@ if (!$sent) {
     respond(false, 'Gönderilemedi.', 500, $failDetail ?? null);
 }
 
+// Ölçüm: yalnızca müşteri formları sayılır; sayaç hata verse de form başarılı sayılır
+if (in_array($type, ['quote', 'contact'], true) && is_file(__DIR__ . '/metrics.php')) {
+    require_once __DIR__ . '/metrics.php';
+    record_lead($type, lead_path($_SERVER['HTTP_REFERER'] ?? ''), lead_path(field('landing_page', 200)), lead_source(field('visit_source', 20)));
+}
+
 respond(true, 'OK');
