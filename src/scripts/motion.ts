@@ -1,15 +1,12 @@
-// Site-wide motion: scroll reveals, word-by-word headings, image wipes, count-up numbers and the
+// Site-wide motion: scroll reveals, word-by-word headings, count-up numbers and the
 // page-change fade. Runs on first load and after every ClientRouter navigation.
 
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Images that are part of a hero, a logo strip or the lightbox keep their own behaviour.
-const NO_IMAGE_WIPE = '.hero, .page-hero, .project-hero, .projects-hero, .svc-hero, .clients, dialog, [data-no-reveal]';
-
 // Links that switch a tab in place (project filters, service pills) should feel instant, so no fade.
 const IN_PLACE_LINKS = 'a.svc-hero__pill, a.projects-filters__btn';
 
-function onVisible(targets: Iterable<Element>, threshold: number, run: (el: Element) => void, rootMargin = '0px') {
+function onVisible(targets: Iterable<Element>, threshold: number, run: (el: Element) => void) {
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -18,7 +15,7 @@ function onVisible(targets: Iterable<Element>, threshold: number, run: (el: Elem
         io.unobserve(entry.target);
       });
     },
-    { threshold, rootMargin }
+    { threshold }
   );
   for (const el of targets) io.observe(el);
 }
@@ -49,11 +46,6 @@ function splitWords(heading: HTMLElement) {
     node.replaceWith(fragment);
   });
   heading.dataset.wordsReady = '';
-}
-
-function isOnScreen(el: Element) {
-  const rect = el.getBoundingClientRect();
-  return rect.bottom > 0 && rect.top < window.innerHeight && rect.height > 0;
 }
 
 // Count-up numbers ([data-countup], not [data-count]: the project gallery uses that for its layout).
@@ -88,32 +80,6 @@ function initMotion() {
   const headings = document.querySelectorAll<HTMLElement>('[data-words]:not([data-words-ready])');
   headings.forEach(splitWords);
   onVisible(headings, 0.3, (el) => el.classList.add('in'));
-
-  // Only images still below the fold get the wipe, so nothing on the first screen is held back.
-  const images = [...document.querySelectorAll<HTMLImageElement>('main img:not(.img-wipe)')].filter(
-    (img) => !img.closest(NO_IMAGE_WIPE) && !isOnScreen(img)
-  );
-  if (!reducedMotion()) {
-    // A fully clipped image counts as invisible to both lazy loading and IntersectionObserver,
-    // so the image's box (its parent) is watched instead and lazy images are fetched a little early.
-    const imagesIn = new Map<Element, HTMLImageElement[]>();
-    images.forEach((img) => {
-      img.classList.add('img-wipe');
-      const box = img.parentElement!;
-      imagesIn.set(box, [...(imagesIn.get(box) ?? []), img]);
-    });
-    onVisible(imagesIn.keys(), 0, (box) => imagesIn.get(box)!.forEach((img) => (img.loading = 'eager')), '600px 0px');
-    onVisible(imagesIn.keys(), 0.15, (box) =>
-      imagesIn.get(box)!.forEach((img) => {
-        const show = () => img.classList.add('in');
-        if (img.complete) show();
-        else {
-          img.addEventListener('load', show, { once: true });
-          img.addEventListener('error', show, { once: true });
-        }
-      })
-    );
-  }
 
   initCounters();
 }

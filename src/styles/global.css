@@ -147,6 +147,14 @@ button {
     transform 0.65s ease;
 }
 
+/* Blocks that hold a photo are simply there; only text blocks move in. */
+.reveal:has(img),
+.reveal.reveal-left:has(img),
+.reveal.reveal-right:has(img) {
+  opacity: 1;
+  transform: none;
+}
+
 .reveal.in {
   opacity: 1;
   transform: translateY(0);
@@ -198,16 +206,6 @@ button {
 [data-words].in .word {
   opacity: 1;
   transform: none;
-}
-
-/* Below-the-fold photos rise into view from the bottom edge */
-.img-wipe {
-  clip-path: inset(100% 0 0 0);
-  transition: clip-path 1.1s cubic-bezier(0.77, 0, 0.18, 1);
-}
-
-.img-wipe.in {
-  clip-path: inset(0);
 }
 
 @media (prefers-reduced-motion: reduce) {
